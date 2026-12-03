@@ -11,7 +11,7 @@
             <respStmt>
                <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
                <persName role="printer">John Walsh Sr. (1665/66–1736)</persName>
-               <persName role="encoder">Frithjof Boemcke-Vollmer (*1990)</persName>
+               <persName role="encoder">Frithjof Boemcke-Vollmer</persName>
             </respStmt>
          </titleStmt>
          <pubStmt>
@@ -24,8 +24,8 @@
          </pubStmt>
          <seriesStmt>
             <title>Arcangelo Corelli Sonatas Opp. 1 &amp; 5: Historical Prints and Copies 1681-1750</title>
-             <titlePart>RP Instructive Music Notation in London and Rome, 1660–1750</titlePart>
-            <titlePart>Visiting Scholarship project Frithjof Boemcke-Vollmer, Jan-Apr 2027 (archival material from Oxford-Bodleian, Rome-Accademia di S. Cecilia, London-British Library)</titlePart>
+            <titlePart>RP Instructive Music Notation in London and Rome, 1660–1750</titlePart>
+            <titlePart>Visiting Scholar project Frithjof Boemcke-Vollmer, Jan-Apr 2027 (archival material from Oxford-Bodleian, Rome-Accademia di S. Cecilia, London-British Library)</titlePart>
             <funder>
                <corpName role="funder" codedval="2008061-X" auth.uri="https://d-nb.info/gnd/2008061-X" auth="GND" xml:lang="de">Deutscher Akademischer Austauschdienst</corpName>
             	<corpName role="funder" codedval="2008061-X" auth.uri="https://d-nb.info/gnd/2008061-X" auth="GND" xml:lang="en">German Academic Exchange Service</corpName>
@@ -43,17 +43,30 @@
    </meiHead>
    <music>
       <body>
-         <mdiv>
+         <mdiv label="Sonata I" n="1">
             <score>
                <scoreDef>
                   <pgHead func="first">
                      <rend halign="center" valign="top">
-                        <rend type="title" fontsize="x-large">Op. 1 Trio Sonata No.1 F-Dur</rend>
+                        <rend type="title" fontsize="x-large">Arcangelo Corelli</rend>
                         <lb />
-                        <rend type="subtitle" fontsize="large">from “XII Sonatas of three parts for two Violins and a Bass with A Through Bass for ye Organ Harpsicord or ArchLute<lb />Engrav’d from ye Score and Carefully Corected by ye best Italian Masters</rend>
-                     </rend>
+                        <rend type="title" fontsize="larger">Opera Prima</rend>
+                        <lb />
+                        <rend type="subtitle" fontsize="large">XII <lb />
+                           <rend type="subtitle" fontsize="x-large">Sonatas</rend><lb />
+                           <rend fontsize="larger" fontstyle="italic">of three parts for two <lb /></rend>
+                           <rend type="subtitle" fontsize="large">Violins</rend>&#32;<rend fontsize="larger" fontstyle="italic">and a&#32;</rend><rend type="subtitle" fontsize="large">Bass</rend><lb />
+                           <rend fontsize="larger" fontstyle="italic">with<lb />
+									A Through Bass for ye Organ<lb /> 
+                           Harpsicord or ArchLute<lb />
+									Engrav’d from ye Score and Carefully<lb />
+                           Corected by ye<lb /> 
+                           best Italian Masters</rend>
+                        </rend></rend>
                      <rend halign="right" valign="bottom">
-                        <rend type="composer">Arcangelo Corelli (1653-1713)<lb />ed. John Walsh [1735]<lb /></rend>
+                        <rend type="composer">Arcangelo Corelli (1653-1713)</rend><lb/>
+                        <rend type="editor">ed. John Walsh [1735]</rend><lb />
+                        <rend type="editor" fontsize="x-small">originally published in parts, <lb />score compiled by Frithjof Bömcke-Vollmer</rend><lb />
                      </rend>
                   </pgHead>
                   <staffGrp>
@@ -88,7 +101,7 @@
                               <accid accid.ges="f" />
                            </note>
                            <note xml:id="n17ums63" dots="1" dur="4" pname="a" oct="5" />
-                           <note xml:id="n1agr6dc" type="mscore-beam-none" dur="8" pname="c" oct="6" />
+                           <note xml:id="n1agr6dc" dur="8" pname="c" oct="6" />
                         </layer>
                      </staff>
                      <staff xml:id="m1s2" n="2">
@@ -96,7 +109,7 @@
                            <note xml:id="nsra7s2" dur="4" pname="a" oct="5" />
                            <note xml:id="n17t2apd" dur="4" pname="g" oct="5" />
                            <note xml:id="n1elg62z" dots="1" dur="4" pname="f" oct="5" />
-                           <note xml:id="n1bglw5k" type="mscore-beam-none" dur="8" pname="c" oct="5" />
+                           <note xml:id="n1bglw5k" dur="8" pname="c" oct="5" />
                         </layer>
                      </staff>
                      <staff xml:id="m1s3" n="3">
@@ -104,28 +117,28 @@
                            <note xml:id="n1tu4cei" dur="4" pname="f" oct="3" />
                            <note xml:id="nfbe8h5" dur="4" pname="g" oct="3" />
                            <beam>
-                              <note xml:id="n1wxpjuj" type="mscore-beam-begin" dur="8" pname="a" oct="3" />
-                              <note xml:id="n1h91en0" type="mscore-beam-mid" dur="8" pname="b" oct="3">
+                              <note xml:id="n1wxpjuj" dur="8" pname="a" oct="3" />
+                              <note xml:id="n1h91en0" dur="8" pname="b" oct="3">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n1mbllzc" type="mscore-beam-mid" dur="8" pname="c" oct="4" />
+                              <note xml:id="n1mbllzc" dur="8" pname="c" oct="4" />
                               <note xml:id="ngt4qjo" dur="8" pname="a" oct="3" />
                            </beam>
                         </layer>
                      </staff>
-                     <dir xml:id="d18v114a" type="mscore-system-text" startid="#niuj9j4">Grave</dir>
+                     <tempo xml:id="d18v114a" startid="#niuj9j4">Grave</tempo>
                   </measure>
                   <measure xml:id="m5nibyq" n="2">
                      <staff xml:id="m2s1" n="1">
                         <layer xml:id="m2s1l1" n="1">
                            <beam>
-                              <note xml:id="n12d867z" type="mscore-beam-begin" dur="8" pname="b" oct="5">
+                              <note xml:id="n12d867z" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n2d94z3" dur="8" pname="a" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n1nskeq8" type="mscore-beam-begin" dots="1" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1nskeq8" dots="1" dur="8" pname="g" oct="5" />
                               <note xml:id="nk3xtrt" dur="16" pname="g" oct="5" />
                            </beam>
                            <note xml:id="nnh39vv" dur="2" pname="f" oct="5" />
@@ -134,12 +147,12 @@
                      <staff xml:id="m2s2" n="2">
                         <layer xml:id="m2s2l1" n="1">
                            <beam>
-                              <note xml:id="n13do4o4" type="mscore-beam-begin" dur="16" pname="d" oct="5" />
-                              <note xml:id="nduuryx" type="mscore-beam-mid" dur="16" pname="e" oct="5" />
+                              <note xml:id="n13do4o4" dur="16" pname="d" oct="5" />
+                              <note xml:id="nduuryx" dur="16" pname="e" oct="5" />
                               <note xml:id="ngembxa" dur="8" pname="f" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n1f28ank" type="mscore-beam-begin" dots="1" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1f28ank" dots="1" dur="8" pname="f" oct="5" />
                               <note xml:id="n1fttc4a" dur="16" pname="e" oct="5" />
                            </beam>
                            <note xml:id="njqptww" dur="2" pname="f" oct="5" />
@@ -148,13 +161,13 @@
                      <staff xml:id="m2s3" n="3">
                         <layer xml:id="m2s3l1" n="1">
                            <beam>
-                              <note xml:id="n10lij" type="mscore-beam-begin" dur="8" pname="b" oct="3">
+                              <note xml:id="n10lij" dur="8" pname="b" oct="3">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n1fp413y" type="mscore-beam-mid" dur="8" pname="f" oct="3" />
+                              <note xml:id="n1fp413y" dur="8" pname="f" oct="3" />
                            </beam>
                            <beam>
-                              <note xml:id="n1kwi8ve" type="mscore-beam-begin" dur="8" pname="c" oct="4" />
+                              <note xml:id="n1kwi8ve" dur="8" pname="c" oct="4" />
                               <note xml:id="n122rp8o" dur="8" pname="c" oct="3" />
                            </beam>
                            <note xml:id="nc6sd3m" dur="2" pname="f" oct="3" />
@@ -166,10 +179,10 @@
                      <staff xml:id="m3s1" n="1">
                         <layer xml:id="m3s1l1" n="1">
                            <note xml:id="no3cjiw" dots="1" dur="4" pname="a" oct="5" />
-                           <note xml:id="nzmk62k" type="mscore-beam-none" dur="8" pname="a" oct="5" />
+                           <note xml:id="nzmk62k" dur="8" pname="a" oct="5" />
                            <beam>
-                              <note xml:id="n1rfnhfw" type="mscore-beam-begin" dur="8" pname="g" oct="5" />
-                              <note xml:id="nwd91mv" type="mscore-beam-mid" dur="16" pname="a" oct="5" />
+                              <note xml:id="n1rfnhfw" dur="8" pname="g" oct="5" />
+                              <note xml:id="nwd91mv" dur="16" pname="a" oct="5" />
                               <note xml:id="n1og03ce" dur="16" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n1rfc6if" dur="4" pname="a" oct="5" />
@@ -178,10 +191,10 @@
                      <staff xml:id="m3s2" n="2">
                         <layer xml:id="m3s2l1" n="1">
                            <note xml:id="n4avbxs" dots="1" dur="4" pname="f" oct="5" />
-                           <note xml:id="n1bb9zmj" type="mscore-beam-none" dur="8" pname="f" oct="5" />
+                           <note xml:id="n1bb9zmj" dur="8" pname="f" oct="5" />
                            <note xml:id="n1sq6vak" dots="1" dur="4" pname="e" oct="5" />
                            <beam>
-                              <note xml:id="nu3eej1" type="mscore-beam-begin" dur="16" pname="d" oct="5" />
+                              <note xml:id="nu3eej1" dur="16" pname="d" oct="5" />
                               <note xml:id="na9c4gy" dur="16" pname="c" oct="5" />
                            </beam>
                         </layer>
@@ -189,16 +202,16 @@
                      <staff xml:id="m3s3" n="3">
                         <layer xml:id="m3s3l1" n="1">
                            <beam>
-                              <note xml:id="ngvkklb" type="mscore-beam-begin" dur="8" pname="f" oct="3" />
-                              <note xml:id="nxne7sf" type="mscore-beam-mid" dur="8" pname="g" oct="3" />
-                              <note xml:id="n8kfoyx" type="mscore-beam-mid" dur="8" pname="a" oct="3" />
+                              <note xml:id="ngvkklb" dur="8" pname="f" oct="3" />
+                              <note xml:id="nxne7sf" dur="8" pname="g" oct="3" />
+                              <note xml:id="n8kfoyx" dur="8" pname="a" oct="3" />
                               <note xml:id="n17zsf76" dur="8" pname="b" oct="3">
                                  <accid xml:id="a101dh8p" accid="n" />
                               </note>
                            </beam>
                            <note xml:id="nlvyfl5" dots="1" dur="4" pname="c" oct="4" />
                            <beam>
-                              <note xml:id="n2tu1g5" type="mscore-beam-begin" dur="16" pname="b" oct="3">
+                              <note xml:id="n2tu1g5" dur="16" pname="b" oct="3">
                                  <accid xml:id="a1gr599v" accid="f" />
                               </note>
                               <note xml:id="ny5qro9" dur="16" pname="a" oct="3" />
@@ -212,14 +225,14 @@
                      <staff xml:id="m4s1" n="1">
                         <layer xml:id="m4s1l1" n="1">
                            <beam>
-                              <note xml:id="ngobfzh" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n11b2ehz" type="mscore-beam-mid" dur="16" pname="g" oct="5" />
+                              <note xml:id="ngobfzh" dur="8" pname="a" oct="5" />
+                              <note xml:id="n11b2ehz" dur="16" pname="g" oct="5" />
                               <note xml:id="nzr4fz2" dur="16" pname="f" oct="5" />
                            </beam>
                            <note xml:id="nthlz7z" dur="4" pname="g" oct="5" />
                            <beam>
-                              <note xml:id="ni8kzj5" type="mscore-beam-begin" dur="8" pname="g" oct="5" />
-                              <note xml:id="n11jkq5k" type="mscore-beam-mid" dur="16" pname="f" oct="5" />
+                              <note xml:id="ni8kzj5" dur="8" pname="g" oct="5" />
+                              <note xml:id="n11jkq5k" dur="16" pname="f" oct="5" />
                               <note xml:id="n1j2j00x" dur="16" pname="e" oct="5" />
                            </beam>
                            <note xml:id="n8k57jj" dur="4" pname="f" oct="5" />
@@ -229,14 +242,14 @@
                         <layer xml:id="m4s2l1" n="1">
                            <note xml:id="n1d9h5ut" dots="1" dur="4" pname="d" oct="5" />
                            <beam>
-                              <note xml:id="nigt953" type="mscore-beam-begin" dur="16" pname="c" oct="5" />
+                              <note xml:id="nigt953" dur="16" pname="c" oct="5" />
                               <note xml:id="n1emhsru" dur="16" pname="b" oct="4">
                                  <accid xml:id="a9rmfz0" accid="n" />
                               </note>
                            </beam>
                            <note xml:id="n1t3lj9w" dots="1" dur="4" pname="c" oct="5" />
                            <beam>
-                              <note xml:id="n9hxodd" type="mscore-beam-begin" dur="16" pname="b" oct="4" />
+                              <note xml:id="n9hxodd" dur="16" pname="b" oct="4" />
                               <note xml:id="n1nf3xq3" dur="16" pname="a" oct="4" />
                            </beam>
                         </layer>
@@ -247,12 +260,12 @@
                               <accid accid.ges="f" />
                            </note>
                            <beam>
-                              <note xml:id="n1urb9mg" type="mscore-beam-begin" dur="16" pname="a" oct="3" />
+                              <note xml:id="n1urb9mg" dur="16" pname="a" oct="3" />
                               <note xml:id="n16u0767" dur="16" pname="g" oct="3" />
                            </beam>
                            <note xml:id="n1czac6g" dots="1" dur="4" pname="a" oct="3" />
                            <beam>
-                              <note xml:id="nt94p7d" type="mscore-beam-begin" dur="16" pname="g" oct="3" />
+                              <note xml:id="nt94p7d" dur="16" pname="g" oct="3" />
                               <note xml:id="nalr6fj" dur="16" pname="f" oct="3" />
                            </beam>
                         </layer>
@@ -273,7 +286,7 @@
                      <staff xml:id="m5s2" n="2">
                         <layer xml:id="m5s2l1" n="1">
                            <beam>
-                              <note xml:id="n16zp4n5" type="mscore-beam-begin" dur="8" pname="b" oct="4">
+                              <note xml:id="n16zp4n5" dur="8" pname="b" oct="4">
                                  <accid xml:id="ayi61st" accid="n" />
                               </note>
                               <note xml:id="n4633vt" dur="8" pname="g" oct="4" />
@@ -359,7 +372,7 @@
                      <staff xml:id="m8s2" n="2">
                         <layer xml:id="m8s2l1" n="1">
                            <beam>
-                              <note xml:id="na0afmu" type="mscore-beam-begin" dur="8" pname="e" oct="5" />
+                              <note xml:id="na0afmu" dur="8" pname="e" oct="5" />
                               <note xml:id="n1oat0ax" dur="8" pname="a" oct="4" />
                            </beam>
                            <note xml:id="nfgs734" dur="2" pname="d" oct="5" />
@@ -381,17 +394,17 @@
                      <staff xml:id="m9s1" n="1">
                         <layer xml:id="m9s1l1" n="1">
                            <beam>
-                              <note xml:id="n1chc6vx" type="mscore-beam-begin" dur="8" pname="d" oct="5" />
+                              <note xml:id="n1chc6vx" dur="8" pname="d" oct="5" />
                               <note xml:id="n1p368gm" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="n1dhcy6t" dur="4" pname="b" oct="5">
                               <accid accid.ges="f" />
                            </note>
                            <beam>
-                              <note xml:id="nmckcha" type="mscore-beam-begin" dur="8" pname="b" oct="5">
+                              <note xml:id="nmckcha" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n1dk3pmg" type="mscore-beam-mid" dur="16" pname="a" oct="5" />
+                              <note xml:id="n1dk3pmg" dur="16" pname="a" oct="5" />
                               <note xml:id="n14gjjnw" dur="16" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n1vjom44" dur="4" pname="a" oct="5" />
@@ -401,12 +414,12 @@
                         <layer xml:id="m9s2l1" n="1">
                            <note xml:id="n1yvk2pw" dots="1" dur="4" pname="d" oct="5" />
                            <beam>
-                              <note xml:id="n6j5q7r" type="mscore-beam-begin" dur="16" pname="e" oct="5" />
+                              <note xml:id="n6j5q7r" dur="16" pname="e" oct="5" />
                               <note xml:id="n1c3gonr" dur="16" pname="d" oct="5" />
                            </beam>
                            <note xml:id="n5zqz6m" dots="1" dur="4" pname="e" oct="5" />
                            <beam>
-                              <note xml:id="n1l72dng" type="mscore-beam-begin" dur="16" pname="d" oct="5" />
+                              <note xml:id="n1l72dng" dur="16" pname="d" oct="5" />
                               <note xml:id="nfyv9bp" dur="16" pname="c" oct="5" />
                            </beam>
                         </layer>
@@ -415,14 +428,14 @@
                         <layer xml:id="m9s3l1" n="1">
                            <note xml:id="nsk1fkl" dots="1" dur="4" pname="d" oct="3" />
                            <beam>
-                              <note xml:id="nvz58fz" type="mscore-beam-begin" dur="16" pname="c" oct="3" />
+                              <note xml:id="nvz58fz" dur="16" pname="c" oct="3" />
                               <note xml:id="n1tenivf" dur="16" pname="b" oct="2">
                                  <accid accid.ges="f" />
                               </note>
                            </beam>
                            <note xml:id="nwfp5j4" dots="1" dur="4" pname="c" oct="3" />
                            <beam>
-                              <note xml:id="nshhgbh" type="mscore-beam-begin" dur="16" pname="b" oct="2">
+                              <note xml:id="nshhgbh" dur="16" pname="b" oct="2">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="nhmxqe0" dur="16" pname="a" oct="2" />
@@ -439,17 +452,17 @@
                      <staff xml:id="m10s1" n="1">
                         <layer xml:id="m10s1l1" n="1">
                            <beam>
-                              <note xml:id="n1y1sv45" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n1yoc3t9" type="mscore-beam-mid" dur="16" pname="g" oct="5" />
+                              <note xml:id="n1y1sv45" dur="8" pname="a" oct="5" />
+                              <note xml:id="n1yoc3t9" dur="16" pname="g" oct="5" />
                               <note xml:id="nb68qd4" dur="16" pname="f" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n20ahx2" type="mscore-beam-begin" dur="8" pname="g" oct="5" />
+                              <note xml:id="n20ahx2" dur="8" pname="g" oct="5" />
                               <note xml:id="ndgztpp" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="nxuf7r9" dur="4" pname="e" oct="5" />
                            <beam>
-                              <note xml:id="n3yds6n" type="mscore-beam-begin" dur="8" pname="c" oct="6" />
+                              <note xml:id="n3yds6n" dur="8" pname="c" oct="6" />
                               <note xml:id="nikrdbv" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
@@ -459,14 +472,14 @@
                      <staff xml:id="m10s2" n="2">
                         <layer xml:id="m10s2l1" n="1">
                            <note xml:id="nyx4f43" dots="1" dur="4" pname="d" oct="5" />
-                           <note xml:id="neuf8di" type="mscore-beam-none" dur="8" pname="d" oct="5" />
+                           <note xml:id="neuf8di" dur="8" pname="d" oct="5" />
                            <beam>
-                              <note xml:id="n1e3ekfv" type="mscore-beam-begin" dur="8" pname="g" oct="4" />
+                              <note xml:id="n1e3ekfv" dur="8" pname="g" oct="4" />
                               <note xml:id="n4p55uh" dur="8" pname="g" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n1dffmh7" type="mscore-beam-begin" dur="8" pname="c" oct="5" />
-                              <note xml:id="nwnoiff" type="mscore-beam-mid" dur="16" pname="d" oct="5" />
+                              <note xml:id="n1dffmh7" dur="8" pname="c" oct="5" />
+                              <note xml:id="nwnoiff" dur="16" pname="d" oct="5" />
                               <note xml:id="nvj9ume" dur="16" pname="e" oct="5" />
                            </beam>
                         </layer>
@@ -481,8 +494,8 @@
                            </note>
                            <note xml:id="n1cs01f3" dur="4" pname="c" oct="3" />
                            <beam>
-                              <note xml:id="n7jp6yv" type="mscore-beam-begin" dur="8" pname="a" oct="2" />
-                              <note xml:id="n4i8iv3" type="mscore-beam-mid" dur="16" pname="b" oct="2">
+                              <note xml:id="n7jp6yv" dur="8" pname="a" oct="2" />
+                              <note xml:id="n4i8iv3" dur="16" pname="b" oct="2">
                                  <accid xml:id="a1m7xn35" accid="f" />
                               </note>
                               <note xml:id="n11b8sfp" dur="16" pname="c" oct="3" />
@@ -496,20 +509,20 @@
                      <staff xml:id="m11s1" n="1">
                         <layer xml:id="m11s1l1" n="1">
                            <beam>
-                              <note xml:id="nezlncz" type="mscore-beam-begin" dur="16" pname="a" oct="5" />
-                              <note xml:id="nvqht4x" type="mscore-beam-mid" dur="16" pname="g" oct="5" />
-                              <note xml:id="n494ogl" type="mscore-beam-mid" dur="16" pname="b" oct="5">
+                              <note xml:id="nezlncz" dur="16" pname="a" oct="5" />
+                              <note xml:id="nvqht4x" dur="16" pname="g" oct="5" />
+                              <note xml:id="n494ogl" dur="16" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n1ydfj2n" dur="16" pname="a" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="nifmkaf" type="mscore-beam-begin" dots="1" dur="8" pname="g" oct="5" />
+                              <note xml:id="nifmkaf" dots="1" dur="8" pname="g" oct="5" />
                               <note xml:id="nlieno" dur="16" pname="g" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n17dsy2d" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="n13fu7lx" type="mscore-beam-mid" dur="16" pname="g" oct="5" />
+                              <note xml:id="n17dsy2d" dur="8" pname="f" oct="5" />
+                              <note xml:id="n13fu7lx" dur="16" pname="g" oct="5" />
                               <note xml:id="n19zvf0n" dur="16" pname="a" oct="5" />
                            </beam>
                            <note xml:id="n1lxi8dr" dur="4" pname="b" oct="5">
@@ -520,16 +533,16 @@
                      <staff xml:id="m11s2" n="2">
                         <layer xml:id="m11s2l1" n="1">
                            <beam>
-                              <note xml:id="n1k7h11z" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1k7h11z" dur="8" pname="f" oct="5" />
                               <note xml:id="n1nj2q7j" dur="8" pname="f" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n1noo7sm" type="mscore-beam-begin" dots="1" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1noo7sm" dots="1" dur="8" pname="f" oct="5" />
                               <note xml:id="nr0anyy" dur="16" pname="e" oct="5" />
                            </beam>
                            <note xml:id="ntypcjv" dots="1" dur="4" pname="f" oct="5" />
                            <beam>
-                              <note xml:id="nhwm3xx" type="mscore-beam-begin" dur="16" pname="e" oct="5" />
+                              <note xml:id="nhwm3xx" dur="16" pname="e" oct="5" />
                               <note xml:id="n1mphu0y" dur="16" pname="d" oct="5" />
                            </beam>
                         </layer>
@@ -537,7 +550,7 @@
                      <staff xml:id="m11s3" n="3">
                         <layer xml:id="m11s3l1" n="1">
                            <beam>
-                              <note xml:id="n1flf9tc" type="mscore-beam-begin" dur="8" pname="d" oct="3" />
+                              <note xml:id="n1flf9tc" dur="8" pname="d" oct="3" />
                               <note xml:id="n1syzsze" dur="8" pname="b" oct="2">
                                  <accid accid.ges="f" />
                               </note>
@@ -545,8 +558,8 @@
                            <note xml:id="nzuol8q" dur="4" pname="c" oct="3" />
                            <note xml:id="nq3zt9i" dur="4" pname="f" oct="3" />
                            <beam>
-                              <note xml:id="n1j0830r" type="mscore-beam-begin" dur="8" pname="d" oct="3" />
-                              <note xml:id="n7oqk3w" type="mscore-beam-mid" dur="16" pname="c" oct="3" />
+                              <note xml:id="n1j0830r" dur="8" pname="d" oct="3" />
+                              <note xml:id="n7oqk3w" dur="16" pname="c" oct="3" />
                               <note xml:id="nf6k94t" dur="16" pname="b" oct="2">
                                  <accid accid.ges="f" />
                               </note>
@@ -555,31 +568,31 @@
                      </staff>
                      <slur xml:id="s1o0ak2a" startid="#nezlncz" endid="#nvqht4x" />
                      <slur xml:id="sdw8ux0" startid="#n494ogl" endid="#n1ydfj2n" />
-                     <dynam xml:id="dyib9ll" label="p" staff="1" startid="#n13fu7lx">p</dynam>
+                     <dynam xml:id="dyib9ll" label="p" staff="1" startid="#n13fu7lx"><rend fontstyle="normal">Piano</rend></dynam>
                      <slur xml:id="s1yap76q" startid="#n13fu7lx" endid="#n19zvf0n" />
                      <tie xml:id="t1wc1dap" startid="#n1lxi8dr" endid="#nstr849" />
-                     <dynam xml:id="d1rjj9t9" label="p" staff="2" startid="#nhwm3xx">p</dynam>
+                     <dynam xml:id="d1rjj9t9" label="p" staff="2" startid="#nhwm3xx"><rend fontstyle="normal">Piano</rend></dynam>
                      <slur xml:id="s1raiucj" startid="#nhwm3xx" endid="#n1mphu0y" />
-                     <dynam xml:id="dzezxdr" label="p" staff="3" startid="#n7oqk3w">p</dynam>
+                     <dynam xml:id="dzezxdr" label="p" staff="3" startid="#n7oqk3w"><rend fontstyle="normal">Piano</rend></dynam>
                   </measure>
                   <measure xml:id="m3c8cir" n="12">
                      <staff xml:id="m12s1" n="1">
                         <layer xml:id="m12s1l1" n="1">
                            <beam>
-                              <note xml:id="nstr849" type="mscore-beam-begin" dur="8" pname="b" oct="5">
+                              <note xml:id="nstr849" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n1ohg0qw" type="mscore-beam-mid" dur="16" pname="a" oct="5" />
+                              <note xml:id="n1ohg0qw" dur="16" pname="a" oct="5" />
                               <note xml:id="n7mu369" dur="16" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n1ta0o7r" dur="4" pname="a" oct="5" />
                            <beam>
-                              <note xml:id="nnlxy1c" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n1uzihdy" type="mscore-beam-mid" dur="16" pname="g" oct="5" />
+                              <note xml:id="nnlxy1c" dur="8" pname="a" oct="5" />
+                              <note xml:id="n1uzihdy" dur="16" pname="g" oct="5" />
                               <note xml:id="n1d1egf1" dur="16" pname="f" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n20pwxe" type="mscore-beam-begin" dur="8" pname="g" oct="5" />
+                              <note xml:id="n20pwxe" dur="8" pname="g" oct="5" />
                               <note xml:id="npqo9s7" dur="8" pname="f" oct="5" />
                            </beam>
                         </layer>
@@ -588,18 +601,18 @@
                         <layer xml:id="m12s2l1" n="1">
                            <note xml:id="nl1zb0q" dots="1" dur="4" pname="e" oct="5" />
                            <beam>
-                              <note xml:id="nrp5oeb" type="mscore-beam-begin" dur="16" pname="d" oct="5" />
+                              <note xml:id="nrp5oeb" dur="16" pname="d" oct="5" />
                               <note xml:id="nv4eu0c" dur="16" pname="c" oct="5" />
                            </beam>
                            <note xml:id="n1tc3bu" dots="1" dur="4" pname="d" oct="5" />
-                           <note xml:id="n19ry7bu" type="mscore-beam-none" dur="8" pname="d" oct="5" />
+                           <note xml:id="n19ry7bu" dur="8" pname="d" oct="5" />
                         </layer>
                      </staff>
                      <staff xml:id="m12s3" n="3">
                         <layer xml:id="m12s3l1" n="1">
                            <note xml:id="nxnpec7" dots="1" dur="4" pname="c" oct="3" />
                            <beam>
-                              <note xml:id="n1sz0jo2" type="mscore-beam-begin" dur="16" pname="b" oct="2">
+                              <note xml:id="n1sz0jo2" dur="16" pname="b" oct="2">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="nnndphg" dur="16" pname="a" oct="2" />
@@ -622,21 +635,21 @@
                         <layer xml:id="m13s1l1" n="1">
                            <note xml:id="n1rvrf12" dur="4" pname="e" oct="5" />
                            <beam>
-                              <note xml:id="n1437lzq" type="mscore-beam-begin" dur="8" pname="c" oct="6" />
+                              <note xml:id="n1437lzq" dur="8" pname="c" oct="6" />
                               <note xml:id="nwjfz03" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
                            </beam>
                            <beam>
-                              <note xml:id="nw23xnc" type="mscore-beam-begin" dur="16" pname="a" oct="5" />
-                              <note xml:id="n1pfamju" type="mscore-beam-mid" dur="16" pname="g" oct="5" />
-                              <note xml:id="n11k8mlz" type="mscore-beam-mid" dur="16" pname="b" oct="5">
+                              <note xml:id="nw23xnc" dur="16" pname="a" oct="5" />
+                              <note xml:id="n1pfamju" dur="16" pname="g" oct="5" />
+                              <note xml:id="n11k8mlz" dur="16" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n10y4j0n" dur="16" pname="a" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n197r1q4" type="mscore-beam-begin" dots="1" dur="8" pname="g" oct="5" />
+                              <note xml:id="n197r1q4" dots="1" dur="8" pname="g" oct="5" />
                               <note xml:id="n12xsxgv" dur="16" pname="f" oct="5" />
                            </beam>
                         </layer>
@@ -644,20 +657,20 @@
                      <staff xml:id="m13s2" n="2">
                         <layer xml:id="m13s2l1" n="1">
                            <beam>
-                              <note xml:id="n19v9k1" type="mscore-beam-begin" dur="8" pname="g" oct="4" />
+                              <note xml:id="n19v9k1" dur="8" pname="g" oct="4" />
                               <note xml:id="nj10b40" dur="8" pname="g" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n1e5jfy" type="mscore-beam-begin" dur="8" pname="c" oct="5" />
-                              <note xml:id="nsd58u4" type="mscore-beam-mid" dur="16" pname="d" oct="5" />
+                              <note xml:id="n1e5jfy" dur="8" pname="c" oct="5" />
+                              <note xml:id="nsd58u4" dur="16" pname="d" oct="5" />
                               <note xml:id="n69s10m" dur="16" pname="e" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n1hi0s4o" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1hi0s4o" dur="8" pname="f" oct="5" />
                               <note xml:id="n1o5mgi8" dur="8" pname="f" oct="5" />
                            </beam>
                            <beam>
-                              <note xml:id="n1nblsht" type="mscore-beam-begin" dots="1" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1nblsht" dots="1" dur="8" pname="f" oct="5" />
                               <note xml:id="n1wpyai" dur="16" pname="e" oct="5" />
                            </beam>
                         </layer>
@@ -666,20 +679,20 @@
                         <layer xml:id="m13s3l1" n="1">
                            <note xml:id="ngz4xh1" dur="4" pname="c" oct="3" />
                            <beam>
-                              <note xml:id="ngybbn1" type="mscore-beam-begin" dur="8" pname="a" oct="2" />
-                              <note xml:id="nok4iri" type="mscore-beam-mid" dur="16" pname="b" oct="2">
+                              <note xml:id="ngybbn1" dur="8" pname="a" oct="2" />
+                              <note xml:id="nok4iri" dur="16" pname="b" oct="2">
                                  <accid xml:id="azyd5k0" accid="f" />
                               </note>
                               <note xml:id="n1fbgap4" dur="16" pname="c" oct="3" />
                            </beam>
                            <beam>
-                              <note xml:id="n1qugs5n" type="mscore-beam-begin" dur="8" pname="d" oct="3" />
-                              <note xml:id="nj2kdao" type="mscore-beam-mid" dur="8" pname="b" oct="2">
+                              <note xml:id="n1qugs5n" dur="8" pname="d" oct="3" />
+                              <note xml:id="nj2kdao" dur="8" pname="b" oct="2">
                                  <accid accid.ges="f" />
                               </note>
                            </beam>
                            <beam>
-                              <note xml:id="n1ahfdf0" type="mscore-beam-begin" dur="8" pname="c" oct="3" />
+                              <note xml:id="n1ahfdf0" dur="8" pname="c" oct="3" />
                               <note xml:id="njoqqvy" dur="8" pname="c" oct="2" />
                            </beam>
                         </layer>
@@ -723,7 +736,7 @@
                            <mRest xml:id="m62612d" />
                         </layer>
                      </staff>
-                     <dir xml:id="d842lqh" type="mscore-system-text" startid="#n1wav19b">Allegro</dir>
+                     <tempo xml:id="d842lqh" startid="#n1wav19b">Allegro</tempo>
                   </measure>
                   <measure xml:id="m1txvpu2" n="16">
                      <staff xml:id="m16s1" n="1">
@@ -736,7 +749,7 @@
                      </staff>
                      <staff xml:id="m16s2" n="2">
                         <layer xml:id="m16s2l1" n="1">
-                           <rest xml:id="r530bvx" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="r530bvx" dur="16" />
                            <beam>
                               <note xml:id="n2g1exe" dur="16" pname="c" oct="5" />
                               <note xml:id="n16n3ysn" dur="16" pname="b" oct="4">
@@ -890,7 +903,7 @@
                   <measure xml:id="m3h3a8a" n="20">
                      <staff xml:id="m20s1" n="1">
                         <layer xml:id="m20s1l1" n="1">
-                           <rest xml:id="r1nsnrcy" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="r1nsnrcy" dur="16" />
                            <beam>
                               <note xml:id="n1p4nxhi" dur="16" pname="g" oct="5" />
                               <note xml:id="nyeornv" dur="16" pname="f" oct="5" />
@@ -1075,7 +1088,7 @@
                            <note xml:id="nwrch9d" dur="4" pname="f" oct="5" />
                            <rest xml:id="r3n802c" dur="4" />
                            <rest xml:id="r1hxox30" dur="4" />
-                           <rest xml:id="ruvh2ml" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="ruvh2ml" dur="16" />
                            <beam>
                               <note xml:id="n15wl8b1" dur="16" pname="c" oct="5" />
                               <note xml:id="n1y72r8j" dur="16" pname="b" oct="4">
@@ -1104,7 +1117,7 @@
                         <layer xml:id="m24s1l1" n="1">
                            <note xml:id="n1pm6uq3" dur="4" pname="a" oct="4" />
                            <note xml:id="n91v5zg" dur="4" pname="c" oct="5" />
-                           <rest xml:id="rucewxe" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="rucewxe" dur="16" />
                            <beam>
                               <note xml:id="nir809r" dur="16" pname="f" oct="5" />
                               <note xml:id="n13kv6dx" dur="16" pname="e" oct="5" />
@@ -1123,7 +1136,7 @@
                      </staff>
                      <staff xml:id="m24s3" n="3">
                         <layer xml:id="m24s3l1" n="1">
-                           <rest xml:id="r5qi10z" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="r5qi10z" dur="16" />
                            <beam>
                               <note xml:id="n1uuz8hk" dur="16" pname="c" oct="4" />
                               <note xml:id="n1yun7xb" dur="16" pname="b" oct="3">
@@ -1157,14 +1170,14 @@
                   <measure xml:id="meo5dr7" n="25">
                      <staff xml:id="m25s1" n="1">
                         <layer xml:id="m25s1l1" n="1">
-                           <rest xml:id="r1guosn9" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="r1guosn9" dur="16" />
                            <beam>
                               <note xml:id="nmwkhcv" dur="16" pname="g" oct="5" />
                               <note xml:id="nq6wny2" dur="16" pname="f" oct="5" />
                               <note xml:id="n9bgrg7" dur="16" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n14lo429" dur="4" pname="e" oct="5" />
-                           <rest xml:id="r1l93ku6" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="r1l93ku6" dur="16" />
                            <beam>
                               <note xml:id="nv56fhc" dur="16" pname="a" oct="5" />
                               <note xml:id="n2d494h" dur="16" pname="g" oct="5" />
@@ -1215,7 +1228,7 @@
                   <measure xml:id="m1teyd5s" n="26">
                      <staff xml:id="m26s1" n="1">
                         <layer xml:id="m26s1l1" n="1">
-                           <rest xml:id="rup653" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="rup653" dur="16" />
                            <beam>
                               <note xml:id="n3z0ozw" dur="16" pname="g" oct="5" />
                               <note xml:id="nio0xjx" dur="16" pname="f" oct="5" />
@@ -1739,14 +1752,14 @@
                      </staff>
                      <staff xml:id="m38s2" n="2">
                         <layer xml:id="m38s2l1" n="1">
-                           <rest xml:id="rzhc813" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="rzhc813" dur="16" />
                            <beam>
                               <note xml:id="nwsd91s" dur="16" pname="a" oct="5" />
                               <note xml:id="n1fg1anj" dur="16" pname="g" oct="5" />
                               <note xml:id="n1g0ulum" dur="16" pname="a" oct="5" />
                            </beam>
                            <note xml:id="n112lr31" dur="4" pname="f" oct="5" />
-                           <rest xml:id="rw1ki9e" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="rw1ki9e" dur="16" />
                            <beam>
                               <note xml:id="nrcrk2m" dur="16" pname="b" oct="5">
                                  <accid accid.ges="f" />
@@ -1762,7 +1775,7 @@
                      <staff xml:id="m38s3" n="3">
                         <layer xml:id="m38s3l1" n="1">
                            <note xml:id="nyo5sso" dur="4" pname="d" oct="3" />
-                           <rest xml:id="r12rci8r" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="r12rci8r" dur="16" />
                            <beam>
                               <note xml:id="nlgfcho" dur="16" pname="d" oct="4" />
                               <note xml:id="na9uat5" dur="16" pname="c" oct="4" />
@@ -1771,7 +1784,7 @@
                            <note xml:id="nj98jqu" dur="4" pname="b" oct="3">
                               <accid accid.ges="f" />
                            </note>
-                           <rest xml:id="r10es6u0" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="r10es6u0" dur="16" />
                            <beam>
                               <note xml:id="nva5sev" dur="16" pname="c" oct="4" />
                               <note xml:id="n1ih8ics" dur="16" pname="b" oct="3">
@@ -1916,7 +1929,7 @@
                         <layer xml:id="m42s1l1" n="1">
                            <note xml:id="ncmx4cy" dur="4" pname="c" oct="5" />
                            <rest xml:id="r19rxfpn" dur="4" />
-                           <rest xml:id="rn3ho02" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="rn3ho02" dur="16" />
                            <beam>
                               <note xml:id="n9bg67z" dur="16" pname="c" oct="5" />
                               <note xml:id="nk2pu49" dur="16" pname="b" oct="4">
@@ -1964,7 +1977,7 @@
                         <layer xml:id="m43s1l1" n="1">
                            <note xml:id="n18k117q" dur="4" pname="d" oct="4" />
                            <rest xml:id="rwkfex8" dur="4" />
-                           <rest xml:id="r1az43vg" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="r1az43vg" dur="16" />
                            <beam>
                               <note xml:id="nmngavm" dur="16" pname="b" oct="4">
                                  <accid accid.ges="f" />
@@ -1984,7 +1997,7 @@
                      </staff>
                      <staff xml:id="m43s2" n="2">
                         <layer xml:id="m43s2l1" n="1">
-                           <rest xml:id="rec952f" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="rec952f" dur="16" />
                            <beam>
                               <note xml:id="nluprfw" dur="16" pname="f" oct="5" />
                               <note xml:id="n1s6a4om" dur="16" pname="e" oct="5" />
@@ -2102,7 +2115,7 @@
                            <note xml:id="n52yuzd" dur="4" pname="g" oct="2" />
                            <note xml:id="no0gsd0" dur="4" pname="c" oct="3" />
                            <clef xml:id="c33r43q" shape="C" line="4" />
-                           <rest xml:id="r1f4a53w" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="r1f4a53w" dur="16" />
                            <beam>
                               <note xml:id="nvq8c8b" dur="16" pname="a" oct="3" />
                               <note xml:id="nzg2otl" dur="16" pname="b" oct="3">
@@ -2172,7 +2185,7 @@
                            <note xml:id="n8dbedb" dur="4" pname="f" oct="5" />
                            <note xml:id="n19t9pfl" dur="4" pname="e" oct="5" />
                            <note xml:id="nu0s4vb" dur="4" pname="f" oct="5" />
-                           <rest xml:id="rrxfumr" type="mscore-beam-none" dur="16" />
+                           <rest xml:id="rrxfumr" dur="16" />
                            <beam>
                               <note xml:id="n17eu9ym" dur="16" pname="d" oct="4" />
                               <note xml:id="nwzyepu" dur="16" pname="e" oct="4" />
@@ -2405,13 +2418,13 @@
                            <note xml:id="n1mnphyv" dots="1" dur="2" pname="f" oct="3" />
                         </layer>
                      </staff>
-                     <dir xml:id="dkbslpd" type="mscore-system-text" startid="#roxd0wm">Adagio</dir>
+                     <tempo xml:id="dkbslpd" startid="#roxd0wm">Adagio</tempo>
                   </measure>
                   <measure xml:id="m1gyduxe" n="54">
                      <staff xml:id="m54s1" n="1">
                         <layer xml:id="m54s1l1" n="1">
                            <note xml:id="njsxeb6" dots="1" dur="4" pname="c" oct="6" />
-                           <note xml:id="nx80ixy" type="mscore-beam-none" dur="8" pname="b" oct="5">
+                           <note xml:id="nx80ixy" dur="8" pname="b" oct="5">
                               <accid accid.ges="f" />
                            </note>
                            <note xml:id="n1fl309n" dur="4" pname="a" oct="5" />
@@ -2420,7 +2433,7 @@
                      <staff xml:id="m54s2" n="2">
                         <layer xml:id="m54s2l1" n="1">
                            <note xml:id="n1laqq32" dots="1" dur="4" pname="a" oct="5" />
-                           <note xml:id="n5jaarx" type="mscore-beam-none" dur="8" pname="g" oct="5" />
+                           <note xml:id="n5jaarx" dur="8" pname="g" oct="5" />
                            <note xml:id="npunm0j" dur="4" pname="f" oct="5" />
                         </layer>
                      </staff>
@@ -2437,7 +2450,7 @@
                         <layer xml:id="m55s1l1" n="1">
                            <note xml:id="n10lor5h" dur="4" pname="d" oct="6" />
                            <note xml:id="nrwjwhl" dots="1" dur="4" pname="c" oct="6" />
-                           <note xml:id="n1gq40fj" type="mscore-beam-none" dur="8" pname="b" oct="5">
+                           <note xml:id="n1gq40fj" dur="8" pname="b" oct="5">
                               <accid accid.ges="f" />
                            </note>
                         </layer>
@@ -2445,13 +2458,13 @@
                      <staff xml:id="m55s2" n="2">
                         <layer xml:id="m55s2l1" n="1">
                            <beam>
-                              <note xml:id="ndpzpe5" type="mscore-beam-begin" dur="8" pname="g" oct="5" />
+                              <note xml:id="ndpzpe5" dur="8" pname="g" oct="5" />
                               <note xml:id="nyz8lac" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
                            </beam>
                            <note xml:id="n1qes194" dots="1" dur="4" pname="a" oct="5" />
-                           <note xml:id="n16a1jcr" type="mscore-beam-none" dur="8" pname="g" oct="5" />
+                           <note xml:id="n16a1jcr" dur="8" pname="g" oct="5" />
                         </layer>
                      </staff>
                      <staff xml:id="m55s3" n="3">
@@ -2469,7 +2482,7 @@
                      <staff xml:id="m56s1" n="1">
                         <layer xml:id="m56s1l1" n="1">
                            <note xml:id="n8w8qys" dots="1" dur="4" pname="a" oct="5" />
-                           <note xml:id="nlwpf8i" type="mscore-beam-none" dur="8" pname="b" oct="5">
+                           <note xml:id="nlwpf8i" dur="8" pname="b" oct="5">
                               <accid accid.ges="f" />
                            </note>
                            <note xml:id="n9qseds" dur="4" pname="c" oct="6" />
@@ -2517,14 +2530,14 @@
                         <layer xml:id="m58s1l1" n="1">
                            <note xml:id="nqksiuc" dur="4" pname="a" oct="5" />
                            <note xml:id="nfvg3xt" dots="1" dur="4" pname="g" oct="5" />
-                           <note xml:id="n1r4tubd" type="mscore-beam-none" dur="8" pname="a" oct="5" />
+                           <note xml:id="n1r4tubd" dur="8" pname="a" oct="5" />
                         </layer>
                      </staff>
                      <staff xml:id="m58s2" n="2">
                         <layer xml:id="m58s2l1" n="1">
                            <note xml:id="nv8ff1u" dur="4" pname="d" oct="5" />
                            <note xml:id="n1eeddbc" dots="1" dur="4" pname="d" oct="5" />
-                           <note xml:id="n1m18md" type="mscore-beam-none" dur="8" pname="c" oct="5">
+                           <note xml:id="n1m18md" dur="8" pname="c" oct="5">
                               <accid xml:id="a1fqjqe2" accid="s" />
                            </note>
                         </layer>
@@ -2666,7 +2679,7 @@
                         <layer xml:id="m64s1l1" n="1">
                            <note xml:id="nek2vk9" dur="4" pname="d" oct="5" />
                            <note xml:id="n1r7l23" dots="1" dur="4" pname="d" oct="5" />
-                           <note xml:id="nx1ad8r" type="mscore-beam-none" dur="8" pname="c" oct="5">
+                           <note xml:id="nx1ad8r" dur="8" pname="c" oct="5">
                               <accid xml:id="aiw235b" accid="s" />
                            </note>
                         </layer>
@@ -2677,7 +2690,7 @@
                               <accid accid.ges="f" />
                            </note>
                            <note xml:id="n1qgwxog" dots="1" dur="4" pname="e" oct="4" />
-                           <note xml:id="nzwu4kf" type="mscore-beam-none" dur="8" pname="e" oct="4" />
+                           <note xml:id="nzwu4kf" dur="8" pname="e" oct="4" />
                         </layer>
                      </staff>
                      <staff xml:id="m64s3" n="3">
@@ -3162,7 +3175,7 @@
                         <layer xml:id="m84s2l1" n="1">
                            <note xml:id="n57kw75" dur="4" pname="f" oct="5" />
                            <note xml:id="n1cz4z9k" dots="1" dur="4" pname="f" oct="5" />
-                           <note xml:id="ns1li1" type="mscore-beam-none" dur="8" pname="e" oct="5" />
+                           <note xml:id="ns1li1" dur="8" pname="e" oct="5" />
                         </layer>
                      </staff>
                      <staff xml:id="m84s3" n="3">
@@ -3196,7 +3209,7 @@
                         </layer>
                      </staff>
                      <tie xml:id="tjr943b" startid="#n1dp3xpr" endid="#nwjwtmb" />
-                     <dynam xml:id="dr5muv0" label="p" staff="3" startid="#n1bkbwap">p</dynam>
+                     <dynam xml:id="dr5muv0" label="p" staff="3" startid="#n1bkbwap"><rend fontstyle="normal">Piano</rend></dynam>
                   </measure>
                   <measure xml:id="m4flp26" n="86">
                      <staff xml:id="m86s1" n="1">
@@ -3264,7 +3277,7 @@
                         <layer xml:id="m88s2l1" n="1">
                            <note xml:id="nj592fs" dur="4" pname="f" oct="5" />
                            <note xml:id="n1jiddmn" dots="1" dur="4" pname="f" oct="5" />
-                           <note xml:id="n171cdt8" type="mscore-beam-none" dur="8" pname="e" oct="5" />
+                           <note xml:id="n171cdt8" dur="8" pname="e" oct="5" />
                         </layer>
                      </staff>
                      <staff xml:id="m88s3" n="3">
@@ -3302,9 +3315,9 @@
                      <staff xml:id="m90s1" n="1">
                         <layer xml:id="m90s1l1" n="1">
                            <beam>
-                              <note xml:id="n1q46t4c" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="n198ui2l" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="n1thjarz" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1q46t4c" dur="8" pname="f" oct="5" />
+                              <note xml:id="n198ui2l" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1thjarz" dur="8" pname="f" oct="5" />
                               <note xml:id="n13st6p8" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n669fmd" dur="4" pname="a" oct="5" />
@@ -3320,17 +3333,17 @@
                            <mRest xml:id="m3q6w6k" />
                         </layer>
                      </staff>
-                     <dir xml:id="d1opj94r" type="mscore-system-text" startid="#n1q46t4c">Allegro</dir>
+                     <tempo xml:id="d1opj94r" startid="#n1q46t4c">Allegro</tempo>
                   </measure>
                   <measure xml:id="m124ew5f" n="91">
                      <staff xml:id="m91s1" n="1">
                         <layer xml:id="m91s1l1" n="1">
                            <beam>
-                              <note xml:id="n10tqleg" type="mscore-beam-begin" dur="8" pname="b" oct="5">
+                              <note xml:id="n10tqleg" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n1dxus8s" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
-                              <note xml:id="n5s63u1" type="mscore-beam-mid" dur="8" pname="b" oct="5">
+                              <note xml:id="n1dxus8s" dur="8" pname="a" oct="5" />
+                              <note xml:id="n5s63u1" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n1xhnlt6" dur="8" pname="c" oct="6" />
@@ -3373,11 +3386,11 @@
                      <staff xml:id="m93s1" n="1">
                         <layer xml:id="m93s1l1" n="1">
                            <beam>
-                              <note xml:id="n1a11w7g" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n1wj2mnf" type="mscore-beam-mid" dur="8" pname="b" oct="5">
+                              <note xml:id="n1a11w7g" dur="8" pname="a" oct="5" />
+                              <note xml:id="n1wj2mnf" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="nkqk25e" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
+                              <note xml:id="nkqk25e" dur="8" pname="a" oct="5" />
                               <note xml:id="n1n90lcq" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="nqxmlmb" dur="4" pname="f" oct="5" />
@@ -3403,11 +3416,11 @@
                      <staff xml:id="m94s2" n="2">
                         <layer xml:id="m94s2l1" n="1">
                            <beam>
-                              <note xml:id="nqgnw3j" type="mscore-beam-begin" dur="8" pname="c" oct="5" />
-                              <note xml:id="n1er9olk" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="nqgnw3j" dur="8" pname="c" oct="5" />
+                              <note xml:id="n1er9olk" dur="8" pname="b" oct="4">
                                  <accid xml:id="a1onnxct" accid="n" />
                               </note>
-                              <note xml:id="n2bwdoa" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
+                              <note xml:id="n2bwdoa" dur="8" pname="c" oct="5" />
                               <note xml:id="n148muco" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="n5khacx" dur="4" pname="e" oct="5" />
@@ -3428,9 +3441,9 @@
                      <staff xml:id="m95s2" n="2">
                         <layer xml:id="m95s2l1" n="1">
                            <beam>
-                              <note xml:id="n9mz31d" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="n1azk3ki" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="n5bmilo" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="n9mz31d" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1azk3ki" dur="8" pname="e" oct="5" />
+                              <note xml:id="n5bmilo" dur="8" pname="f" oct="5" />
                               <note xml:id="ni4jpor" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="ngdjbk3" dur="4" pname="a" oct="5" />
@@ -3471,9 +3484,9 @@
                      <staff xml:id="m97s2" n="2">
                         <layer xml:id="m97s2l1" n="1">
                            <beam>
-                              <note xml:id="n8nc9zb" type="mscore-beam-begin" dur="8" pname="e" oct="5" />
-                              <note xml:id="nyr4t3u" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
-                              <note xml:id="nwfet7o" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="n8nc9zb" dur="8" pname="e" oct="5" />
+                              <note xml:id="nyr4t3u" dur="8" pname="f" oct="5" />
+                              <note xml:id="nwfet7o" dur="8" pname="e" oct="5" />
                               <note xml:id="n1hofs5e" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="n1nglgnk" dur="4" pname="c" oct="5" />
@@ -3506,7 +3519,7 @@
                            <beam>
                               <note xml:id="np6b9ib" dur="8" pname="f" oct="3" />
                               <note xml:id="n1jy8ui4" dur="8" pname="e" oct="3" />
-                              <note xml:id="n1gwzq1t" type="mscore-beam-mid" dur="8" pname="f" oct="3" />
+                              <note xml:id="n1gwzq1t" dur="8" pname="f" oct="3" />
                               <note xml:id="nk4pzly" dur="8" pname="g" oct="3" />
                            </beam>
                            <note xml:id="n1ed0i4" dur="4" pname="a" oct="3" />
@@ -3536,7 +3549,7 @@
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="nftp9zx" dur="8" pname="a" oct="3" />
-                              <note xml:id="nb3l68j" type="mscore-beam-mid" dur="8" pname="b" oct="3">
+                              <note xml:id="nb3l68j" dur="8" pname="b" oct="3">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="ns6ogk5" dur="8" pname="c" oct="4" />
@@ -3586,7 +3599,7 @@
                               <note xml:id="n1vuhva1" dur="8" pname="b" oct="3">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n1o0t20r" type="mscore-beam-mid" dur="8" pname="a" oct="3" />
+                              <note xml:id="n1o0t20r" dur="8" pname="a" oct="3" />
                               <note xml:id="n1hhxfoh" dur="8" pname="g" oct="3" />
                            </beam>
                            <note xml:id="n1h2xi5y" dur="4" pname="f" oct="3" />
@@ -3597,9 +3610,9 @@
                      <staff xml:id="m102s1" n="1">
                         <layer xml:id="m102s1l1" n="1">
                            <beam>
-                              <note xml:id="n3zt2xf" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n10zox3e" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="n1ei4dlv" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
+                              <note xml:id="n3zt2xf" dur="8" pname="a" oct="5" />
+                              <note xml:id="n10zox3e" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1ei4dlv" dur="8" pname="a" oct="5" />
                               <note xml:id="n1f2dg0x" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
@@ -3610,9 +3623,9 @@
                      <staff xml:id="m102s2" n="2">
                         <layer xml:id="m102s2l1" n="1">
                            <beam>
-                              <note xml:id="n1qzglsl" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="nxv0t3s" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="nn1vqo4" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1qzglsl" dur="8" pname="f" oct="5" />
+                              <note xml:id="nxv0t3s" dur="8" pname="e" oct="5" />
+                              <note xml:id="nn1vqo4" dur="8" pname="f" oct="5" />
                               <note xml:id="n12kpqz4" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n4vqsuu" dur="4" pname="f" oct="5" />
@@ -3628,9 +3641,9 @@
                      <staff xml:id="m103s1" n="1">
                         <layer xml:id="m103s1l1" n="1">
                            <beam>
-                              <note xml:id="n1jnbp5l" type="mscore-beam-begin" dur="8" pname="g" oct="5" />
-                              <note xml:id="nqv74nc" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
-                              <note xml:id="n7vf058" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1jnbp5l" dur="8" pname="g" oct="5" />
+                              <note xml:id="nqv74nc" dur="8" pname="f" oct="5" />
+                              <note xml:id="n7vf058" dur="8" pname="g" oct="5" />
                               <note xml:id="naf3u32" dur="8" pname="a" oct="5" />
                            </beam>
                            <note xml:id="nyd0q6r" dur="4" pname="g" oct="5" />
@@ -3639,9 +3652,9 @@
                      <staff xml:id="m103s2" n="2">
                         <layer xml:id="m103s2l1" n="1">
                            <beam>
-                              <note xml:id="n1ypv2mm" type="mscore-beam-begin" dur="8" pname="e" oct="5" />
-                              <note xml:id="nackibh" type="mscore-beam-mid" dur="8" pname="d" oct="5" />
-                              <note xml:id="nzvh6e7" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1ypv2mm" dur="8" pname="e" oct="5" />
+                              <note xml:id="nackibh" dur="8" pname="d" oct="5" />
+                              <note xml:id="nzvh6e7" dur="8" pname="e" oct="5" />
                               <note xml:id="n1mu3zuq" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="n1g3inow" dur="4" pname="e" oct="5" />
@@ -3654,17 +3667,17 @@
                            </note>
                         </layer>
                      </staff>
-                     <dynam xml:id="dbz9729" label="p" staff="1" startid="#n1jnbp5l">p</dynam>
-                     <dynam xml:id="d17v63rw" label="p" staff="2" startid="#n1ypv2mm">p</dynam>
-                     <dynam xml:id="daukn63" label="p" staff="3" startid="#n1ymig51">p</dynam>
+                     <dynam xml:id="dbz9729" label="p" staff="1" startid="#n1jnbp5l"><rend fontstyle="normal">Piano</rend></dynam>
+                     <dynam xml:id="d17v63rw" label="p" staff="2" startid="#n1ypv2mm"><rend fontstyle="normal">Piano</rend></dynam>
+                     <dynam xml:id="daukn63" label="p" staff="3" startid="#n1ymig51"><rend fontstyle="normal">Piano</rend></dynam>
                   </measure>
                   <measure xml:id="mcz74me" n="104">
                      <staff xml:id="m104s1" n="1">
                         <layer xml:id="m104s1l1" n="1">
                            <beam>
-                              <note xml:id="n1owrm81" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="n1b26nau" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="n1urvh8l" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1owrm81" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1b26nau" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1urvh8l" dur="8" pname="f" oct="5" />
                               <note xml:id="nw67vom" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n1yf6vq4" dur="4" pname="f" oct="5" />
@@ -3673,11 +3686,11 @@
                      <staff xml:id="m104s2" n="2">
                         <layer xml:id="m104s2l1" n="1">
                            <beam>
-                              <note xml:id="npwfml2" type="mscore-beam-begin" dur="8" pname="d" oct="5" />
-                              <note xml:id="nn5z70e" type="mscore-beam-mid" dur="8" pname="c" oct="5">
+                              <note xml:id="npwfml2" dur="8" pname="d" oct="5" />
+                              <note xml:id="nn5z70e" dur="8" pname="c" oct="5">
                                  <accid xml:id="az016ln" accid="s" />
                               </note>
-                              <note xml:id="nn0dyin" type="mscore-beam-mid" dur="8" pname="d" oct="5" />
+                              <note xml:id="nn0dyin" dur="8" pname="d" oct="5" />
                               <note xml:id="n1c8nbsd" dur="8" pname="e" oct="5" />
                            </beam>
                            <note xml:id="n1c128lr" dur="4" pname="d" oct="5" />
@@ -3688,9 +3701,9 @@
                            <note xml:id="n10atpiw" dots="1" dur="2" pname="d" oct="3" />
                         </layer>
                      </staff>
-                     <dynam xml:id="d1pmgr1n" label="f" staff="1" startid="#n1owrm81">f</dynam>
-                     <dynam xml:id="doj2eu2" label="f" staff="2" startid="#npwfml2">f</dynam>
-                     <dynam xml:id="dg1auin" label="f" staff="3" startid="#n10atpiw">f</dynam>
+                     <dynam xml:id="d1pmgr1n" label="f" staff="1" startid="#n1owrm81"><rend fontstyle="normal">Forte</rend></dynam>
+                     <dynam xml:id="doj2eu2" label="f" staff="2" startid="#npwfml2"><rend fontstyle="normal">Forte</rend></dynam>
+                     <dynam xml:id="dg1auin" label="f" staff="3" startid="#n10atpiw"><rend fontstyle="normal">Forte</rend></dynam>
                   </measure>
                   <measure xml:id="m9rhejh" n="105">
                      <staff xml:id="m105s1" n="1">
@@ -3725,7 +3738,7 @@
                      <staff xml:id="m106s2" n="2">
                         <layer xml:id="m106s2l1" n="1">
                            <note xml:id="n221grq" dots="1" dur="4" pname="a" oct="4" />
-                           <note xml:id="n1pv3jrq" type="mscore-beam-none" dur="8" pname="b" oct="4">
+                           <note xml:id="n1pv3jrq" dur="8" pname="b" oct="4">
                               <accid xml:id="a1xmn2h0" accid="n" />
                            </note>
                            <note xml:id="naw76wa" dur="4" pname="c" oct="5">
@@ -3745,9 +3758,9 @@
                      <staff xml:id="m107s1" n="1">
                         <layer xml:id="m107s1l1" n="1">
                            <beam>
-                              <note xml:id="n17bk9m8" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="n17v2q04" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="n1u5lfub" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
+                              <note xml:id="n17bk9m8" dur="8" pname="f" oct="5" />
+                              <note xml:id="n17v2q04" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1u5lfub" dur="8" pname="a" oct="5" />
                               <note xml:id="n1cy8fgf" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n1dgefdu" dur="4" pname="f" oct="5" />
@@ -3756,9 +3769,9 @@
                      <staff xml:id="m107s2" n="2">
                         <layer xml:id="m107s2l1" n="1">
                            <beam>
-                              <note xml:id="ns7pl99" type="mscore-beam-begin" dur="8" pname="d" oct="5" />
-                              <note xml:id="ni8hmx5" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="nkchrnc" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="ns7pl99" dur="8" pname="d" oct="5" />
+                              <note xml:id="ni8hmx5" dur="8" pname="e" oct="5" />
+                              <note xml:id="nkchrnc" dur="8" pname="f" oct="5" />
                               <note xml:id="nhops04" dur="8" pname="e" oct="5" />
                            </beam>
                            <note xml:id="n1vdctx3" dur="4" pname="d" oct="5" />
@@ -3804,11 +3817,11 @@
                      <staff xml:id="m109s1" n="1">
                         <layer xml:id="m109s1l1" n="1">
                            <beam>
-                              <note xml:id="n1a9px9j" type="mscore-beam-begin" dur="8" pname="b" oct="5">
+                              <note xml:id="n1a9px9j" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n1mpl63p" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
-                              <note xml:id="n1f2oaeh" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1mpl63p" dur="8" pname="a" oct="5" />
+                              <note xml:id="n1f2oaeh" dur="8" pname="g" oct="5" />
                               <note xml:id="n1rh5ql9" dur="8" pname="a" oct="5" />
                            </beam>
                            <note xml:id="n8exw7v" dur="4" pname="b" oct="5">
@@ -3853,9 +3866,9 @@
                      <staff xml:id="m111s1" n="1">
                         <layer xml:id="m111s1l1" n="1">
                            <beam>
-                              <note xml:id="nk6dk6k" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="nlzdia9" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="nhfeb50" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="nk6dk6k" dur="8" pname="a" oct="5" />
+                              <note xml:id="nlzdia9" dur="8" pname="g" oct="5" />
+                              <note xml:id="nhfeb50" dur="8" pname="f" oct="5" />
                               <note xml:id="n1dnbzv7" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="ngt45dd" dur="4" pname="a" oct="5" />
@@ -3899,9 +3912,9 @@
                      <staff xml:id="m113s1" n="1">
                         <layer xml:id="m113s1l1" n="1">
                            <beam>
-                              <note xml:id="n23w2qv" type="mscore-beam-begin" dur="8" pname="g" oct="5" />
-                              <note xml:id="nrwcuj1" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
-                              <note xml:id="nby1e30" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="n23w2qv" dur="8" pname="g" oct="5" />
+                              <note xml:id="nrwcuj1" dur="8" pname="f" oct="5" />
+                              <note xml:id="nby1e30" dur="8" pname="e" oct="5" />
                               <note xml:id="njfyyd1" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="n1y8k6qz" dur="4" pname="g" oct="5" />
@@ -3949,7 +3962,7 @@
                      <staff xml:id="m115s2" n="2">
                         <layer xml:id="m115s2l1" n="1">
                            <note xml:id="n9l4aml" dots="1" dur="4" pname="c" oct="5" />
-                           <note xml:id="n1isb0ab" type="mscore-beam-none" dur="8" pname="d" oct="5" />
+                           <note xml:id="n1isb0ab" dur="8" pname="d" oct="5" />
                            <note xml:id="njzeafe" dur="4" pname="e" oct="5" />
                         </layer>
                      </staff>
@@ -3967,9 +3980,9 @@
                      <staff xml:id="m116s1" n="1">
                         <layer xml:id="m116s1l1" n="1">
                            <beam>
-                              <note xml:id="nnzkzwu" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n3uqvbk" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="ndtpssn" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="nnzkzwu" dur="8" pname="a" oct="5" />
+                              <note xml:id="n3uqvbk" dur="8" pname="g" oct="5" />
+                              <note xml:id="ndtpssn" dur="8" pname="f" oct="5" />
                               <note xml:id="n31kcf2" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n1ibgs3p" dur="4" pname="a" oct="5" />
@@ -3978,9 +3991,9 @@
                      <staff xml:id="m116s2" n="2">
                         <layer xml:id="m116s2l1" n="1">
                            <beam>
-                              <note xml:id="n544tim" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="n123h7ub" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="nqulq3r" type="mscore-beam-mid" dur="8" pname="d" oct="5" />
+                              <note xml:id="n544tim" dur="8" pname="f" oct="5" />
+                              <note xml:id="n123h7ub" dur="8" pname="e" oct="5" />
+                              <note xml:id="nqulq3r" dur="8" pname="d" oct="5" />
                               <note xml:id="n12ontd7" dur="8" pname="e" oct="5" />
                            </beam>
                            <note xml:id="nzp2eg" dur="4" pname="f" oct="5" />
@@ -4032,7 +4045,7 @@
                            <beam>
                               <note xml:id="nrpdpqw" dur="8" pname="f" oct="3" />
                               <note xml:id="n1vsq32w" dur="8" pname="e" oct="3" />
-                              <note xml:id="n67k399" type="mscore-beam-mid" dur="8" pname="f" oct="3" />
+                              <note xml:id="n67k399" dur="8" pname="f" oct="3" />
                               <note xml:id="ns9qcxs" dur="8" pname="g" oct="3" />
                            </beam>
                            <note xml:id="na0mo4p" dur="4" pname="a" oct="3" />
@@ -4048,11 +4061,11 @@
                      <staff xml:id="m119s2" n="2">
                         <layer xml:id="m119s2l1" n="1">
                            <beam>
-                              <note xml:id="n2557fg" type="mscore-beam-begin" dur="8" pname="c" oct="5" />
-                              <note xml:id="nc7ylqw" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="n2557fg" dur="8" pname="c" oct="5" />
+                              <note xml:id="nc7ylqw" dur="8" pname="b" oct="4">
                                  <accid xml:id="awntvzv" accid="n" />
                               </note>
-                              <note xml:id="nluopfv" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
+                              <note xml:id="nluopfv" dur="8" pname="c" oct="5" />
                               <note xml:id="n1m35njb" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="n7u7gxw" dur="4" pname="e" oct="5" />
@@ -4069,9 +4082,9 @@
                      <staff xml:id="m120s1" n="1">
                         <layer xml:id="m120s1l1" n="1">
                            <beam>
-                              <note xml:id="n5vwa6o" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="nq2e8yb" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="n1n2h6oy" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="n5vwa6o" dur="8" pname="f" oct="5" />
+                              <note xml:id="nq2e8yb" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1n2h6oy" dur="8" pname="f" oct="5" />
                               <note xml:id="nt58vsl" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n14qum7e" dur="4" pname="a" oct="5" />
@@ -4080,9 +4093,9 @@
                      <staff xml:id="m120s2" n="2">
                         <layer xml:id="m120s2l1" n="1">
                            <beam>
-                              <note xml:id="n1aiyj68" type="mscore-beam-begin" dur="8" pname="a" oct="4" />
-                              <note xml:id="n1aa0eq0" type="mscore-beam-mid" dur="8" pname="g" oct="4" />
-                              <note xml:id="n26qvs2" type="mscore-beam-mid" dur="8" pname="a" oct="4" />
+                              <note xml:id="n1aiyj68" dur="8" pname="a" oct="4" />
+                              <note xml:id="n1aa0eq0" dur="8" pname="g" oct="4" />
+                              <note xml:id="n26qvs2" dur="8" pname="a" oct="4" />
                               <note xml:id="n1b8jhq6" dur="8" pname="b" oct="4">
                                  <accid xml:id="arj7dlp" accid="n" />
                               </note>
@@ -4101,9 +4114,9 @@
                      <staff xml:id="m121s1" n="1">
                         <layer xml:id="m121s1l1" n="1">
                            <beam>
-                              <note xml:id="nvh34b6" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n4s6p8m" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="n1if7two" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
+                              <note xml:id="nvh34b6" dur="8" pname="a" oct="5" />
+                              <note xml:id="n4s6p8m" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1if7two" dur="8" pname="a" oct="5" />
                               <note xml:id="nepa5rz" dur="8" pname="b" oct="5">
                                  <accid xml:id="a1rvrqu7" accid="n" />
                               </note>
@@ -4114,11 +4127,11 @@
                      <staff xml:id="m121s2" n="2">
                         <layer xml:id="m121s2l1" n="1">
                            <beam>
-                              <note xml:id="nrwhucx" type="mscore-beam-begin" dur="8" pname="c" oct="5" />
-                              <note xml:id="njg2c9g" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="nrwhucx" dur="8" pname="c" oct="5" />
+                              <note xml:id="njg2c9g" dur="8" pname="b" oct="4">
                                  <accid xml:id="a9u71kx" accid="n" />
                               </note>
-                              <note xml:id="nz8tofp" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
+                              <note xml:id="nz8tofp" dur="8" pname="c" oct="5" />
                               <note xml:id="nagr17c" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="ni0y4kn" dur="4" pname="e" oct="5" />
@@ -4158,9 +4171,9 @@
                      <staff xml:id="m123s1" n="1">
                         <layer xml:id="m123s1l1" n="1">
                            <beam>
-                              <note xml:id="n7ac1tx" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="n1oqwlw4" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="n12tdspk" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="n7ac1tx" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1oqwlw4" dur="8" pname="e" oct="5" />
+                              <note xml:id="n12tdspk" dur="8" pname="f" oct="5" />
                               <note xml:id="nn205pe" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n1kxc5zm" dur="4" pname="f" oct="5" />
@@ -4185,9 +4198,9 @@
                      <staff xml:id="m124s1" n="1">
                         <layer xml:id="m124s1l1" n="1">
                            <beam>
-                              <note xml:id="n1a9fnlo" type="mscore-beam-begin" dur="8" pname="e" oct="5" />
-                              <note xml:id="nshbv4p" type="mscore-beam-mid" dur="8" pname="d" oct="5" />
-                              <note xml:id="n1hr6f5" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1a9fnlo" dur="8" pname="e" oct="5" />
+                              <note xml:id="nshbv4p" dur="8" pname="d" oct="5" />
+                              <note xml:id="n1hr6f5" dur="8" pname="e" oct="5" />
                               <note xml:id="n188upwy" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="ntopb9c" dur="4" pname="e" oct="5" />
@@ -4196,11 +4209,11 @@
                      <staff xml:id="m124s2" n="2">
                         <layer xml:id="m124s2l1" n="1">
                            <beam>
-                              <note xml:id="n1v70r5g" type="mscore-beam-begin" dur="8" pname="c" oct="5" />
-                              <note xml:id="n1uqysf7" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="n1v70r5g" dur="8" pname="c" oct="5" />
+                              <note xml:id="n1uqysf7" dur="8" pname="b" oct="4">
                                  <accid xml:id="a4cc0l9" accid="n" />
                               </note>
-                              <note xml:id="nsscj44" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
+                              <note xml:id="nsscj44" dur="8" pname="c" oct="5" />
                               <note xml:id="ny35t7" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="n1yhqv4a" dur="4" pname="c" oct="5" />
@@ -4240,11 +4253,11 @@
                      <staff xml:id="m126s1" n="1">
                         <layer xml:id="m126s1l1" n="1">
                            <beam>
-                              <note xml:id="n1050eye" type="mscore-beam-begin" dur="8" pname="c" oct="5" />
-                              <note xml:id="n1arktci" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="n1050eye" dur="8" pname="c" oct="5" />
+                              <note xml:id="n1arktci" dur="8" pname="b" oct="4">
                                  <accid xml:id="a1rvtjm1" accid="n" />
                               </note>
-                              <note xml:id="nw6ci5o" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
+                              <note xml:id="nw6ci5o" dur="8" pname="c" oct="5" />
                               <note xml:id="n1c1s87q" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="n1v975k8" dur="4" pname="e" oct="5" />
@@ -4265,9 +4278,9 @@
                      <staff xml:id="m127s1" n="1">
                         <layer xml:id="m127s1l1" n="1">
                            <beam>
-                              <note xml:id="nknja63" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="n1y9q8h5" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="nul5ev5" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="nknja63" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1y9q8h5" dur="8" pname="e" oct="5" />
+                              <note xml:id="nul5ev5" dur="8" pname="f" oct="5" />
                               <note xml:id="n19kulyj" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n11mmswk" dur="4" pname="a" oct="5" />
@@ -4289,8 +4302,8 @@
                         <layer xml:id="m128s1l1" n="1">
                            <beam>
                               <note xml:id="n1immxsx" dur="8" pname="a" oct="4" />
-                              <note xml:id="n38drp4" type="mscore-beam-mid" dur="8" pname="g" oct="4" />
-                              <note xml:id="n1gh7kmr" type="mscore-beam-mid" dur="8" pname="a" oct="4" />
+                              <note xml:id="n38drp4" dur="8" pname="g" oct="4" />
+                              <note xml:id="n1gh7kmr" dur="8" pname="a" oct="4" />
                               <note xml:id="n10ooyo6" dur="8" pname="b" oct="4">
                                  <accid accid.ges="f" />
                               </note>
@@ -4301,9 +4314,9 @@
                      <staff xml:id="m128s2" n="2">
                         <layer xml:id="m128s2l1" n="1">
                            <beam>
-                              <note xml:id="n1y4ycdk" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="n15394h0" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="n10srg9m" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1y4ycdk" dur="8" pname="f" oct="5" />
+                              <note xml:id="n15394h0" dur="8" pname="e" oct="5" />
+                              <note xml:id="n10srg9m" dur="8" pname="f" oct="5" />
                               <note xml:id="n1tfds0h" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="ns5rgoo" dur="4" pname="a" oct="5" />
@@ -4323,7 +4336,7 @@
                               <note xml:id="n71di77" dur="8" pname="b" oct="4">
                                  <accid xml:id="a1yrfyw4" accid="n" />
                               </note>
-                              <note xml:id="n1lcoygm" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
+                              <note xml:id="n1lcoygm" dur="8" pname="c" oct="5" />
                               <note xml:id="n1g9br9m" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="na7r41t" dur="4" pname="e" oct="5" />
@@ -4332,9 +4345,9 @@
                      <staff xml:id="m129s2" n="2">
                         <layer xml:id="m129s2l1" n="1">
                            <beam>
-                              <note xml:id="nt6m17d" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n1bxc3px" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="n1ph7um2" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
+                              <note xml:id="nt6m17d" dur="8" pname="a" oct="5" />
+                              <note xml:id="n1bxc3px" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1ph7um2" dur="8" pname="a" oct="5" />
                               <note xml:id="n5vnd09" dur="8" pname="b" oct="5">
                                  <accid xml:id="a1iqa5yp" accid="n" />
                               </note>
@@ -4366,7 +4379,7 @@
                               <note xml:id="n1vznjp6" dur="8" pname="b" oct="2">
                                  <accid xml:id="a1p5h9z3" accid="n" />
                               </note>
-                              <note xml:id="nawv4k7" type="mscore-beam-mid" dur="8" pname="c" oct="3" />
+                              <note xml:id="nawv4k7" dur="8" pname="c" oct="3" />
                               <note xml:id="nbgzq7j" dur="8" pname="d" oct="3" />
                            </beam>
                            <note xml:id="nb9jusj" dur="4" pname="e" oct="3" />
@@ -4389,7 +4402,7 @@
                            <beam>
                               <note xml:id="n1rjw6in" dur="8" pname="f" oct="3" />
                               <note xml:id="n1w5lgp1" dur="8" pname="e" oct="3" />
-                              <note xml:id="n3df1dd" type="mscore-beam-mid" dur="8" pname="f" oct="3" />
+                              <note xml:id="n3df1dd" dur="8" pname="f" oct="3" />
                               <note xml:id="n16gnlzd" dur="8" pname="g" oct="3" />
                            </beam>
                            <note xml:id="n144s8l1" dur="4" pname="a" oct="3" />
@@ -4400,9 +4413,9 @@
                      <staff xml:id="m132s1" n="1">
                         <layer xml:id="m132s1l1" n="1">
                            <beam>
-                              <note xml:id="n11exmsw" type="mscore-beam-begin" dur="8" pname="e" oct="5" />
-                              <note xml:id="n1cvjjm0" type="mscore-beam-mid" dur="8" pname="d" oct="5" />
-                              <note xml:id="nhsxkrh" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="n11exmsw" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1cvjjm0" dur="8" pname="d" oct="5" />
+                              <note xml:id="nhsxkrh" dur="8" pname="e" oct="5" />
                               <note xml:id="n1kq3tls" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="nvl2ruv" dur="4" pname="g" oct="5" />
@@ -4411,11 +4424,11 @@
                      <staff xml:id="m132s2" n="2">
                         <layer xml:id="m132s2l1" n="1">
                            <beam>
-                              <note xml:id="nczk0qn" type="mscore-beam-begin" dur="8" pname="c" oct="5" />
-                              <note xml:id="n1gh8ui7" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="nczk0qn" dur="8" pname="c" oct="5" />
+                              <note xml:id="n1gh8ui7" dur="8" pname="b" oct="4">
                                  <accid xml:id="aesa93e" accid="n" />
                               </note>
-                              <note xml:id="nquzyb" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
+                              <note xml:id="nquzyb" dur="8" pname="c" oct="5" />
                               <note xml:id="n1xv49n3" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="n8h4zep" dur="4" pname="e" oct="5" />
@@ -4434,9 +4447,9 @@
                      <staff xml:id="m133s1" n="1">
                         <layer xml:id="m133s1l1" n="1">
                            <beam>
-                              <note xml:id="nn9yrcn" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="na2rtid" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="n1j76y4n" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
+                              <note xml:id="nn9yrcn" dur="8" pname="a" oct="5" />
+                              <note xml:id="na2rtid" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1j76y4n" dur="8" pname="a" oct="5" />
                               <note xml:id="nuk6kl1" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
@@ -4447,9 +4460,9 @@
                      <staff xml:id="m133s2" n="2">
                         <layer xml:id="m133s2l1" n="1">
                            <beam>
-                              <note xml:id="nhpo8js" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="n1xbmi7" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="nmcs86i" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="nhpo8js" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1xbmi7" dur="8" pname="e" oct="5" />
+                              <note xml:id="nmcs86i" dur="8" pname="f" oct="5" />
                               <note xml:id="nx2qfj7" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="npyj9hy" dur="4" pname="a" oct="5" />
@@ -4487,9 +4500,9 @@
                      <staff xml:id="m135s1" n="1">
                         <layer xml:id="m135s1l1" n="1">
                            <beam>
-                              <note xml:id="n1wntmbm" type="mscore-beam-begin" dur="8" pname="f" oct="4" />
-                              <note xml:id="nhftd3r" type="mscore-beam-mid" dur="8" pname="e" oct="4" />
-                              <note xml:id="nxr0ap2" type="mscore-beam-mid" dur="8" pname="f" oct="4" />
+                              <note xml:id="n1wntmbm" dur="8" pname="f" oct="4" />
+                              <note xml:id="nhftd3r" dur="8" pname="e" oct="4" />
+                              <note xml:id="nxr0ap2" dur="8" pname="f" oct="4" />
                               <note xml:id="n9kkz07" dur="8" pname="g" oct="4" />
                            </beam>
                            <note xml:id="nqgd3uv" dur="4" pname="a" oct="4" />
@@ -4510,11 +4523,11 @@
                      <staff xml:id="m136s1" n="1">
                         <layer xml:id="m136s1l1" n="1">
                            <beam>
-                              <note xml:id="nmv38un" type="mscore-beam-begin" dur="8" pname="b" oct="4">
+                              <note xml:id="nmv38un" dur="8" pname="b" oct="4">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n1xq9cif" type="mscore-beam-mid" dur="8" pname="a" oct="4" />
-                              <note xml:id="negfmys" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="n1xq9cif" dur="8" pname="a" oct="4" />
+                              <note xml:id="negfmys" dur="8" pname="b" oct="4">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n63nok2" dur="8" pname="c" oct="5" />
@@ -4557,11 +4570,11 @@
                      <staff xml:id="m138s1" n="1">
                         <layer xml:id="m138s1l1" n="1">
                            <beam>
-                              <note xml:id="n7x639t" type="mscore-beam-begin" dur="8" pname="a" oct="4" />
-                              <note xml:id="n14d525s" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="n7x639t" dur="8" pname="a" oct="4" />
+                              <note xml:id="n14d525s" dur="8" pname="b" oct="4">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="ntq240w" type="mscore-beam-mid" dur="8" pname="a" oct="4" />
+                              <note xml:id="ntq240w" dur="8" pname="a" oct="4" />
                               <note xml:id="n133o8ky" dur="8" pname="g" oct="4" />
                            </beam>
                            <note xml:id="n34gi30" dur="4" pname="f" oct="4" />
@@ -4588,11 +4601,11 @@
                      <staff xml:id="m139s2" n="2">
                         <layer xml:id="m139s2l1" n="1">
                            <beam>
-                              <note xml:id="n4y7o6w" type="mscore-beam-begin" dur="8" pname="c" oct="5" />
-                              <note xml:id="n1txuada" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="n4y7o6w" dur="8" pname="c" oct="5" />
+                              <note xml:id="n1txuada" dur="8" pname="b" oct="4">
                                  <accid xml:id="a1lexrsk" accid="n" />
                               </note>
-                              <note xml:id="nrslzr9" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
+                              <note xml:id="nrslzr9" dur="8" pname="c" oct="5" />
                               <note xml:id="n1lxo1op" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="nzr3e4x" dur="4" pname="e" oct="5" />
@@ -4613,9 +4626,9 @@
                      <staff xml:id="m140s2" n="2">
                         <layer xml:id="m140s2l1" n="1">
                            <beam>
-                              <note xml:id="nw0hqgs" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="noqdt13" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="n161q7op" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="nw0hqgs" dur="8" pname="f" oct="5" />
+                              <note xml:id="noqdt13" dur="8" pname="e" oct="5" />
+                              <note xml:id="n161q7op" dur="8" pname="f" oct="5" />
                               <note xml:id="n1mtlkv8" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n18b5mtx" dur="4" pname="a" oct="5" />
@@ -4656,9 +4669,9 @@
                      <staff xml:id="m142s2" n="2">
                         <layer xml:id="m142s2l1" n="1">
                            <beam>
-                              <note xml:id="n1ypt0fs" type="mscore-beam-begin" dur="8" pname="e" oct="5" />
-                              <note xml:id="n1ucyw9a" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
-                              <note xml:id="n1rtshuy" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1ypt0fs" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1ucyw9a" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1rtshuy" dur="8" pname="e" oct="5" />
                               <note xml:id="nh7qiko" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="ntg79hr" dur="4" pname="c" oct="5" />
@@ -4680,7 +4693,7 @@
                      <staff xml:id="m143s2" n="2">
                         <layer xml:id="m143s2l1" n="1">
                            <note xml:id="n1abvxft" dots="1" dur="4" pname="a" oct="4" />
-                           <note xml:id="n17brzyz" type="mscore-beam-none" dur="8" pname="b" oct="4">
+                           <note xml:id="n17brzyz" dur="8" pname="b" oct="4">
                               <accid accid.ges="f" />
                            </note>
                            <note xml:id="n35es5r" dur="4" pname="c" oct="5" />
@@ -4691,7 +4704,7 @@
                            <beam>
                               <note xml:id="n1b35lrd" dur="8" pname="f" oct="3" />
                               <note xml:id="n1fwr2q" dur="8" pname="e" oct="3" />
-                              <note xml:id="n11665qt" type="mscore-beam-mid" dur="8" pname="f" oct="3" />
+                              <note xml:id="n11665qt" dur="8" pname="f" oct="3" />
                               <note xml:id="nvm3aun" dur="8" pname="g" oct="3" />
                            </beam>
                            <note xml:id="nvfhgpq" dur="4" pname="a" oct="3" />
@@ -4710,7 +4723,7 @@
                      <staff xml:id="m144s2" n="2">
                         <layer xml:id="m144s2l1" n="1">
                            <note xml:id="n1k5vqmk" dots="1" dur="4" pname="d" oct="5" />
-                           <note xml:id="nz6zjkw" type="mscore-beam-none" dur="8" pname="e" oct="5" />
+                           <note xml:id="nz6zjkw" dur="8" pname="e" oct="5" />
                            <note xml:id="n3l7s4s" dur="4" pname="f" oct="5" />
                         </layer>
                      </staff>
@@ -4721,7 +4734,7 @@
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="nz0riul" dur="8" pname="a" oct="3" />
-                              <note xml:id="n7tz9x" type="mscore-beam-mid" dur="8" pname="b" oct="3">
+                              <note xml:id="n7tz9x" dur="8" pname="b" oct="3">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n120unr4" dur="8" pname="c" oct="4" />
@@ -4770,7 +4783,7 @@
                               <note xml:id="n1wtv537" dur="8" pname="b" oct="3">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n1d2afxs" type="mscore-beam-mid" dur="8" pname="a" oct="3" />
+                              <note xml:id="n1d2afxs" dur="8" pname="a" oct="3" />
                               <note xml:id="n1fptsc9" dur="8" pname="g" oct="3" />
                            </beam>
                            <note xml:id="n1bd86fm" dur="4" pname="f" oct="3" />
@@ -4783,7 +4796,7 @@
                            <beam>
                               <note xml:id="n82lgyg" dur="8" pname="f" oct="5" />
                               <note xml:id="n1b7wrg9" dur="8" pname="g" oct="5" />
-                              <note xml:id="nciqs0o" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="nciqs0o" dur="8" pname="f" oct="5" />
                               <note xml:id="n1guh5xw" dur="8" pname="e" oct="5" />
                            </beam>
                            <note xml:id="n1jgg4vv" dur="4" pname="d" oct="5" />
@@ -4792,11 +4805,11 @@
                      <staff xml:id="m147s2" n="2">
                         <layer xml:id="m147s2l1" n="1">
                            <beam>
-                              <note xml:id="nj1ks2q" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n1bwfhyx" type="mscore-beam-mid" dur="8" pname="b" oct="5">
+                              <note xml:id="nj1ks2q" dur="8" pname="a" oct="5" />
+                              <note xml:id="n1bwfhyx" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="nxh8btb" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
+                              <note xml:id="nxh8btb" dur="8" pname="a" oct="5" />
                               <note xml:id="n1oq48dv" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n6s0zo0" dur="4" pname="f" oct="5" />
@@ -4826,7 +4839,7 @@
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n1vhdnsg" dur="8" pname="c" oct="4" />
-                              <note xml:id="n1lvrx7w" type="mscore-beam-mid" dur="8" pname="b" oct="3">
+                              <note xml:id="n1lvrx7w" dur="8" pname="b" oct="3">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n1rakboc" dur="8" pname="a" oct="3" />
@@ -4841,7 +4854,7 @@
                            <beam>
                               <note xml:id="n5cbe4v" dur="8" pname="g" oct="5" />
                               <note xml:id="n12wugd8" dur="8" pname="a" oct="5" />
-                              <note xml:id="nannemg" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
+                              <note xml:id="nannemg" dur="8" pname="g" oct="5" />
                               <note xml:id="nmiwfoz" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="nbbhlri" dur="4" pname="e" oct="5" />
@@ -4850,11 +4863,11 @@
                      <staff xml:id="m149s2" n="2">
                         <layer xml:id="m149s2l1" n="1">
                            <beam>
-                              <note xml:id="n1e2e42h" type="mscore-beam-begin" dur="8" pname="b" oct="5">
+                              <note xml:id="n1e2e42h" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n14pvmlb" type="mscore-beam-mid" dur="8" pname="c" oct="6" />
-                              <note xml:id="n10bxluv" type="mscore-beam-mid" dur="8" pname="b" oct="5">
+                              <note xml:id="n14pvmlb" dur="8" pname="c" oct="6" />
+                              <note xml:id="n10bxluv" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n37hizj" dur="8" pname="a" oct="5" />
@@ -4885,7 +4898,7 @@
                            <beam>
                               <note xml:id="nj25yxj" dur="8" pname="c" oct="4" />
                               <note xml:id="n1f8xvqq" dur="8" pname="d" oct="4" />
-                              <note xml:id="n13hqkxd" type="mscore-beam-mid" dur="8" pname="c" oct="4" />
+                              <note xml:id="n13hqkxd" dur="8" pname="c" oct="4" />
                               <note xml:id="n12pco74" dur="8" pname="b" oct="3">
                                  <accid accid.ges="f" />
                               </note>
@@ -4902,7 +4915,7 @@
                               <note xml:id="nuepqbp" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="nb2r3m6" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
+                              <note xml:id="nb2r3m6" dur="8" pname="a" oct="5" />
                               <note xml:id="nwo5btp" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="nahh1x5" dur="4" pname="f" oct="5" />
@@ -4911,9 +4924,9 @@
                      <staff xml:id="m151s2" n="2">
                         <layer xml:id="m151s2l1" n="1">
                            <beam>
-                              <note xml:id="n170avh2" type="mscore-beam-begin" dur="8" pname="c" oct="6" />
-                              <note xml:id="n7cpcgy" type="mscore-beam-mid" dur="8" pname="d" oct="6" />
-                              <note xml:id="n151zaj7" type="mscore-beam-mid" dur="8" pname="c" oct="6" />
+                              <note xml:id="n170avh2" dur="8" pname="c" oct="6" />
+                              <note xml:id="n7cpcgy" dur="8" pname="d" oct="6" />
+                              <note xml:id="n151zaj7" dur="8" pname="c" oct="6" />
                               <note xml:id="nc1ca7z" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
@@ -4943,7 +4956,7 @@
                            <beam>
                               <note xml:id="n14a832u" dur="8" pname="d" oct="4" />
                               <note xml:id="n18po7ov" dur="8" pname="e" oct="4" />
-                              <note xml:id="nlra2xa" type="mscore-beam-mid" dur="8" pname="d" oct="4" />
+                              <note xml:id="nlra2xa" dur="8" pname="d" oct="4" />
                               <note xml:id="n1tsgmcm" dur="8" pname="c" oct="4" />
                            </beam>
                            <note xml:id="nsxd21n" dur="4" pname="b" oct="3">
@@ -4958,7 +4971,7 @@
                            <beam>
                               <note xml:id="n55es9h" dur="8" pname="g" oct="5" />
                               <note xml:id="nsyoz7y" dur="8" pname="a" oct="5" />
-                              <note xml:id="n1ltp2hr" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1ltp2hr" dur="8" pname="g" oct="5" />
                               <note xml:id="n1hrzqun" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="nl054e4" dur="4" pname="e" oct="5" />
@@ -4967,9 +4980,9 @@
                      <staff xml:id="m153s2" n="2">
                         <layer xml:id="m153s2l1" n="1">
                            <beam>
-                              <note xml:id="nr1mrsp" type="mscore-beam-begin" dur="8" pname="e" oct="5" />
-                              <note xml:id="nrtdl96" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
-                              <note xml:id="n1biona7" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="nr1mrsp" dur="8" pname="e" oct="5" />
+                              <note xml:id="nrtdl96" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1biona7" dur="8" pname="e" oct="5" />
                               <note xml:id="nfptwfh" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="nx8grui" dur="4" pname="c" oct="5">
@@ -4993,9 +5006,9 @@
                      <staff xml:id="m154s2" n="2">
                         <layer xml:id="m154s2l1" n="1">
                            <beam>
-                              <note xml:id="nyig5fw" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n11v4dsr" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="n1u1r8y8" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="nyig5fw" dur="8" pname="a" oct="5" />
+                              <note xml:id="n11v4dsr" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1u1r8y8" dur="8" pname="f" oct="5" />
                               <note xml:id="n1t1g8c" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n1b481a0" dur="4" pname="a" oct="5" />
@@ -5040,9 +5053,9 @@
                      <staff xml:id="m156s2" n="2">
                         <layer xml:id="m156s2l1" n="1">
                            <beam>
-                              <note xml:id="n19937wp" type="mscore-beam-begin" dur="8" pname="g" oct="5" />
-                              <note xml:id="n1sg5dg7" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
-                              <note xml:id="n1y38vjc" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="n19937wp" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1sg5dg7" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1y38vjc" dur="8" pname="e" oct="5" />
                               <note xml:id="n1na4ys5" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="nqjwhnd" dur="4" pname="g" oct="5" />
@@ -5091,9 +5104,9 @@
                      <staff xml:id="m158s2" n="2">
                         <layer xml:id="m158s2l1" n="1">
                            <beam>
-                              <note xml:id="n1q5hv85" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n1bcjgco" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="n1zd8nl" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1q5hv85" dur="8" pname="a" oct="5" />
+                              <note xml:id="n1bcjgco" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1zd8nl" dur="8" pname="f" oct="5" />
                               <note xml:id="n1jd4gru" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n1ot2m9g" dur="4" pname="a" oct="5" />
@@ -5143,7 +5156,7 @@
                               <note xml:id="n15rzu06" dur="8" pname="b" oct="4">
                                  <accid xml:id="a19z4t0g" accid="n" />
                               </note>
-                              <note xml:id="ns9ncsv" type="mscore-beam-mid" dur="8" pname="c" oct="5">
+                              <note xml:id="ns9ncsv" dur="8" pname="c" oct="5">
                                  <accid accid.ges="s" />
                               </note>
                               <note xml:id="n42ge65" dur="8" pname="d" oct="5" />
@@ -5156,9 +5169,9 @@
                      <staff xml:id="m160s2" n="2">
                         <layer xml:id="m160s2l1" n="1">
                            <beam>
-                              <note xml:id="n1r7l4yu" type="mscore-beam-begin" dur="8" pname="e" oct="5" />
-                              <note xml:id="nv5wvp1" type="mscore-beam-mid" dur="8" pname="d" oct="5" />
-                              <note xml:id="nywfqq2" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1r7l4yu" dur="8" pname="e" oct="5" />
+                              <note xml:id="nv5wvp1" dur="8" pname="d" oct="5" />
+                              <note xml:id="nywfqq2" dur="8" pname="e" oct="5" />
                               <note xml:id="noqnk9h" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="n1oo193a" dur="4" pname="e" oct="5" />
@@ -5193,9 +5206,9 @@
                      <staff xml:id="m162s1" n="1">
                         <layer xml:id="m162s1l1" n="1">
                            <beam>
-                              <note xml:id="n1yj6d70" type="mscore-beam-begin" dur="8" pname="d" oct="6" />
-                              <note xml:id="n1l1jp8c" type="mscore-beam-mid" dur="8" pname="c" oct="6" />
-                              <note xml:id="ni03ihx" type="mscore-beam-mid" dur="8" pname="b" oct="5">
+                              <note xml:id="n1yj6d70" dur="8" pname="d" oct="6" />
+                              <note xml:id="n1l1jp8c" dur="8" pname="c" oct="6" />
+                              <note xml:id="ni03ihx" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="nr9lh6" dur="8" pname="c" oct="6" />
@@ -5213,7 +5226,7 @@
                            <mRest xml:id="m1rvvf5v" />
                         </layer>
                      </staff>
-                     <dir xml:id="dbl7a26" type="mscore-system-text" startid="#n1yj6d70">Adagio</dir>
+                     <tempo xml:id="dbl7a26" startid="#n1yj6d70">Adagio</tempo>
                      <slur xml:id="s13c0o68" startid="#n1yj6d70" endid="#n17ti6wr" />
                   </measure>
                   <measure xml:id="mtczx4e" n="163">
@@ -5239,11 +5252,11 @@
                      <staff xml:id="m164s1" n="1">
                         <layer xml:id="m164s1l1" n="1">
                            <beam>
-                              <note xml:id="ngr6u09" type="mscore-beam-begin" dur="8" pname="c" oct="6" />
-                              <note xml:id="n1of08jz" type="mscore-beam-mid" dur="8" pname="b" oct="5">
+                              <note xml:id="ngr6u09" dur="8" pname="c" oct="6" />
+                              <note xml:id="n1of08jz" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n15nues2" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
+                              <note xml:id="n15nues2" dur="8" pname="a" oct="5" />
                               <note xml:id="nax367c" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
@@ -5289,11 +5302,11 @@
                      <staff xml:id="m166s1" n="1">
                         <layer xml:id="m166s1l1" n="1">
                            <beam>
-                              <note xml:id="n1tq5wt2" type="mscore-beam-begin" dur="8" pname="b" oct="5">
+                              <note xml:id="n1tq5wt2" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
-                              <note xml:id="n1kkdsyg" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
-                              <note xml:id="n1x21mp5" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1kkdsyg" dur="8" pname="a" oct="5" />
+                              <note xml:id="n1x21mp5" dur="8" pname="g" oct="5" />
                               <note xml:id="n1c1v9tl" dur="8" pname="a" oct="5" />
                            </beam>
                            <note xml:id="nrg7qw4" dur="4" pname="b" oct="5">
@@ -5339,9 +5352,9 @@
                      <staff xml:id="m168s1" n="1">
                         <layer xml:id="m168s1l1" n="1">
                            <beam>
-                              <note xml:id="n26b4ps" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n11iy6ib" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="n1dk5cas" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="n26b4ps" dur="8" pname="a" oct="5" />
+                              <note xml:id="n11iy6ib" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1dk5cas" dur="8" pname="f" oct="5" />
                               <note xml:id="n1kwzr14" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="nr1yldp" dur="4" pname="a" oct="5">
@@ -5424,11 +5437,11 @@
                      <staff xml:id="m172s1" n="1">
                         <layer xml:id="m172s1l1" n="1">
                            <beam>
-                              <note xml:id="n1n3vuf3" type="mscore-beam-begin" dur="8" pname="e" oct="5">
+                              <note xml:id="n1n3vuf3" dur="8" pname="e" oct="5">
                                  <accid xml:id="a1h8t30c" accid="f" />
                               </note>
-                              <note xml:id="nru5qb6" type="mscore-beam-mid" dur="8" pname="d" oct="5" />
-                              <note xml:id="n9q64ta" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
+                              <note xml:id="nru5qb6" dur="8" pname="d" oct="5" />
+                              <note xml:id="n9q64ta" dur="8" pname="c" oct="5" />
                               <note xml:id="n1o6swk3" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="n1bhll9x" dur="4" pname="e" oct="5">
@@ -5475,11 +5488,11 @@
                      <staff xml:id="m174s1" n="1">
                         <layer xml:id="m174s1l1" n="1">
                            <beam>
-                              <note xml:id="n67ipeb" type="mscore-beam-begin" dur="8" pname="d" oct="5">
+                              <note xml:id="n67ipeb" dur="8" pname="d" oct="5">
                                  <accid xml:id="a1px8pxz" accid="f" />
                               </note>
-                              <note xml:id="n1smwoh4" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
-                              <note xml:id="nv0nspb" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="n1smwoh4" dur="8" pname="c" oct="5" />
+                              <note xml:id="nv0nspb" dur="8" pname="b" oct="4">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="nkn5b3f" dur="8" pname="c" oct="5" />
@@ -5531,11 +5544,11 @@
                      <staff xml:id="m176s1" n="1">
                         <layer xml:id="m176s1l1" n="1">
                            <beam>
-                              <note xml:id="neiwv1a" type="mscore-beam-begin" dur="8" pname="e" oct="5">
+                              <note xml:id="neiwv1a" dur="8" pname="e" oct="5">
                                  <accid xml:id="a1dxj8tj" accid="n" />
                               </note>
-                              <note xml:id="n1stn7g2" type="mscore-beam-mid" dur="8" pname="d" oct="5" />
-                              <note xml:id="na3jtuo" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1stn7g2" dur="8" pname="d" oct="5" />
+                              <note xml:id="na3jtuo" dur="8" pname="e" oct="5" />
                               <note xml:id="nuji0ym" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="ngx3d7k" dur="4" pname="g" oct="5" />
@@ -5544,11 +5557,11 @@
                      <staff xml:id="m176s2" n="2">
                         <layer xml:id="m176s2l1" n="1">
                            <beam>
-                              <note xml:id="nx7ejs4" type="mscore-beam-begin" dur="8" pname="c" oct="5" />
-                              <note xml:id="nhm4j8" type="mscore-beam-mid" dur="8" pname="b" oct="4">
+                              <note xml:id="nx7ejs4" dur="8" pname="c" oct="5" />
+                              <note xml:id="nhm4j8" dur="8" pname="b" oct="4">
                                  <accid xml:id="am7tko8" accid="n" />
                               </note>
-                              <note xml:id="nkgijnw" type="mscore-beam-mid" dur="8" pname="c" oct="5" />
+                              <note xml:id="nkgijnw" dur="8" pname="c" oct="5" />
                               <note xml:id="n1lhalik" dur="8" pname="d" oct="5" />
                            </beam>
                            <note xml:id="nkbybkl" dur="4" pname="e" oct="5" />
@@ -5563,15 +5576,15 @@
                            <note xml:id="n1xmg08d" dur="4" pname="c" oct="3" />
                         </layer>
                      </staff>
-                     <dir xml:id="dft50ob" type="mscore-system-text" startid="#neiwv1a">Allegro</dir>
+                     <tempo xml:id="dft50ob" startid="#neiwv1a">Allegro</tempo>
                   </measure>
                   <measure xml:id="m13rltjv" n="177">
                      <staff xml:id="m177s1" n="1">
                         <layer xml:id="m177s1l1" n="1">
                            <beam>
-                              <note xml:id="n1k3xcy8" type="mscore-beam-begin" dur="8" pname="a" oct="5" />
-                              <note xml:id="n280yjx" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
-                              <note xml:id="n1df86i0" type="mscore-beam-mid" dur="8" pname="a" oct="5" />
+                              <note xml:id="n1k3xcy8" dur="8" pname="a" oct="5" />
+                              <note xml:id="n280yjx" dur="8" pname="g" oct="5" />
+                              <note xml:id="n1df86i0" dur="8" pname="a" oct="5" />
                               <note xml:id="n1mc2pgu" dur="8" pname="b" oct="5">
                                  <accid accid.ges="f" />
                               </note>
@@ -5582,9 +5595,9 @@
                      <staff xml:id="m177s2" n="2">
                         <layer xml:id="m177s2l1" n="1">
                            <beam>
-                              <note xml:id="n1s4okk0" type="mscore-beam-begin" dur="8" pname="f" oct="5" />
-                              <note xml:id="nzvxn6i" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
-                              <note xml:id="n1khyhb2" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
+                              <note xml:id="n1s4okk0" dur="8" pname="f" oct="5" />
+                              <note xml:id="nzvxn6i" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1khyhb2" dur="8" pname="f" oct="5" />
                               <note xml:id="n19eyot9" dur="8" pname="g" oct="5" />
                            </beam>
                            <note xml:id="n1lqy0h1" dur="4" pname="a" oct="5" />
@@ -5601,9 +5614,9 @@
                      <staff xml:id="m178s1" n="1">
                         <layer xml:id="m178s1l1" n="1">
                            <beam>
-                              <note xml:id="n60k67o" type="mscore-beam-begin" dur="8" pname="g" oct="5" />
-                              <note xml:id="noi52tf" type="mscore-beam-mid" dur="8" pname="f" oct="5" />
-                              <note xml:id="nt2s5k4" type="mscore-beam-mid" dur="8" pname="g" oct="5" />
+                              <note xml:id="n60k67o" dur="8" pname="g" oct="5" />
+                              <note xml:id="noi52tf" dur="8" pname="f" oct="5" />
+                              <note xml:id="nt2s5k4" dur="8" pname="g" oct="5" />
                               <note xml:id="n1fkaobk" dur="8" pname="a" oct="5" />
                            </beam>
                            <note xml:id="nq57n6z" dur="4" pname="g" oct="5" />
@@ -5612,9 +5625,9 @@
                      <staff xml:id="m178s2" n="2">
                         <layer xml:id="m178s2l1" n="1">
                            <beam>
-                              <note xml:id="n1mof91m" type="mscore-beam-begin" dur="8" pname="e" oct="5" />
-                              <note xml:id="n1v8cdh" type="mscore-beam-mid" dur="8" pname="d" oct="5" />
-                              <note xml:id="n1v83d64" type="mscore-beam-mid" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1mof91m" dur="8" pname="e" oct="5" />
+                              <note xml:id="n1v8cdh" dur="8" pname="d" oct="5" />
+                              <note xml:id="n1v83d64" dur="8" pname="e" oct="5" />
                               <note xml:id="n1oidr8u" dur="8" pname="f" oct="5" />
                            </beam>
                            <note xml:id="nqyf3cg" dur="4" pname="e" oct="5" />
@@ -5654,7 +5667,7 @@
                      <staff xml:id="m180s2" n="2">
                         <layer xml:id="m180s2l1" n="1">
                            <note xml:id="n7qf2r7" dots="1" dur="4" pname="a" oct="4" />
-                           <note xml:id="n1ow2jzi" type="mscore-beam-none" dur="8" pname="b" oct="4">
+                           <note xml:id="n1ow2jzi" dur="8" pname="b" oct="4">
                               <accid accid.ges="f" />
                            </note>
                            <note xml:id="ndntzuu" dur="4" pname="c" oct="5" />
@@ -5665,7 +5678,7 @@
                            <beam>
                               <note xml:id="ngpjnf0" dur="8" pname="f" oct="3" />
                               <note xml:id="nfshs1n" dur="8" pname="e" oct="3" />
-                              <note xml:id="n18bgjlo" type="mscore-beam-mid" dur="8" pname="f" oct="3" />
+                              <note xml:id="n18bgjlo" dur="8" pname="f" oct="3" />
                               <note xml:id="n7ja9wg" dur="8" pname="g" oct="3" />
                            </beam>
                            <note xml:id="n1pp0b28" dur="4" pname="a" oct="3" />
@@ -5684,7 +5697,7 @@
                      <staff xml:id="m181s2" n="2">
                         <layer xml:id="m181s2l1" n="1">
                            <note xml:id="ndx0toh" dots="1" dur="4" pname="d" oct="5" />
-                           <note xml:id="nqmk9mn" type="mscore-beam-none" dur="8" pname="e" oct="5" />
+                           <note xml:id="nqmk9mn" dur="8" pname="e" oct="5" />
                            <note xml:id="n1fuqtto" dur="4" pname="f" oct="5" />
                         </layer>
                      </staff>
@@ -5695,7 +5708,7 @@
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n17mugaw" dur="8" pname="a" oct="3" />
-                              <note xml:id="novn2r4" type="mscore-beam-mid" dur="8" pname="b" oct="3">
+                              <note xml:id="novn2r4" dur="8" pname="b" oct="3">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n1kmlq8b" dur="8" pname="c" oct="4" />
@@ -5751,7 +5764,7 @@
                      <staff xml:id="m184s2" n="2">
                         <layer xml:id="m184s2l1" n="1">
                            <note xml:id="n1b4ehoy" dots="1" dur="4" pname="a" oct="4" />
-                           <note xml:id="ngbgfog" type="mscore-beam-none" dur="8" pname="b" oct="4">
+                           <note xml:id="ngbgfog" dur="8" pname="b" oct="4">
                               <accid accid.ges="f" />
                            </note>
                            <note xml:id="n1bo6qx4" dur="4" pname="c" oct="5" />
@@ -5762,15 +5775,15 @@
                            <beam>
                               <note xml:id="n70vrwv" dur="8" pname="f" oct="3" />
                               <note xml:id="nhn6d8f" dur="8" pname="e" oct="3" />
-                              <note xml:id="n1nmaqcb" type="mscore-beam-mid" dur="8" pname="f" oct="3" />
+                              <note xml:id="n1nmaqcb" dur="8" pname="f" oct="3" />
                               <note xml:id="n1qvzy75" dur="8" pname="g" oct="3" />
                            </beam>
                            <note xml:id="ntro1sy" dur="4" pname="a" oct="3" />
                         </layer>
                      </staff>
-                     <dynam xml:id="d1xztv5f" label="p" staff="1" startid="#nvo2cg3">p</dynam>
-                     <dynam xml:id="d1vyr4a1" label="p" staff="2" startid="#n1b4ehoy">p</dynam>
-                     <dynam xml:id="d4vgu8c" label="p" staff="3" startid="#n70vrwv">p</dynam>
+                     <dynam xml:id="d1xztv5f" label="p" staff="1" startid="#nvo2cg3"><rend fontstyle="normal">Piano</rend></dynam>
+                     <dynam xml:id="d1vyr4a1" label="p" staff="2" startid="#n1b4ehoy"><rend fontstyle="normal">Piano</rend></dynam>
+                     <dynam xml:id="d4vgu8c" label="p" staff="3" startid="#n70vrwv"><rend fontstyle="normal">Piano</rend></dynam>
                   </measure>
                   <measure xml:id="m6s9zjl" n="185">
                      <staff xml:id="m185s1" n="1">
@@ -5784,7 +5797,7 @@
                      <staff xml:id="m185s2" n="2">
                         <layer xml:id="m185s2l1" n="1">
                            <note xml:id="n1q525aq" dots="1" dur="4" pname="d" oct="5" />
-                           <note xml:id="n13a35bj" type="mscore-beam-none" dur="8" pname="e" oct="5" />
+                           <note xml:id="n13a35bj" dur="8" pname="e" oct="5" />
                            <note xml:id="n1mf2qeb" dur="4" pname="f" oct="5" />
                         </layer>
                      </staff>
@@ -5795,7 +5808,7 @@
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="n1c32t2" dur="8" pname="a" oct="3" />
-                              <note xml:id="neq99x5" type="mscore-beam-mid" dur="8" pname="b" oct="3">
+                              <note xml:id="neq99x5" dur="8" pname="b" oct="3">
                                  <accid accid.ges="f" />
                               </note>
                               <note xml:id="nihbay0" dur="8" pname="c" oct="4" />
