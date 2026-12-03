@@ -7,7 +7,7 @@
          <titleStmt>
             <title type="main">Arcangelo Op. 1 Trio Sonata No. 1 F Major</title>
             <title type="subordinate">ed. John Walsh Sr. [1735]</title>
-            <titlePart type="subordinate">[score, non-original: published in parts]</titlePart>
+            <title type="subordinate">[score, non-original: published in parts]</title>
             <respStmt>
                <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
                <persName role="printer">John Walsh Sr. (1665/66–1736)</persName>
@@ -16,7 +16,7 @@
          </titleStmt>
          <pubStmt>
             <publisher>
-               <date source="1735" startdate="2026-12-02">original printing not dated [est. 1735], encoded 2026/12</date>
+               <date startdate="2026-12-02">original printing not dated [est. 1735], encoded 2026/12</date>
                <corpName role="printer" codedval="128518804" auth.uri="https://d-nb.info/gnd/128518804" auth="GND">John Walsh Sr. (1665/66–1736)</corpName>
                <corpName role="organisation" codedval="1280854545" auth.uri="https://d-nb.info/gnd/1280854545" auth="GND">Walsh &amp; Randall (London)</corpName>
             </publisher>
@@ -24,22 +24,16 @@
          </pubStmt>
          <seriesStmt>
             <title>Arcangelo Corelli Sonatas Opp. 1 &amp; 5: Historical Prints and Copies 1681-1750</title>
-            <titlePart>RP Instructive Music Notation in London and Rome, 1660–1750</titlePart>
-            <titlePart>Visiting Scholar project Frithjof Boemcke-Vollmer, Jan-Apr 2027 (archival material from Oxford-Bodleian, Rome-Accademia di S. Cecilia, London-British Library)</titlePart>
+            <seriesStmt>
+               <title>RP Instructive Music Notation in London and Rome, 1660–1750</title>
+               <title>Visiting Scholar project Frithjof Boemcke-Vollmer, Jan-Apr 2027 (archival material from Oxford-Bodleian, Rome-Accademia di S. Cecilia, London-British Library)</title>
+            </seriesStmt>
             <funder>
                <corpName role="funder" codedval="2008061-X" auth.uri="https://d-nb.info/gnd/2008061-X" auth="GND" xml:lang="de">Deutscher Akademischer Austauschdienst</corpName>
             	<corpName role="funder" codedval="2008061-X" auth.uri="https://d-nb.info/gnd/2008061-X" auth="GND" xml:lang="en">German Academic Exchange Service</corpName>
             </funder>
          </seriesStmt>
       </fileDesc>
-      <encodingDesc xml:id="enlzzt4">
-         <appInfo xml:id="auy3ol5">
-            <application xml:id="aq7mw7h" startdate="2026-12-02T13:27:02" version="1.4.2" enddate="2026-12-02T13:27:02">
-               <name xml:id="nmto98h1">mei-friend</name>
-               <p xml:id="psvnobx2">First edit by mei-friend 1.4.2.</p>
-            </application>
-         </appInfo>
-      </encodingDesc>
    </meiHead>
    <music>
       <body>
@@ -64,8 +58,8 @@
                            best Italian Masters</rend>
                         </rend></rend>
                      <rend halign="right" valign="bottom">
-                        <rend type="composer">Arcangelo Corelli (1653-1713)</rend><lb/>
-                        <rend type="editor">ed. John Walsh [1735]</rend><lb />
+                        <rend type="composer">Arcangelo Corelli (1653-1713) [1681]</rend><lb/>
+                        <rend type="editor">ed. John Walsh Sr. (1665/66–1736) [1735]</rend><lb />
                         <rend type="editor" fontsize="x-small">originally published in parts, <lb />score compiled by Frithjof Bömcke-Vollmer</rend><lb />
                      </rend>
                   </pgHead>
