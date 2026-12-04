@@ -22,16 +22,16 @@
             </publisher>
             <availability>Creative Commons (CC) 4.0 BY-SA</availability>
          </pubStmt>
-         <seriesStmt>
+        <seriesStmt>
             <title>Arcangelo Corelli Sonatas Opp. 1 &amp; 5: Historical Prints and Copies 1681-1750</title>
             <seriesStmt>
                <title>RP Instructive Music Notation in London and Rome, 1660–1750</title>
                <title>Visiting Scholar project Frithjof Boemcke-Vollmer, Jan-Apr 2027 (archival material from Oxford-Bodleian, Rome-Accademia di S. Cecilia, London-British Library)</title>
-            </seriesStmt>
-            <funder>
-               <corpName role="funder" codedval="2008061-X" auth.uri="https://d-nb.info/gnd/2008061-X" auth="GND" xml:lang="de">Deutscher Akademischer Austauschdienst</corpName>
-            	<corpName role="funder" codedval="2008061-X" auth.uri="https://d-nb.info/gnd/2008061-X" auth="GND" xml:lang="en">German Academic Exchange Service</corpName>
-            </funder>
+            	<funder>
+               	<corpName role="funder" codedval="2008061-X" auth.uri="https://d-nb.info/gnd/2008061-X" auth="GND" xml:lang="de">Deutscher Akademischer Austauschdienst</corpName>
+            		<corpName role="funder" codedval="2008061-X" auth.uri="https://d-nb.info/gnd/2008061-X" auth="GND" xml:lang="en">German Academic Exchange Service</corpName>
+           	 	</funder>
+         	</seriesStmt>
          </seriesStmt>
       </fileDesc>
    </meiHead>
@@ -67,13 +67,13 @@
                      <staffGrp bar.thru="true" symbol="bracket">
                         <staffDef n="1" lines="5" keysig="1s" meter.sym="common">
                            <label>Violino primo</label>
-                           <labelAbbr>Vl. I</labelAbbr>
+                           <labelAbbr>Vln. I</labelAbbr>
                            <instrDef midi.instrnum="40" />
                            <clef shape="G" line="2" />
                         </staffDef>
                         <staffDef n="2" lines="5" keysig="1s" meter.sym="common">
                            <label>Violino secondo</label>
-                           <labelAbbr>Vl. II<lb /></labelAbbr>
+                           <labelAbbr>Vln. II<lb /></labelAbbr>
                            <instrDef midi.instrnum="40" />
                            <clef shape="G" line="2" />
                         </staffDef>
