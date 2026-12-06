@@ -6,7 +6,7 @@
       <fileDesc>
          <titleStmt>
             <title type="main">Arcangelo Op. 1 Trio Sonata No. 2 e Minor</title>
-            <title type="subordinate">ed. John Walsh Sr. [1735]</title>
+            <title type="subordinate">ed. London: John Walsh Sr. [1735]</title>
             <title type="subordinate">[score, non-original: published in parts]</title>
             <respStmt>
                <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
@@ -60,7 +60,7 @@
                      <rend halign="right" valign="bottom">
                         <rend type="composer">Arcangelo Corelli (1653-1713) [1681]</rend><lb/>
                         <rend type="editor">ed. John Walsh Sr. (1665/66–1736) [1735]</rend><lb />
-                        <rend type="editor" fontsize="x-small">originally published in parts, <lb />score compiled by Frithjof Bömcke-Vollmer</rend><lb />
+                        <rend type="editor" fontsize="x-small">originally published in parts</rend><lb />
                      </rend>
                   </pgHead>
                   <staffGrp>
