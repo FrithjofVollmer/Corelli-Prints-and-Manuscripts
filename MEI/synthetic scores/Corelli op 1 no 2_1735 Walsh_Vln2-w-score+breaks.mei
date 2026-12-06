@@ -1096,9 +1096,7 @@
                      </staff>
                      <staff xml:id="m26s3" n="3">
                         <layer xml:id="m26s3l1" n="1">
-                           <note xml:id="n1holyln" dur="4" oct="3" pname="c" />
-                           <note xml:id="nk3aq3c" dur="4" oct="2" pname="a" />
-                           <note xml:id="nwq9cep" dur="2" oct="2" pname="g" />
+                           <mRest xml:id="m10xnfwp1" />
                         </layer>
                      </staff>
                   </measure>
