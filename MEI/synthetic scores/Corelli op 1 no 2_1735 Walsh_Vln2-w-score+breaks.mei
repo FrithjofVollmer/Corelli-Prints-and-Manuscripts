@@ -9,7 +9,6 @@
             <title type="subordinate">ed. John Walsh Sr. [1735]</title>
             <title type="subordinate">Violino secundo</title>
             <title type="subordinate">synthetic score: contains Vln. I and Vc parts for harmonic analyses</title>
-            <!--This synthetic score serves only for harmonic analyses and has not been thoroughly revised-->
             <respStmt>
                <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
                <persName role="printer">John Walsh Sr. (1665/66–1736)</persName>
@@ -36,6 +35,14 @@
             </seriesStmt>
          </seriesStmt>
       </fileDesc>
+      <encodingDesc xml:id="e0zj0s1">
+         <appInfo xml:id="ak8h75b">
+            <application xml:id="awqteal1" startdate="2026-12-06T16:31:23" version="1.4.2" enddate="2026-12-06T16:31:32">
+               <name xml:id="n1ssaq6">mei-friend</name>
+               <p xml:id="pmpfdi71">First edit by mei-friend 1.4.2.</p>
+            </application>
+         </appInfo>
+      </encodingDesc>
    </meiHead>
    <music>
       <body>
@@ -515,7 +522,7 @@
                            </note>
                            <beam xml:id="hntuwiv">
                               <note xml:id="n1k7c4e6" dur="8" oct="5" pname="g" />
-                              <note xml:id="n1wd5xdm" dur="8" oct="4" pname="g" />
+                              <note xml:id="n1wd5xdm" dur="8" oct="4" pname="b"/>
                            </beam>
                            <note xml:id="nd3y8fm" dur="4" oct="5" pname="e" />
                         </layer>

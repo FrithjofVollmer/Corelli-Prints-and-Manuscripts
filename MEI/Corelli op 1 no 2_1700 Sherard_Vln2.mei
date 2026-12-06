@@ -70,7 +70,7 @@
                </scoreDef>
                <section xml:id="s1">
                   <pb xml:id="e1vmc5hw" />
-                  <annot xml:id="f3ndzpl" plist="md0qg1u">Sherard changes the original order of Corelli's sonatas, leaving out Sonata I (F Major) and adding two other sonatas (yet to be determined) to the collection. The following is the original Sonata II, taking place of Sonata I in Sherard's collection.</annot>
+                  <annot xml:id="f3ndzpl" plist="#md0qg1u">Sherard changes the original order of Corelli's sonatas, leaving out Sonata I (F Major) and adding two other sonatas (yet to be determined) to the collection. The following is the original Sonata II, taking place of Sonata I in Sherard's collection.</annot>
                   <measure xml:id="md0qg1u" n="1">
                      <staff xml:id="m1s1" n="1">
                         <layer xml:id="m1s1l1" n="1">
@@ -141,7 +141,7 @@
                         </layer>
                      </staff>
                   </measure>
-                  <annot xml:id="q1u05rfb" plist="ahuq7ck">Sherard's natural signs have the shape of a flat sign</annot>
+                  <annot xml:id="q1u05rfb" plist="#ahuq7ck">Sherard's natural signs have the shape of a flat sign</annot>
                   <measure xml:id="m1tfnguv" n="6">
                      <staff xml:id="m6s1" n="1">
                         <layer xml:id="m6s1l1" n="1">
@@ -251,8 +251,8 @@
                               <accid xml:id="q1qhbgw1" accid.ges="s" />
                            </note>
                            <beam xml:id="r14ma236" place="mixed">
-                              <note xml:id="ngy7aly" dur="8" oct="5" pname="g" />
-                              <note xml:id="nxivbz8" dur="8" oct="4" pname="g" />
+                              <note xml:id="ngy7aly" dur="8" oct="5" pname="g" stem.dir="down" />
+                              <note xml:id="nxivbz8" dur="8" oct="4" pname="b" stem.dir="up" />
                            </beam>
                            <note xml:id="n1mcj4tw" dur="4" oct="5" pname="e" />
                         </layer>
@@ -282,7 +282,7 @@
                         </layer>
                      </staff>
                   </measure>
-                  <annot plist="n1gn1jlv">Sherard misses the natural sign</annot>
+                  <annot plist="#n1gn1jlv">Sherard misses the natural sign</annot>
                   <measure xml:id="mpstiue" n="14">
                      <staff xml:id="m14s1" n="1">
                         <layer xml:id="m14s1l1" n="1">
@@ -394,7 +394,7 @@
                      </staff>
                      <tempo xml:id="d1vmjijl" tstamp="1">Vivaco [sic]</tempo>
                   </measure>
-                  <annot plist="x5xeg5q1">Multi-rest numbers put in braces by Sherard, "1" has the shape of an "J"</annot>
+                  <annot plist="#x5xeg5q1">Multi-rest numbers put in braces by Sherard, "1" has the shape of an "J"</annot>
                   <measure xml:id="mqmgtwd" n="21">
                      <staff xml:id="m21s1" n="1">
                         <layer xml:id="m21s1l1" n="1">
@@ -823,8 +823,8 @@
                               <note xml:id="n1szfl86" dur="8" oct="4" pname="b" />
                            </beam>
                            <beam xml:id="z1bpvb42" place="mixed">
-                              <note xml:id="n3byw8f" dur="8" oct="4" pname="a" />
-                              <note xml:id="n13y8orq" dur="8" oct="5" pname="f">
+                              <note xml:id="n3byw8f" dur="8" oct="4" pname="a" stem.dir="up" />
+                              <note xml:id="n13y8orq" dur="8" oct="5" pname="f" stem.dir="down">
                                  <accid xml:id="cbzpuxd" accid.ges="s" />
                               </note>
                            </beam>

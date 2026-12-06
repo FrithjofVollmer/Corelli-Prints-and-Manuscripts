@@ -244,7 +244,7 @@
                            </note>
                            <beam xml:id="b1voa7m5">
                               <note xml:id="n1x650fq" dur="8" oct="5" pname="g" />
-                              <note xml:id="niezx85" dur="8" oct="4" pname="g" />
+                              <note xml:id="niezx85" dur="8" oct="4" pname="b" />
                            </beam>
                            <note xml:id="nduwzqh" dur="4" oct="5" pname="e" />
                         </layer>

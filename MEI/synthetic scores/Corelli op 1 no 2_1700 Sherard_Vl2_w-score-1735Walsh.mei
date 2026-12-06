@@ -87,8 +87,8 @@
                </scoreDef>
                <section xml:id="s1">
                   <pb xml:id="v1h4ssr" />
-                  <annot xml:id="k9wdm0k" plist="m6frxzq">This synthetic score serves only for harmonic analyses and has not been thoroughly revised</annot>
-                  <annot xml:id="f3ndzpl" plist="m6frxzq">Sherard changes the original order of Corelli's sonatas, leaving out Sonata I (F Major) and adding two other sonatas (yet to be determined) to the collection. The following is the original Sonata II, taking place of Sonata I in Sherard's collection.</annot>
+                  <annot xml:id="k9wdm0k" plist="#m6frxzq">This synthetic score serves only for harmonic analyses and has not been thoroughly revised</annot>
+                  <annot xml:id="f3ndzpl" plist="#m6frxzq">Sherard changes the original order of Corelli's sonatas, leaving out Sonata I (F Major) and adding two other sonatas (yet to be determined) to the collection. The following is the original Sonata II, taking place of Sonata I in Sherard's collection.</annot>
                   <measure xml:id="m6frxzq" n="1">
                      <staff xml:id="m1s1" n="1">
                         <layer xml:id="m1s1l1" n="1">
@@ -127,7 +127,7 @@
                            </note>
                         </layer>
                      </staff>
-                     <tempo xml:id="d1kd1i7d" startid="n19r1fpf">Grave</tempo>
+                     <tempo xml:id="d1kd1i7d" startid="#n19r1fpf">Grave</tempo>
                   </measure>
                   <measure xml:id="m11v379q" n="2">
                      <staff xml:id="m2s1" n="1">
@@ -524,7 +524,7 @@
                            </note>
                            <beam xml:id="a9xr2l1">
                               <note xml:id="ntc100v" dur="8" oct="5" pname="g" />
-                              <note xml:id="n38cp8l" dur="8" oct="4" pname="g" />
+                              <note xml:id="n38cp8l" dur="8" oct="4" pname="b" />
                            </beam>
                            <note xml:id="n1xuedjl" dur="4" oct="5" pname="e" />
                         </layer>
@@ -882,7 +882,7 @@
                            <mRest xml:id="m10xnfwp" />
                         </layer>
                      </staff>
-                     <tempo xml:id="d1kd1i7d1" startid="n8h83gq">Vivaco [sic]</tempo>
+                     <tempo xml:id="d1kd1i7d1" startid="#n8h83gq">Vivaco [sic]</tempo>
                   </measure>
                   <measure xml:id="m2h945m" n="21">
                      <staff xml:id="m21s1" n="1">
