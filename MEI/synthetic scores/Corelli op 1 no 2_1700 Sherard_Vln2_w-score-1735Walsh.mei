@@ -86,7 +86,6 @@
                   </staffGrp>
                </scoreDef>
                <section xml:id="s1">
-                  <pb xml:id="v1h4ssr" />
                   <annot xml:id="k9wdm0k" plist="#m6frxzq">This synthetic score serves only for harmonic analyses and has not been thoroughly revised</annot>
                   <annot xml:id="f3ndzpl" plist="#m6frxzq">Sherard changes the original order of Corelli's sonatas, leaving out Sonata I (F Major) and adding two other sonatas (yet to be determined) to the collection. The following is the original Sonata II, taking place of Sonata I in Sherard's collection.</annot>
                   <measure xml:id="m6frxzq" n="1">
@@ -212,7 +211,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="kbh524v" />
                   <measure xml:id="moxzdje" n="5">
                      <staff xml:id="m5s1" n="1">
                         <layer xml:id="m5s1l1" n="1">
@@ -473,7 +471,6 @@
                      <slur xml:id="s15eyckc" startid="#nm871nj" endid="#n11inyjw" />
                      <slur xml:id="s180l19e" startid="#nu1gmyg" endid="#n5srket" />
                   </measure>
-                  <sb xml:id="a1hrx733" />
                   <measure xml:id="mtozgn1" n="11">
                      <staff xml:id="m11s1" n="1">
                         <layer xml:id="m11s1l1" n="1">
@@ -688,7 +685,6 @@
                      </staff>
                      <tie xml:id="t1yvu1h3" startid="#n1haanqf" endid="#n1laq7s" />
                   </measure>
-                  <sb xml:id="i1ctrjj4" />
                   <measure xml:id="m7fptmm" n="16">
                      <staff xml:id="m16s1" n="1">
                         <layer xml:id="m16s1l1" n="1">
@@ -909,7 +905,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="b18h0cxh" />
                   <measure xml:id="m1taatr3" n="22">
                      <staff xml:id="m22s1" n="1">
                         <layer xml:id="m22s1l1" n="1">
@@ -1152,7 +1147,6 @@
                      <slur xml:id="s9k5ig4" startid="#n14pm2db" endid="#n1cp958u" />
                      <slur xml:id="s14k52bm" startid="#ne23lhy" endid="#n1n0k1p0" />
                   </measure>
-                  <sb xml:id="s1ku5qq4" />
                   <measure xml:id="m1g8emdl" n="29">
                      <staff xml:id="m29s1" n="1">
                         <layer xml:id="m29s1l1" n="1">
@@ -1407,7 +1401,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="tz2eylu" />
                   <measure xml:id="mraat0c" n="36">
                      <staff xml:id="m36s1" n="1">
                         <layer xml:id="m36s1l1" n="1">
@@ -1689,7 +1682,6 @@
                      <slur xml:id="sfgicdx" startid="#n1gqy5oa" endid="#ntt33io" />
                      <trill xml:id="t9k3rmn" startid="#n1cgqd1z" />
                   </measure>
-                  <sb />
                   <measure xml:id="m1o8f1ki" n="43">
                      <staff xml:id="m43s1" n="1">
                         <layer xml:id="m43s1l1" n="1">
@@ -1928,7 +1920,6 @@
                      </staff>
                      <tie xml:id="t1ft1mzc" startid="#nm6imly" endid="#n1wfmtzg" />
                   </measure>
-                  <sb xml:id="grktywd" />
                   <measure xml:id="m1m4b4hm" n="49">
                      <staff xml:id="m49s1" n="1">
                         <layer xml:id="m49s1l1" n="1">
@@ -2139,7 +2130,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="paum5j0" />
                   <measure xml:id="mgz9qaa" right="rptboth" n="55">
                      <staff xml:id="m55s1" n="1">
                         <layer xml:id="m55s1l1" n="1">
@@ -2362,7 +2352,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="zanvs3u" />
                   <measure xml:id="m1r6yojn" n="64">
                      <staff xml:id="m64s1" n="1">
                         <layer xml:id="m64s1l1" n="1">
@@ -2651,7 +2640,6 @@
                      </staff>
                      <tie xml:id="t1o2pmhw" startid="#n1cuo22r" endid="#n1hrr2t5" />
                   </measure>
-                  <sb xml:id="j1nn49ca" />
                   <measure xml:id="m10u0ya0" n="75">
                      <staff xml:id="m75s1" n="1">
                         <layer xml:id="m75s1l1" n="1">
@@ -2878,7 +2866,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <pb xml:id="dn2o0p3" />
                   <scoreDef xml:id="ej70p1i" meter.count="3" meter.unit="8" />
                   <measure xml:id="mhzebg1" n="85">
                      <staff xml:id="m85s1" n="1">
@@ -3246,7 +3233,6 @@
                      </staff>
                      <slur xml:id="s1pwgxyc" startid="#na5sd17" endid="#ngwzk68" />
                   </measure>
-                  <sb xml:id="r1imocru" />
                   <measure xml:id="m1q1mzco" n="100">
                      <staff xml:id="m100s1" n="1">
                         <layer xml:id="m100s1l1" n="1">
@@ -3542,7 +3528,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="h1i3ifa9" />
                   <measure xml:id="m1wv2cv5" n="111">
                      <staff xml:id="m111s1" n="1">
                         <layer xml:id="m111s1l1" n="1">
@@ -3873,7 +3858,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="b1pahdpv" />
                   <measure xml:id="m192ars9" n="123">
                      <staff xml:id="m123s1" n="1">
                         <layer xml:id="m123s1l1" n="1">
@@ -4214,7 +4198,6 @@
                      </staff>
                      <tie xml:id="tep5dmb" startid="#n36c1gn" endid="#n18jnhge" />
                   </measure>
-                  <sb xml:id="e99ww6z" />
                   <measure xml:id="m2twf9a" n="136">
                      <staff xml:id="m136s1" n="1">
                         <layer xml:id="m136s1l1" n="1">
@@ -4497,7 +4480,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="m1mev21j" />
                   <measure xml:id="mxw43r9" n="148">
                      <staff xml:id="m148s1" n="1">
                         <layer xml:id="m148s1l1" n="1">
@@ -4812,7 +4794,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="vaxj6i0" />
                   <measure xml:id="mzw99jx" n="160">
                      <staff xml:id="m160s1" n="1">
                         <layer xml:id="m160s1l1" n="1">
@@ -5142,7 +5123,6 @@
                      </staff>
                      <slur xml:id="s15kxz40" startid="#n1woj949" endid="#nbnloeg" />
                   </measure>
-                  <sb xml:id="y1d3xilu" />
                   <measure xml:id="mhwosf4" n="173">
                      <staff xml:id="m173s1" n="1">
                         <layer xml:id="m173s1l1" n="1">
@@ -5472,7 +5452,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="o1odrow6" />
                   <measure xml:id="mj8w2ic" n="185">
                      <staff xml:id="m185s1" n="1">
                         <layer xml:id="m185s1l1" n="1">
@@ -5771,7 +5750,6 @@
                         </layer>
                      </staff>
                   </measure>
-                  <sb xml:id="f1n35dwi" />
                   <measure xml:id="mail1g7" n="196">
                      <staff xml:id="m196s1" n="1">
                         <layer xml:id="m196s1l1" n="1">
