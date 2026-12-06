@@ -17,7 +17,7 @@
          <pubStmt>
             <publisher>
                <date startdate="2026-12-06">original printing 1681, encoded 2026/12</date>
-               <corpName role="printer" codedval="128518804" auth.uri="https://www.treccani.it/enciclopedia/giovanni-angelo-muzi_(Dizionario-Biografico)/" auth="Dizionario Biografico degli Italiani">JGiovanni Angelo Mutij [Muzi] (c.1625–?)</corpName>
+               <corpName role="printer" auth.uri="https://www.treccani.it/enciclopedia/giovanni-angelo-muzi_(Dizionario-Biografico)/" auth="Dizionario Biografico degli Italiani">JGiovanni Angelo Mutij [Muzi] (c.1625–?)</corpName>
             </publisher>
             <availability>Creative Commons (CC) 4.0 BY-SA</availability>
          </pubStmt>
@@ -33,14 +33,6 @@
             </seriesStmt>
          </seriesStmt>
       </fileDesc>
-      <encodingDesc xml:id="edxfflr1">
-         <appInfo xml:id="ap7fek5">
-            <application xml:id="auari821" startdate="2026-12-06T18:46:43" version="1.4.2" enddate="2026-12-06T18:46:45">
-               <name xml:id="n7kmlou1">mei-friend</name>
-               <p xml:id="phjf4c21">First edit by mei-friend 1.4.2.</p>
-            </application>
-         </appInfo>
-      </encodingDesc>
    </meiHead>
    <music>
       <body>
@@ -3787,7 +3779,7 @@
                      <dynam xml:id="d1nwfibg" label="p" staff="2" startid="#n11wkxvr">piano</dynam>
                      <dynam xml:id="dy6ee1w" label="p" staff="3" startid="#n1opp0j8">piano</dynam>
                   </measure>
-                  <measure xml:id="m19ix0wo" n="116">
+                  <measure xml:id="m19ix0wo" right="invis" metcon="false" n="116">
                      <staff xml:id="m116s1" n="1">
                         <layer xml:id="m116s1l1" n="1">
                            <note xml:id="nj8c70b" dur="4" oct="5" pname="f">
@@ -3796,27 +3788,43 @@
                            <note xml:id="n188ure3" dur="8" oct="5" pname="f">
                               <accid xml:id="n1c78s5w" accid.ges="s" />
                            </note>
-                           <note xml:id="n9jnlbg" dur="8" oct="5" pname="b" />
-                           <note xml:id="nsomb5p" dur="8" oct="5" pname="a" />
-                           <note xml:id="nbycpn4" dur="8" oct="5" pname="g" />
                         </layer>
                      </staff>
                      <staff xml:id="m116s2" n="2">
                         <layer xml:id="m116s2l1" n="1">
-                           <note xml:id="nrnnfgv" dots="1" dur="2" oct="5" pname="d">
+                           <note xml:id="nrnnfgv" dots="1" dur="4" oct="5" pname="d">
                               <accid xml:id="auwxu1b" accid="s" />
                            </note>
                         </layer>
                      </staff>
                      <staff xml:id="m116s3" n="3">
                         <layer xml:id="m116s3l1" n="1">
-                           <note xml:id="n1iybkgv" dots="1" dur="2" oct="2" pname="b" />
+                           <note xml:id="n1iybkgv" dots="1" dur="4" oct="2" pname="b" />
+                        </layer>
+                     </staff>
+                  </measure>
+                  <sb xml:id="f1pilfcq" />
+                  <measure xml:id="o8140wz" metcon="false">
+                     <staff xml:id="xfzun9z" n="1">
+                        <layer xml:id="ycv34cq" n="1">
+                           <note xml:id="n9jnlbg" dur="8" oct="5" pname="b" />
+                           <note xml:id="nsomb5p" dur="8" oct="5" pname="a" />
+                           <note xml:id="nbycpn4" dur="8" oct="5" pname="g" />
+                        </layer>
+                     </staff>
+                     <staff xml:id="c50yo17" n="2">
+                        <layer xml:id="d118xgjd" n="1">
+                           <rest xml:id="e16x65rt" dots="1" dur="4" />
+                        </layer>
+                     </staff>
+                     <staff xml:id="f1o33ukc" n="3">
+                        <layer xml:id="g11j1z3r" n="1">
+                           <rest xml:id="h1evh7my" dots="1" dur="4" />
                         </layer>
                      </staff>
                      <dynam xml:id="d158bvl9" label="f" staff="1" startid="#n9jnlbg">forte</dynam>
                      <slur xml:id="sjkjiz8" startid="#n9jnlbg" endid="#nsomb5p" />
                   </measure>
-                  <sb xml:id="f1pilfcq" />
                   <measure xml:id="m1jbu8zf" n="117">
                      <staff xml:id="m117s1" n="1">
                         <layer xml:id="m117s1l1" n="1">

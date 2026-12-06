@@ -33,14 +33,6 @@
             </seriesStmt>
          </seriesStmt>
       </fileDesc>
-      <encodingDesc xml:id="edxfflr1">
-         <appInfo xml:id="ap7fek5">
-            <application xml:id="auari821" startdate="2026-12-06T18:46:43" version="1.4.2" enddate="2026-12-06T18:46:45">
-               <name xml:id="n7kmlou1">mei-friend</name>
-               <p xml:id="phjf4c21">First edit by mei-friend 1.4.2.</p>
-            </application>
-         </appInfo>
-      </encodingDesc>
    </meiHead>
    <music>
       <body>
