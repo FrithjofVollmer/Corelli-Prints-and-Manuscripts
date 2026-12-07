@@ -120,7 +120,7 @@
                            </beam>
                         </layer>
                      </staff>
-                     <tempo xml:id="d18v114a" startid="#niuj9j4">Grave</tempo>
+                     <tempo xml:id="d18v114a" staff="1" tstamp="1">Grave</tempo>
                   </measure>
                   <measure xml:id="m5nibyq" n="2">
                      <staff xml:id="m2s1" n="1">
@@ -730,7 +730,7 @@
                            <mRest xml:id="m62612d" />
                         </layer>
                      </staff>
-                     <tempo xml:id="d842lqh" startid="#n1wav19b">Allegro</tempo>
+                     <tempo xml:id="d842lqh" staff="1" tstamp="1">Allegro</tempo>
                   </measure>
                   <measure xml:id="m1txvpu2" n="16">
                      <staff xml:id="m16s1" n="1">
@@ -2412,7 +2412,7 @@
                            <note xml:id="n1mnphyv" dots="1" dur="2" pname="f" oct="3" />
                         </layer>
                      </staff>
-                     <tempo xml:id="dkbslpd" startid="#roxd0wm">Adagio</tempo>
+                     <tempo xml:id="dkbslpd" staff="1" tstamp="1">Adagio</tempo>
                   </measure>
                   <measure xml:id="m1gyduxe" n="54">
                      <staff xml:id="m54s1" n="1">
@@ -3327,7 +3327,7 @@
                            <mRest xml:id="m3q6w6k" />
                         </layer>
                      </staff>
-                     <tempo xml:id="d1opj94r" startid="#n1q46t4c">Allegro</tempo>
+                     <tempo xml:id="d1opj94r" staff="1" tstamp="1">Allegro</tempo>
                   </measure>
                   <measure xml:id="m124ew5f" n="91">
                      <staff xml:id="m91s1" n="1">
@@ -5220,7 +5220,7 @@
                            <mRest xml:id="m1rvvf5v" />
                         </layer>
                      </staff>
-                     <tempo xml:id="dbl7a26" startid="#n1yj6d70">Adagio</tempo>
+                     <tempo xml:id="dbl7a26" staff="1" tstamp="1">Adagio</tempo>
                      <slur xml:id="s13c0o68" startid="#n1yj6d70" endid="#n17ti6wr" />
                   </measure>
                   <measure xml:id="mtczx4e" n="163">
@@ -5570,7 +5570,7 @@
                            <note xml:id="n1xmg08d" dur="4" pname="c" oct="3" />
                         </layer>
                      </staff>
-                     <tempo xml:id="dft50ob" startid="#neiwv1a">Allegro</tempo>
+                     <tempo xml:id="dft50ob" staff="1" tstamp="1">Allegro</tempo>
                   </measure>
                   <measure xml:id="m13rltjv" n="177">
                      <staff xml:id="m177s1" n="1">

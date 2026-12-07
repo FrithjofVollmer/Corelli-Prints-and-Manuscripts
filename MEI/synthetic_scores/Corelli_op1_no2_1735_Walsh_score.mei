@@ -125,7 +125,7 @@
                            </note>
                         </layer>
                      </staff>
-                     <tempo xml:id="d3au9sg" startid="#ngsbyym">Grave</tempo>
+                     <tempo xml:id="d3au9sg" staff="1" tstamp="1">Grave</tempo>
                   </measure>
                   <measure xml:id="mxjtp2e" n="2">
                      <staff xml:id="m2s1" n="1">
@@ -900,7 +900,7 @@
                            <mRest xml:id="mioydht" />
                         </layer>
                      </staff>
-                     <tempo xml:id="dtiiocj" startid="#n9s39do">Vivace</tempo>
+                     <tempo xml:id="dtiiocj" staff="1" tstamp="1">Vivace</tempo>
                   </measure>
                   <measure xml:id="mj6zgo7" n="21">
                      <staff xml:id="m21s1" n="1">
@@ -2221,7 +2221,7 @@
                            <note xml:id="n1m34m01" dur="4" pname="b" oct="2" />
                         </layer>
                      </staff>
-                     <tempo xml:id="dgf5fyp" startid="#r1n50pq4">Adagio</tempo>
+                     <tempo xml:id="dgf5fyp" staff="1" tstamp="1">Adagio</tempo>
                   </measure>
                   <measure xml:id="mz7lcr9" n="57">
                      <staff xml:id="m57s1" n="1">
@@ -2938,7 +2938,7 @@
                            <mRest xml:id="m1686vki" />
                         </layer>
                      </staff>
-                     <tempo xml:id="dw8llgo" startid="#r1ufoz5b">Allegro</tempo>
+                     <tempo xml:id="dw8llgo" staff="1" tstamp="1">Allegro</tempo>
                   </measure>
                   <measure xml:id="mmfnp39" n="86">
                      <staff xml:id="m86s1" n="1">

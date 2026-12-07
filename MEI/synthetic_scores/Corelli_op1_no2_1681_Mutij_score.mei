@@ -122,7 +122,7 @@
                            </note>
                         </layer>
                      </staff>
-                     <tempo xml:id="dh5yfx3" startid="#n1uoh05i">Grave</tempo>
+                     <tempo xml:id="dh5yfx3" staff="1" tstamp="1">Grave</tempo>
                      <harm xml:id="d195oiy5" place="below" staff="3" tstamp="1">
                         <fb xml:id="e17pa4u3">
                            <f xml:id="f1yt6ow4">5</f>
@@ -859,7 +859,7 @@
                            <rest xml:id="m1dj6by7" dur="semibrevis"/>
                         </layer>
                      </staff>
-                     <tempo xml:id="d4fhq5" startid="#n1oiijjh">Vivace</tempo>
+                     <tempo xml:id="d4fhq5" staff="1" tstamp="1">Vivace</tempo>
                   </measure>
                   <measure xml:id="m1sic58q" n="21">
                      <staff xml:id="m21s1" n="1">
@@ -2072,7 +2072,7 @@
                            <note xml:id="n1qx3s7" dur="semiminima" oct="2" pname="b" />
                         </layer>
                      </staff>
-                     <tempo xml:id="drgfdht" startid="#ra7dntg">adagio.</tempo>
+                     <tempo xml:id="drgfdht" staff="1" tstamp="1">adagio.</tempo>
                   </measure>
                   <measure xml:id="m11dga5b" n="57">
                      <staff xml:id="m57s1" n="1">
@@ -2775,7 +2775,7 @@
                            <rest xml:id="rg1rdddm" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
-                     <tempo xml:id="dz7ycnw" startid="#r1r5st53">Allegro</tempo>
+                     <tempo xml:id="dz7ycnw" staff="1" tstamp="1">Allegro</tempo>
                   </measure>
                   <scoreDef xml:id="hrlfiy8" meter.count="6" meter.unit="8" meter.visible="false" />
                   <measure xml:id="mgf2h2w" n="85">

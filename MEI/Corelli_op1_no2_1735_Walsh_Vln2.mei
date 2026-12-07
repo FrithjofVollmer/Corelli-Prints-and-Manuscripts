@@ -402,7 +402,7 @@
                            <space xml:id="p35apwv" dots="1" dur="2" />
                         </layer>
                      </staff>
-                     <tempo xml:id="cxrw9od" place="below" tstamp="1">Vivace</tempo>
+                     <tempo xml:id="cxrw9od" place="below" staff="1" tstamp="1">Vivace</tempo>
                   </measure>
                   <measure xml:id="mj6zgo7" n="21">
                      <staff xml:id="m21s1" n="1">
@@ -1195,7 +1195,7 @@
                            <space xml:id="p35apwv1" dots="1" dur="2" />
                         </layer>
                      </staff>
-                     <tempo xml:id="d9wynoc" place="below" tstamp="1">Allegro</tempo>
+                     <tempo xml:id="d9wynoc" place="below" staff="1" tstamp="1">Allegro</tempo>
                   </measure>
                   <measure xml:id="mszrgno" n="89">
                      <staff xml:id="m86s1" n="1">

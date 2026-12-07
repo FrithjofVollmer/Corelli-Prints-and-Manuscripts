@@ -78,7 +78,7 @@
                            </note>
                         </layer>
                      </staff>
-                     <tempo xml:id="d1c7uim2" place="above" startid="#n1ka9422">Grave</tempo>
+                     <tempo xml:id="d1c7uim2" place="above" staff="1" tstamp="1">Grave</tempo>
                   </measure>
                   <measure xml:id="mh0eeaz" n="2">
                      <staff xml:id="m2s1" n="1">
@@ -368,7 +368,7 @@
                            <rest xml:id="r191bmk1" dur="semibrevis" />
                         </layer>
                      </staff>
-                     <tempo xml:id="p191bmk1" place="below" tstamp="1">Vivace</tempo>
+                     <tempo xml:id="p191bmk1" place="below" staff="1" tstamp="1">Vivace</tempo>
                   </measure>
                   <measure xml:id="m1hpow20" n="21">
                      <staff xml:id="m21s1" n="1">
@@ -837,7 +837,7 @@
                            </note>
                         </layer>
                      </staff>
-                     <tempo xml:id="d1kbi68l" place="below" tstamp="1">adagio.</tempo>
+                     <tempo xml:id="d1kbi68l" place="below" staff="1" tstamp="1">adagio.</tempo>
                   </measure>
                   <measure xml:id="m1br3emw" n="57">
                      <staff xml:id="m57s1" n="1">
@@ -1132,7 +1132,7 @@
                            <space xml:id="p35apwv23" dots="1" dur="2" />
                         </layer>
                      </staff>
-                     <tempo xml:id="t1fdp2g1" place="below" tstamp="1">Allegro</tempo>
+                     <tempo xml:id="t1fdp2g1" place="below" staff="1" tstamp="1">Allegro</tempo>
                   </measure>
                   <annot xml:id="h12a5tke" plist="#x5xeg5q22 #x5xeg5q223 #x5xeg5q224">Multi-rest numbers are of a different type, probably a later change; referring to semibrevis rests (in this case, each comprising three fusas or eights).</annot>
                   <measure xml:id="m4l3lke" n="86">

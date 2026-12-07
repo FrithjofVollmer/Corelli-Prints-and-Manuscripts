@@ -86,7 +86,7 @@
                            </note>
                         </layer>
                      </staff>
-                     <tempo xml:id="ds2x32e" startid="#n1enazmh">Grave</tempo>
+                     <tempo xml:id="ds2x32e" staff="1" tstamp="1">Grave</tempo>
                   </measure>
                   <measure xml:id="m15h4bpb" n="2">
                      <staff xml:id="m2s1" n="1">
@@ -391,7 +391,7 @@
                            <space xml:id="p35apwv1" dots="1" dur="2" />
                         </layer>
                      </staff>
-                     <tempo xml:id="d1vmjijl" tstamp="1">Vivaco [sic]</tempo>
+                     <tempo xml:id="d1vmjijl" staff="1" tstamp="1">Vivaco [sic]</tempo>
                   </measure>
                   <annot plist="#x5xeg5q1">Multi-rest numbers put in braces by Sherard, "1" has the shape of an "J"</annot>
                   <measure xml:id="mqmgtwd" n="21">
@@ -865,7 +865,7 @@
                            </note>
                         </layer>
                      </staff>
-                     <tempo xml:id="dcmq7j9" startid="#roikq3p">Adagio</tempo>
+                     <tempo xml:id="dcmq7j9" staff="1" tstamp="1">Adagio</tempo>
                   </measure>
                   <measure xml:id="m1gtinsh" n="57">
                      <staff xml:id="m57s1" n="1">
@@ -1155,7 +1155,7 @@
                            <space xml:id="p35apwv" dots="1" dur="2" />
                         </layer>
                      </staff>
-                     <tempo xml:id="d1oflu9f" tstamp="1">Allegro</tempo>
+                     <tempo xml:id="d1oflu9f" staff="1" tstamp="1">Allegro</tempo>
                   </measure>
                   <measure xml:id="mfpmth5" n="89">
                      <staff xml:id="m86s1" n="1">
