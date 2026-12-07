@@ -86,7 +86,7 @@
                   </staffGrp>
                </scoreDef>
                <section xml:id="s1">
-                  <annot xml:id="k9wdm0k" plist="#m6frxzq">This synthetic score serves only for harmonic analyses and has not been thoroughly revised</annot>
+                  <annot xml:id="k9wdm0k" plist="#m6frxzq">This synthetic score serves for harmonic analyses only and has not been thoroughly revised</annot>
                   <annot xml:id="f3ndzpl" plist="#m6frxzq">Sherard changes the original order of Corelli's sonatas, leaving out Sonata I (F Major) and adding two other sonatas (yet to be determined) to the collection. The following is the original Sonata II, taking place of Sonata I in Sherard's collection.</annot>
                   <measure xml:id="m6frxzq" n="1">
                      <staff xml:id="m1s1" n="1">
