@@ -4,6 +4,7 @@
 Usage:
     python3 tools/mei_corresp.py PART SCORE --part-staff 1 --score-staff 2          # dry run, report only
     python3 tools/mei_corresp.py PART SCORE --part-staff 1 --score-staff 2 --write  # write both files
+    python3 tools/mei_corresp.py PART SCORE --score-staff 2 --remove                # delete the links between both files
 
 How elements are matched:
   * note/rest/chord/multiRest: global sequence alignment over the whole staff (not measure by measure,
@@ -19,7 +20,8 @@ How elements are matched:
 Not linked: sb, pb, annot, pgHead, rend, header elements.
 
 Writing is textual (only a corresp attribute is inserted/updated), so formatting is preserved.
-Existing @corresp entries pointing to the respective other file are replaced; others are kept.
+Existing @corresp entries pointing to the respective other file are replaced; entries pointing to .mei files
+that no longer exist (e.g. after renaming) are dropped; all other entries are kept.
 Requires lxml.
 """
 import argparse, difflib, os, re, sys, urllib.parse
@@ -34,6 +36,7 @@ ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDe
 ap.add_argument('part'); ap.add_argument('score')
 ap.add_argument('--part-staff', default='1'); ap.add_argument('--score-staff', required=True)
 ap.add_argument('--write', action='store_true')
+ap.add_argument('--remove', action='store_true', help='remove all @corresp links between PART and SCORE (and stale ones)')
 args = ap.parse_args()
 PART, SCORE, PSTAFF, SSTAFF = args.part, args.score, args.part_staff, args.score_staff
 
@@ -201,13 +204,17 @@ if report:
 def uri(src, dst):
     rel = os.path.relpath(os.path.abspath(dst), os.path.dirname(os.path.abspath(src)))
     return urllib.parse.quote(rel)
+def stale(src, v):
+    f = v.split('#', 1)[0]
+    if not f.endswith('.mei'): return False
+    return not os.path.exists(os.path.join(os.path.dirname(os.path.abspath(src)), urllib.parse.unquote(f)))
 def apply(path, mapping, other):
     txt = open(path, encoding='utf-8').read()
     base = uri(path, other)
     def update(tag_txt, new_vals):
         mo = re.search(r'\scorresp="([^"]*)"', tag_txt)
         old = mo.group(1).split() if mo else []
-        vals = [v for v in old if not v.startswith(base + '#')] + new_vals
+        vals = [v for v in old if not v.startswith(base + '#') and not stale(path, v)] + new_vals
         if mo:
             if not vals: return tag_txt[:mo.start()] + tag_txt[mo.end():]
             return tag_txt[:mo.start()] + f' corresp="{" ".join(vals)}"' + tag_txt[mo.end():]
@@ -219,11 +226,16 @@ def apply(path, mapping, other):
         tag = mo.group(0)
         i = re.search(r'\sxml:id="([^"]+)"', tag).group(1)
         new_vals = [f'{base}#{v}' for v in mapping.get(i, [])]
-        if not new_vals and f'{base}#' not in tag: return tag
+        cur = re.search(r'\scorresp="([^"]*)"', tag)
+        has_stale = cur is not None and any(stale(path, v) for v in cur.group(1).split())
+        if not new_vals and f'{base}#' not in tag and not has_stale: return tag
         return update(tag, new_vals)
     txt2 = re.sub(r'<[A-Za-z][\w.:-]*\b[^>]*?\sxml:id="[^"]+"[^>]*>', repl, txt)
     open(path, 'w', encoding='utf-8').write(txt2)
-if args.write:
+if args.remove:
+    apply(PART, {}, SCORE); apply(SCORE, {}, PART)
+    print('links removed.')
+elif args.write:
     apply(PART, M, SCORE); apply(SCORE, inv, PART)
     print('written.')
 else:

@@ -34,6 +34,10 @@ Whenever you create or change one of these related files, keep them in sync:
    percent-encoded, e.g. `synthetic%20scores/Corelli%20op%201%20no%202_1681%20Mutij_score.mei#n1i1qj64` (part → score)
    and `../Corelli%20op%201%20no%202_1681%20Mutij_Vln2.mei#n1ka9422` (score → part). A `multiRest` points to all
    score rests it covers. Not linked: `sb`, `pb`, `annot`, `pgHead`, `rend`, header.
+   **Timing:** set `@corresp` only once file paths and names are final (the links contain the paths);
+   until then keep the files free of `@corresp`. Align xml:ids (rules 1–2) right away. To take links out
+   again use `mei_corresp.py ... --remove`; after a rename, re-running the script drops links to files that
+   no longer exist.
 4. **Always dry-run first** and show the user every reported content difference (pitch, duration, rest
    encoding, ties/slurs present in only one file) **before** writing. Do not change musical content to make
    files match unless the user decides which reading is correct; ids of content-differing events at the same
@@ -51,7 +55,7 @@ Requires Python 3 with `lxml`. Run from `MEI/`:
 python3 ../tools/mei_align_ids.py "synthetic scores/<score>.mei" "synthetic scores/with system breaks (per part)/<score-w-breaks>.mei" [--staff-map 1=2,2=1,3=3] [--fill-ref] [--override OLD=NEW] [--write]
 
 # 2. reciprocal @corresp between part and score (dry run, then --write); re-running replaces existing links
-python3 ../tools/mei_corresp.py "<part>.mei" "synthetic scores/<score>.mei" --part-staff 1 --score-staff <n> [--write]
+python3 ../tools/mei_corresp.py "<part>.mei" "synthetic scores/<score>.mei" --part-staff 1 --score-staff <n> [--write | --remove]
 ```
 
 Order: first step 1, then step 2. Both scripts report everything they could not match; read the report.

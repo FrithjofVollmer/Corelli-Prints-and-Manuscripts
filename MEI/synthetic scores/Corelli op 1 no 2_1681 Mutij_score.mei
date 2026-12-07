@@ -2931,7 +2931,8 @@
                      </staff>
                      <staff xml:id="m89s3" n="3">
                         <layer xml:id="m89s3l1" n="1">
-                           <rest xml:id="rewfp6u" dur="semibrevis" num="2" numbase="1" />
+                           <rest xml:id="rewfp6u" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="rcwlhpdz" dur="fusa" />
                            <rest xml:id="rywnip7" dur="fusa" />
                            <note xml:id="njf2fov" dur="fusa" oct="3" pname="b" />
                         </layer>
@@ -4241,7 +4242,7 @@
                            <note xml:id="n1fqjrta" dur="semiminima" oct="5" pname="a" />
                            <note xml:id="nc88gud" dur="fusa" oct="5" pname="a" />
                            <note xml:id="nq7u3fx" dur="semiminima" oct="5" pname="b" />
-                           <rest dur="fusa" />
+                           <rest xml:id="r1g0x3k" dur="fusa" />
                         </layer>
                      </staff>
                      <staff xml:id="m126s3" n="3">
@@ -4304,7 +4305,8 @@
                      </staff>
                      <staff xml:id="m128s2" n="2">
                         <layer xml:id="m128s2l1" n="1">
-                           <rest xml:id="rc2u5d9" dur="minima" />
+                           <rest xml:id="rc2u5d9" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="r9kq4tzw" dur="fusa" />
                            <rest xml:id="r1ebwrns" dur="fusa" />
                            <note xml:id="n68pvno" dur="fusa" oct="5" pname="b" />
                         </layer>
