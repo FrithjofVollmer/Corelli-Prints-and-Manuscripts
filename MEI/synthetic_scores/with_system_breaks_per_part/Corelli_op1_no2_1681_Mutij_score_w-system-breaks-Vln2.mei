@@ -5,21 +5,24 @@
    <meiHead>
       <fileDesc>
          <titleStmt>
-            <title type="main">Arcangelo Op. 1 Trio Sonata No. 1 F Major</title>
+            <title type="main">Arcangelo Corelli: Op. 1 Trio Sonata No. 2 e Minor</title>
             <title type="subordinate">first print Rome: Giovanni Angelo Mutij [Muzi], 1681</title>
             <title type="subordinate">[score, non-original: published in parts]</title>
+            <title type="subordinate">with system and page breaks of the Vln. 2 part</title>
             <respStmt>
                <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
-               <persName role="printer">Giovanni Angelo Mutij [Muzi] (c.1625–?)</persName>
                <persName role="encoder">Frithjof Boemcke-Vollmer</persName>
             </respStmt>
          </titleStmt>
          <pubStmt>
             <publisher>
-               <date startdate="2026-12-06">original printing 1681, encoded 2026/12</date>
-               <corpName role="printer" auth.uri="https://www.treccani.it/enciclopedia/giovanni-angelo-muzi_(Dizionario-Biografico)/" auth="Dizionario Biografico degli Italiani">JGiovanni Angelo Mutij [Muzi] (c.1625–?)</corpName>
+               <persName>Frithjof Boemcke-Vollmer</persName>
             </publisher>
-            <availability>Creative Commons (CC) 4.0 BY-SA</availability>
+            <date startdate="2026-12-06">encoded 2026/12</date>
+            <identifier type="URI">https://github.com/FrithjofVollmer/Corelli-Prints-and-Manuscripts</identifier>
+            <availability>
+               <useRestrict>Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0): <ref target="https://creativecommons.org/licenses/by-nc/4.0/">https://creativecommons.org/licenses/by-nc/4.0/</ref></useRestrict>
+            </availability>
          </pubStmt>
          <seriesStmt>
             <title>Arcangelo Corelli Sonatas Opp. 1 &amp; 5: Historical Prints and Copies 1681-1750</title>
@@ -39,8 +42,59 @@
             <p xml:id="p25t3p7e">Augmentation dots: Dotted values are encoded as written, i.e. @dur followed by &lt;dot form="aug"/&gt;, and additionally carry num="2" numbase="3" (performed value = 3/2 of the written value). Strictly speaking, this ratio is redundant in MEI; it is a workaround because Verovio (tested with version 6.4.1) ignores augmentation dots in mensural notation (both @dots and &lt;dot&gt;) when calculating durations. The workaround should be removed once Verovio evaluates augmentation dots in mensural notation.</p>
             <p xml:id="pajhvm18">Semibrevis rests in the closing Allegro (3/8 and 6/8): In Mutij's print, these rests are of the duration of three fusae (cf. the respective annotations). They are encoded with their written value (dur="semibrevis") and num="8" numbase="3", relative to the undotted semibrevis of eight fusae; this also applies to dotted semibrevis rests (the dot carries no durational meaning in Verovio, see above).</p>
             <p xml:id="pw368x37">Score: This score is not original (the work was published in parts). In the closing Allegro, rests have been supplied editorially as semibrevis rests of three fusae each, i.e. corresponding to the semibrevis rests counted by the multi-measure rests of the parts (one per 3/8 unit, two per 6/8 measure).</p>
+            <p>Staff order: Violino primo (staff 1), Violino secondo (staff 2), Violoncello (staff 3).</p>
+            <p>System and page breaks (sb, pb) follow the Violino secondo part of the source; the other parts are included for reference and harmonic analysis. A measure divided by a system break is encoded as two measure elements, the continuation having no @n and metcon="false".</p>
+            <p>xml:ids of corresponding elements are identical with those of the score without system breaks (Corelli_op1_no2_1681_Mutij_score.mei).</p>
          </editorialDecl>
+         <projectDesc>
+            <p>Encoded within the research project "Instructive Music Notation in London and Rome, 1660–1750" (Frithjof Boemcke-Vollmer). Parts are transcribed from the source as printed or copied; synthetic scores combine the parts for study and analysis.</p>
+         </projectDesc>
       </encodingDesc>
+      <workList>
+         <work>
+            <title>Trio Sonata Op. 1 No. 2 in e minor</title>
+            <respStmt>
+               <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
+            </respStmt>
+            <key pname="e" mode="minor">e minor</key>
+         </work>
+      </workList>
+      <manifestationList>
+         <manifestation xml:id="mutij1681">
+            <identifier type="RISM_A_I" auth="RISM">C 3658</identifier>
+            <identifier type="RISM_ID" auth="RISM" auth.uri="https://opac.rism.info/id/rismid/rism990011043" codedval="rism990011043">https://opac.rism.info/id/rismid/rism990011043</identifier>
+            <titleStmt>
+               <title>[Arcangelo Corelli: Op. 1, first edition, parts]</title>
+            </titleStmt>
+            <pubStmt>
+               <publisher>
+                  <persName role="printer" auth="Dizionario Biografico degli Italiani" auth.uri="https://www.treccani.it/enciclopedia/giovanni-angelo-muzi_(Dizionario-Biografico)/">Giovanni Angelo Mutij [Muzi] (c. 1625–?)</persName>
+               </publisher>
+               <pubPlace>Rome</pubPlace>
+               <date isodate="1681">1681</date>
+            </pubStmt>
+            <physDesc>
+               <dimensions unit="cm">
+                  <height>23.7</height>
+                  <width>17.5</width>
+               </dimensions>
+            </physDesc>
+            <itemList>
+               <item xml:id="mutij1681_I-Bc">
+                  <physLoc>
+                     <repository>
+                        <corpName role="library">Museo internazionale e biblioteca della musica, Bologna</corpName>
+                        <identifier type="siglum" auth="RISM">I-Bc</identifier>
+                     </repository>
+                     <identifier type="shelfmark">[TODO: shelfmark]</identifier>
+                  </physLoc>
+                  <notesStmt>
+                     <annot>Encoded from the digital copy of this exemplar available on IMSLP: [TODO: IMSLP URL]</annot>
+                  </notesStmt>
+               </item>
+            </itemList>
+         </manifestation>
+      </manifestationList>
    </meiHead>
    <music>
       <body>

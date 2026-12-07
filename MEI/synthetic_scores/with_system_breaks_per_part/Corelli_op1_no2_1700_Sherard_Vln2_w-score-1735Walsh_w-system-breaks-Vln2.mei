@@ -5,26 +5,24 @@
    <meiHead>
       <fileDesc>
          <titleStmt>
-            <title type="main">Arcangelo Op. 1 Trio Sonata No. 2 e Minor</title>
+            <title type="main">Arcangelo Corelli: Op. 1 Trio Sonata No. 2 e Minor</title>
             <title type="subordinate">manuscript copy London: James Sherard [c. 1700]</title>
-            <title type="subordinate">Violino secundo</title>
-            <title type="subordinate">synthetic score: Vln. I and Vc parts not transmitted, filled from 1735 Walsh print</title>
-            <!--This synthetic score serves only for harmonic analyses and has not been thoroughly revised-->
+            <title type="subordinate">[score, non-original: Vln. 1 and Vc parts not transmitted, supplied from Walsh 1735]</title>
+            <title type="subordinate">with system and page breaks of the Vln. 2 part</title>
             <respStmt>
                <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
-               <persName role="copyist">James Sherard (1666–1738)</persName>
                <persName role="encoder">Frithjof Boemcke-Vollmer</persName>
             </respStmt>
          </titleStmt>
          <pubStmt>
             <publisher>
-               <date startdate="2026-12-02">original copy not dated [c. 1700], encoded 2026/12</date>
-               <corpName role="copyist" codedval="12307651X" auth.uri="https://d-nb.info/gnd/12307651X" auth="GND">James Sherard (1666–1738)</corpName>
-               <corpName role="printer" codedval="128518804" auth.uri="https://d-nb.info/gnd/128518804" auth="GND">John Walsh Sr. (1665/66–1736)</corpName>
-               <corpName role="organisation" codedval="1280854545" auth.uri="https://d-nb.info/gnd/1280854545" auth="GND">Walsh &amp; Randall (London)</corpName>
-               <name role="encoder">Frithjof Bömcke-Vollmer</name>
+               <persName>Frithjof Boemcke-Vollmer</persName>
             </publisher>
-            <availability>Creative Commons (CC) 4.0 BY-SA</availability>
+            <date startdate="2026-12-02">encoded 2026/12</date>
+            <identifier type="URI">https://github.com/FrithjofVollmer/Corelli-Prints-and-Manuscripts</identifier>
+            <availability>
+               <useRestrict>Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0): <ref target="https://creativecommons.org/licenses/by-nc/4.0/">https://creativecommons.org/licenses/by-nc/4.0/</ref></useRestrict>
+            </availability>
          </pubStmt>
          <seriesStmt>
             <title>Arcangelo Corelli Sonatas Opp. 1 &amp; 5: Historical Prints and Copies 1681-1750</title>
@@ -38,15 +36,89 @@
             </seriesStmt>
          </seriesStmt>
       </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <p>Synthetic score: Sherard's copy transmits the Violino secondo part only; Violino primo and Violoncello are supplied from Walsh's edition [1735] (see manifestationList).</p>
+            <p>Staff order: Violino primo (staff 1), Violino secondo (staff 2), Violoncello (staff 3).</p>
+            <p>System and page breaks (sb, pb) follow the Violino secondo part of the source; the other parts are included for reference and harmonic analysis. A measure divided by a system break is encoded as two measure elements, the continuation having no @n and metcon="false".</p>
+            <p>xml:ids of corresponding elements are identical with those of the score without system breaks (Corelli_op1_no2_1700_Sherard_Vln2_w-score-1735Walsh.mei).</p>
+         </editorialDecl>
+         <projectDesc>
+            <p>Encoded within the research project "Instructive Music Notation in London and Rome, 1660–1750" (Frithjof Boemcke-Vollmer). Parts are transcribed from the source as printed or copied; synthetic scores combine the parts for study and analysis.</p>
+         </projectDesc>
+      </encodingDesc>
+      <workList>
+         <work>
+            <title>Trio Sonata Op. 1 No. 2 in e minor</title>
+            <respStmt>
+               <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
+            </respStmt>
+            <key pname="e" mode="minor">e minor</key>
+         </work>
+      </workList>
       <manifestationList>
-         <manifestation>
+         <manifestation xml:id="sherard1700" singleton="true">
+            <titleStmt>
+               <title>[Arcangelo Corelli: Op. 1, manuscript copy, Violino secondo]</title>
+            </titleStmt>
+            <creation>
+               <persName role="copyist" codedval="12307651X" auth.uri="https://d-nb.info/gnd/12307651X" auth="GND">James Sherard (1666–1738)</persName>,
+               <geogName>London</geogName>,
+               <date isodate="1700">not dated [c. 1700]</date>
+            </creation>
+            <physDesc>
+               <dimensions unit="cm">[TODO: height × width in cm, to be measured at the Bodleian]</dimensions>
+            </physDesc>
             <physLoc>
                <repository>
                   <corpName role="archive" codedval="1212826469" auth.uri="https://d-nb.info/gnd/1212826469" auth="GND">The Bodleian Libraries, University of Oxford</corpName>
                </repository>
-               <identifier type="shelfmark">MS. Mus. Sch. C. 62</identifier>
+               <identifier type="shelfmark">MS. Mus. Sch. c. 62</identifier>
+               <identifier type="former_shelfmark">Music School B. 6. 40</identifier>
+               <identifier type="collection">CMD ID 17295</identifier>
                <identifier type="pages">pp. 15–28</identifier>
             </physLoc>
+            <notesStmt>
+               <annot>Not listed in RISM; accessible in the archive (Bodleian Libraries) only.</annot>
+            </notesStmt>
+         </manifestation>
+         <manifestation xml:id="walsh1735">
+            <identifier type="RISM_A_I" auth="RISM">C 3673</identifier>
+            <identifier type="RISM_ID" auth="RISM" auth.uri="https://opac.rism.info/id/rismid/rism990011058" codedval="rism990011058">https://opac.rism.info/id/rismid/rism990011058</identifier>
+            <titleStmt>
+               <title>Opera Prima. XII Sonatas of three parts for two Violins and a Bass with A Through Bass for ye Organ Harpsicord or ArchLute</title>
+            </titleStmt>
+            <pubStmt>
+               <publisher>
+                  <persName role="printer" codedval="128518804" auth.uri="https://d-nb.info/gnd/128518804" auth="GND">John Walsh Sr. (1665/66–1736)</persName>
+                  <corpName role="organisation" codedval="1280854545" auth.uri="https://d-nb.info/gnd/1280854545" auth="GND">Walsh &amp; Randall (London)</corpName>
+               </publisher>
+               <pubPlace>London</pubPlace>
+               <date isodate="1735">not dated [est. 1735]</date>
+            </pubStmt>
+            <physDesc>
+               <dimensions unit="cm">
+                  <height>33</height>
+                  <width>24</width>
+               </dimensions>
+            </physDesc>
+            <notesStmt>
+               <annot>Source of the Violino primo and Violoncello parts, which are not transmitted in Sherard's copy.</annot>
+            </notesStmt>
+            <itemList>
+               <item xml:id="walsh1735_I-CRsp">
+                  <physLoc>
+                     <repository>
+                        <corpName role="library">University of Pavia-Cremona, Musicology Dept.</corpName>
+                        <identifier type="siglum" auth="RISM">I-CRsp</identifier>
+                     </repository>
+                     <identifier type="shelfmark">[TODO: shelfmark]</identifier>
+                  </physLoc>
+                  <notesStmt>
+                     <annot>Encoded from the digital copy of this exemplar available on IMSLP: [TODO: IMSLP URL]</annot>
+                  </notesStmt>
+               </item>
+            </itemList>
          </manifestation>
       </manifestationList>
    </meiHead>
