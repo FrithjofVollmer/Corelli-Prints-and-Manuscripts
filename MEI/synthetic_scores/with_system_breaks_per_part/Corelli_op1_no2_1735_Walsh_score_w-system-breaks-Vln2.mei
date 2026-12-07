@@ -38,9 +38,17 @@
       </fileDesc>
       <encodingDesc xml:id="e0zj0s1">
          <appInfo xml:id="ak8h75b">
+            <application version="4.7.7">
+               <name>MuseScore Studio</name>
+               <p>Music notation software used for note input.</p>
+            </application>
             <application xml:id="awqteal1" startdate="2026-12-06T16:31:23" version="1.4.2" enddate="2026-12-06T16:31:32">
                <name xml:id="n1ssaq6">mei-friend</name>
                <p xml:id="pmpfdi71">First edit by mei-friend 1.4.2.</p>
+            </application>
+            <application version="2.1.337">
+               <name>Claude Code</name>
+               <p>AI coding assistant by Anthropic (model: Claude Opus 5.5), used under the encoder's direction for the alignment of xml:ids between related files, @corresp linking, consistency checks and batch edits. All content decisions were made and checked by the encoder.</p>
             </application>
          </appInfo>
          <editorialDecl>

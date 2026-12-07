@@ -36,6 +36,20 @@
          </seriesStmt>
       </fileDesc>
       <encodingDesc>
+         <appInfo>
+            <application version="4.7.7">
+               <name>MuseScore Studio</name>
+               <p>Music notation software used for note input.</p>
+            </application>
+            <application version="1.4.2">
+               <name>mei-friend</name>
+               <p>Web-based MEI editor used for editing and rendering the encoding.</p>
+            </application>
+            <application version="2.1.337">
+               <name>Claude Code</name>
+               <p>AI coding assistant by Anthropic (model: Claude Opus 5.5), used under the encoder's direction for the alignment of xml:ids between related files, @corresp linking, consistency checks and batch edits. All content decisions were made and checked by the encoder.</p>
+            </application>
+         </appInfo>
          <projectDesc>
             <p>Encoded within the research project "Instructive Music Notation in London and Rome, 1660–1750" (Frithjof Boemcke-Vollmer). Parts are transcribed from the source as printed or copied; synthetic scores combine the parts for study and analysis.</p>
          </projectDesc>

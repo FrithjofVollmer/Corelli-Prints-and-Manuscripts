@@ -37,6 +37,20 @@
          </seriesStmt>
       </fileDesc>
       <encodingDesc>
+         <appInfo>
+            <application version="4.7.7">
+               <name>MuseScore Studio</name>
+               <p>Music notation software used for note input.</p>
+            </application>
+            <application version="1.4.2">
+               <name>mei-friend</name>
+               <p>Web-based MEI editor used for editing and rendering the encoding.</p>
+            </application>
+            <application version="2.1.337">
+               <name>Claude Code</name>
+               <p>AI coding assistant by Anthropic (model: Claude Opus 5.5), used under the encoder's direction for the alignment of xml:ids between related files, @corresp linking, consistency checks and batch edits. All content decisions were made and checked by the encoder.</p>
+            </application>
+         </appInfo>
          <editorialDecl>
             <p>Synthetic score: Sherard's copy transmits the Violino secondo part only; Violino primo and Violoncello are supplied from Walsh's edition [1735] (see manifestationList).</p>
             <p>Staff order: Violino primo (staff 1), Violino secondo (staff 2), Violoncello (staff 3).</p>

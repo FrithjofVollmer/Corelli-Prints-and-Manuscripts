@@ -37,6 +37,20 @@
          </seriesStmt>
       </fileDesc>
       <encodingDesc xml:id="euon1w65">
+         <appInfo>
+            <application version="4.7.7">
+               <name>MuseScore Studio</name>
+               <p>Music notation software used for note input.</p>
+            </application>
+            <application version="1.4.2">
+               <name>mei-friend</name>
+               <p>Web-based MEI editor used for editing and rendering the encoding.</p>
+            </application>
+            <application version="2.1.337">
+               <name>Claude Code</name>
+               <p>AI coding assistant by Anthropic (model: Claude Opus 5.5), used under the encoder's direction for the alignment of xml:ids between related files, @corresp linking, consistency checks and batch edits. All content decisions were made and checked by the encoder.</p>
+            </application>
+         </appInfo>
          <editorialDecl xml:id="eiemzcvx">
             <p xml:id="pu0k30ax">Mensuration: The sign C is additionally encoded as tempus="2" prolatio="2" on every staffDef/scoreDef that states it; without these attributes Verovio falls back to a default (perfect) mensuration and miscalculates durations.</p>
             <p xml:id="p25t3p7e">Augmentation dots: Dotted values are encoded as written, i.e. @dur followed by &lt;dot form="aug"/&gt;, and additionally carry num="2" numbase="3" (performed value = 3/2 of the written value). Strictly speaking, this ratio is redundant in MEI; it is a workaround because Verovio (tested with version 6.4.1) ignores augmentation dots in mensural notation (both @dots and &lt;dot&gt;) when calculating durations. The workaround should be removed once Verovio evaluates augmentation dots in mensural notation.</p>
