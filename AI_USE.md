@@ -1,4 +1,4 @@
-# Declaration: Use of AI tools
+## AI use statement
 
 Parts of the work on this repository were carried out with the AI coding assistant Claude Code (Anthropic, model Claude Opus 5.5), used under the direction of the encoder:
 
