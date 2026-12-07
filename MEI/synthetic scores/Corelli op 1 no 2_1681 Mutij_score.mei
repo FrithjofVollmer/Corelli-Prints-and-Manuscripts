@@ -3523,7 +3523,7 @@
                      </staff>
                      <slur xml:id="sner4lw" startid="#n1hioa45" endid="#nmuvhsi" />
                   </measure>
-                 <measure xml:id="m15guvhm" n="106">
+                 <measure xml:id="m14b5khh" n="106">
                      <staff xml:id="m106s1" n="1">
                         <layer xml:id="m106s1l1" n="1">
                            <note xml:id="n1jdn9dr" dur="fusa" pname="d" oct="5" />
@@ -3903,14 +3903,14 @@
                               <accid xml:id="auwxu1b" accid="s" />
                            </note>
                            <dot form="aug" />
-                           <rest xml:id="h1evh7my" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="d118xgjd" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m116s3" n="3">
                         <layer xml:id="m116s3l1" n="1">
                            <note xml:id="n1iybkgv" dur="semiminima" oct="2" pname="b" num="2" numbase="3" />
                            <dot form="aug" />
-                           <rest xml:id="h1evh7my1" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="h1evh7my" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <dynam xml:id="d158bvl9" label="f" staff="1" startid="#n9jnlbg">forte</dynam>
@@ -4441,7 +4441,7 @@
                      </staff>
                      <slur xml:id="s1w79dnh" startid="#n1pyyf29" endid="#nkg09ug" />
                   </measure>
-                 <measure xml:id="mjd0ww3" n="132">
+                 <measure xml:id="m12m0k02" n="132">
                      <staff xml:id="m132s1" n="1">
                         <layer xml:id="m132s1l1" n="1">
                            <note xml:id="n1pgvo7j" dur="semiminima" pname="d" oct="5" num="2" numbase="3" />
@@ -4634,7 +4634,7 @@
                      </staff>
                      <slur xml:id="s9nbda2" startid="#n1lvow71" endid="#n1m38jng" />
                   </measure>
-                  <measure xml:id="m18s7049" n="137">
+                  <measure xml:id="m1nnncr4" n="137">
                      <staff xml:id="m137s1" n="1">
                         <layer xml:id="m137s1l1" n="1">
                            <note xml:id="n34zt9j" dur="fusa" pname="a" oct="5" />

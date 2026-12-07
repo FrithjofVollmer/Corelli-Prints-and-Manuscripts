@@ -3951,8 +3951,7 @@
                      </staff>
                      <staff xml:id="c50yo17" n="2">
                         <layer xml:id="d118xgjd" n="1">
-                           <rest xml:id="e16x65rt" dur="semiminima" num="2" numbase="3" />
-                           <dot form="aug" />
+                           <rest xml:id="e16x65rt" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="f1o33ukc" n="3">

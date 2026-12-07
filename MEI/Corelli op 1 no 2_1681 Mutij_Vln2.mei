@@ -1425,7 +1425,7 @@
                      <slur xml:id="skmm50v" startid="#n1dyssf7" endid="#nsruovc" curvedir="above" />
                   </measure>
                   <sb xml:id="y1rxk6n0" />
-                  <measure xml:id="j1i66bs4" metcon="false">
+                  <measure xml:id="lr7buv9" metcon="false">
                      <staff xml:id="s12vuati" n="1">
                         <layer xml:id="t1rrujc8" n="1">
                            <note xml:id="n28ylhz" dur="fusa" oct="5" pname="c">
@@ -1593,8 +1593,7 @@
                   <measure xml:id="wvav6q2" metcon="false">
                      <staff xml:id="f4uot41" n="1">
                         <layer xml:id="g19ks6tk" n="1">
-                           <rest xml:id="h76v30u" dur="semiminima" num="2" numbase="3" />
-                           <dot form="aug" />
+                           <rest xml:id="h76v30u" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                   </measure>
