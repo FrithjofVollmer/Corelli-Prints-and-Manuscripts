@@ -12,12 +12,13 @@ For each source (e.g. `1681_Mutij`, `1700_Sherard`, `1735_Walsh`) of a sonata th
 | **Score** (reference) | `MEI/synthetic_scores/Corelli_opX_noY_<source>_score.mei` (Sherard: `..._Vln2_w-score-1735Walsh.mei`) | Synthetic score. **Reference for xml:ids.** |
 | **Score with system breaks** | `MEI/synthetic_scores/with_system_breaks_per_part/..._w-system-breaks-<Part>.mei` | Same score with the `sb`/`pb` of one part; measures may be split at system ends (continuation measures without `@n`, `metcon="false"`). |
 
-Staff of the part within the scores (determine it by note alignment for new files, do not trust labels):
+Staff of the part within the scores (determine it by note alignment for new files, do not trust labels).
+All scores use the standard order Violino primo = 1, Violino secondo = 2, Violoncello = 3; keep it for new files:
 
 | Source | Part | Score staff | Score-with-breaks staff |
 |---|---|---|---|
 | 1681 Mutij | Vln2 | 2 | 2 |
-| 1700 Sherard | Vln2 | 1 | 2 (staves 1 and 2 swapped relative to the score: `--staff-map 1=2,2=1,3=3`) |
+| 1700 Sherard | Vln2 | 2 | 2 |
 | 1735 Walsh | Vln2 | 2 | 2 |
 
 **File names contain no spaces**: `Corelli_op<N>_no<N>_<year>_<source>_<part|score>[_<qualifier>].mei`
