@@ -4,13 +4,13 @@ Instructions for coding agents working on the MEI encodings in this repository.
 
 ## Related files
 
-For each source (e.g. `1681 Mutij`, `1700 Sherard`, `1735 Walsh`) of a sonata there can be three related MEI files:
+For each source (e.g. `1681_Mutij`, `1700_Sherard`, `1735_Walsh`) of a sonata there can be three related MEI files:
 
 | Role | Path pattern | Notes |
 |---|---|---|
-| **Part** | `MEI/Corelli op X no Y_<source>_<Part>.mei` | Transcription of the single part as printed/copied. Single staff (`n="1"`). |
-| **Score** (reference) | `MEI/synthetic scores/Corelli op X no Y_<source>_score.mei` (Sherard: `..._Vln2_w-score-1735Walsh.mei`) | Synthetic score. **Reference for xml:ids.** |
-| **Score with system breaks** | `MEI/synthetic scores/with system breaks (per part)/..._w-system-breaks-<Part>.mei` | Same score with the `sb`/`pb` of one part; measures may be split at system ends (continuation measures without `@n`, `metcon="false"`). |
+| **Part** | `MEI/Corelli_opX_noY_<source>_<Part>.mei` | Transcription of the single part as printed/copied. Single staff (`n="1"`). |
+| **Score** (reference) | `MEI/synthetic_scores/Corelli_opX_noY_<source>_score.mei` (Sherard: `..._Vln2_w-score-1735Walsh.mei`) | Synthetic score. **Reference for xml:ids.** |
+| **Score with system breaks** | `MEI/synthetic_scores/with_system_breaks_per_part/..._w-system-breaks-<Part>.mei` | Same score with the `sb`/`pb` of one part; measures may be split at system ends (continuation measures without `@n`, `metcon="false"`). |
 
 Staff of the part within the scores (determine it by note alignment for new files, do not trust labels):
 
@@ -19,6 +19,9 @@ Staff of the part within the scores (determine it by note alignment for new file
 | 1681 Mutij | Vln2 | 2 | 2 |
 | 1700 Sherard | Vln2 | 1 | 1 |
 | 1735 Walsh | Vln2 | 2 | 1 (staves 1 and 2 swapped: `--staff-map 1=2,2=1,3=3`) |
+
+**File names contain no spaces**: `Corelli_op<N>_no<N>_<year>_<source>_<part|score>[_<qualifier>].mei`
+(underscores between fields, hyphens inside a field such as `w-system-breaks-Vln2`). Keep this scheme for new files.
 
 ## Rules
 
@@ -30,9 +33,9 @@ Whenever you create or change one of these related files, keep them in sync:
    elements in two files of the same source.
 2. **Missing xml:ids** are filled with the id of the matching element in the sister file (`--fill-ref`), not newly invented.
 3. **Part ↔ score: reciprocal `@corresp`.** Every linkable element of the part points to its counterpart(s) in the
-   score (without breaks), and the score's corresponding staff points back. Values are relative URIs with spaces
-   percent-encoded, e.g. `synthetic%20scores/Corelli%20op%201%20no%202_1681%20Mutij_score.mei#n1i1qj64` (part → score)
-   and `../Corelli%20op%201%20no%202_1681%20Mutij_Vln2.mei#n1ka9422` (score → part). A `multiRest` points to all
+   score (without breaks), and the score's corresponding staff points back. Values are relative URIs,
+   e.g. `synthetic_scores/Corelli_op1_no2_1681_Mutij_score.mei#n1i1qj64` (part → score)
+   and `../Corelli_op1_no2_1681_Mutij_Vln2.mei#n1ka9422` (score → part). A `multiRest` points to all
    score rests it covers. Not linked: `sb`, `pb`, `annot`, `pgHead`, `rend`, header.
    **Timing:** set `@corresp` only once file paths and names are final (the links contain the paths);
    until then keep the files free of `@corresp`. Align xml:ids (rules 1–2) right away. To take links out
@@ -52,10 +55,10 @@ Requires Python 3 with `lxml`. Run from `MEI/`:
 
 ```sh
 # 1. align ids of the score with breaks to the score (dry run, then --write)
-python3 ../tools/mei_align_ids.py "synthetic scores/<score>.mei" "synthetic scores/with system breaks (per part)/<score-w-breaks>.mei" [--staff-map 1=2,2=1,3=3] [--fill-ref] [--override OLD=NEW] [--write]
+python3 ../tools/mei_align_ids.py synthetic_scores/<score>.mei synthetic_scores/with_system_breaks_per_part/<score-w-breaks>.mei [--staff-map 1=2,2=1,3=3] [--fill-ref] [--override OLD=NEW] [--write]
 
 # 2. reciprocal @corresp between part and score (dry run, then --write); re-running replaces existing links
-python3 ../tools/mei_corresp.py "<part>.mei" "synthetic scores/<score>.mei" --part-staff 1 --score-staff <n> [--write | --remove]
+python3 ../tools/mei_corresp.py <part>.mei synthetic_scores/<score>.mei --part-staff 1 --score-staff <n> [--write | --remove]
 ```
 
 Order: first step 1, then step 2. Both scripts report everything they could not match; read the report.
