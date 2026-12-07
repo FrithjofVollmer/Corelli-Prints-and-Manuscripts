@@ -33,6 +33,14 @@
             </seriesStmt>
          </seriesStmt>
       </fileDesc>
+      <encodingDesc xml:id="esczv3or">
+         <editorialDecl xml:id="ee2ot7e3">
+            <p xml:id="pw1hwxie">Mensuration: The sign C is additionally encoded as tempus="2" prolatio="2" on every staffDef/scoreDef that states it; without these attributes Verovio falls back to a default (perfect) mensuration and miscalculates durations.</p>
+            <p xml:id="pngx446w">Augmentation dots: Dotted values are encoded as written, i.e. @dur followed by &lt;dot form="aug"/&gt;, and additionally carry num="2" numbase="3" (performed value = 3/2 of the written value). Strictly speaking, this ratio is redundant in MEI; it is a workaround because Verovio (tested with version 6.4.1) ignores augmentation dots in mensural notation (both @dots and &lt;dot&gt;) when calculating durations. The workaround should be removed once Verovio evaluates augmentation dots in mensural notation.</p>
+            <p xml:id="pda09bcw">Semibrevis rests in the closing Allegro (3/8 and 6/8): In Mutij's print, these rests are of the duration of three fusae (cf. the respective annotations). They are encoded with their written value (dur="semibrevis") and num="8" numbase="3", relative to the undotted semibrevis of eight fusae; this also applies to dotted semibrevis rests (the dot carries no durational meaning in Verovio, see above).</p>
+            <p xml:id="pw368x37">Score: This score is not original (the work was published in parts). In the closing Allegro, rests have been supplied editorially as semibrevis rests of three fusae each, i.e. corresponding to the semibrevis rests counted by the multi-measure rests of the parts (one per 3/8 unit, two per 6/8 measure).</p>
+         </editorialDecl>
+      </encodingDesc>
    </meiHead>
    <music>
       <body>
@@ -57,20 +65,20 @@
                   </pgHead>
                   <staffGrp xml:id="k2whsaf">
                      <staffGrp xml:id="l1by5u69">
-                        <staffDef xml:id="ne7deup" n="1" lines="5" keysig="1s" mensur.sign="C" notationtype="mensural.white">
+                        <staffDef xml:id="ne7deup" n="1" lines="5" keysig="1s" mensur.sign="C" tempus="2" prolatio="2" notationtype="mensural.white">
                            <label xml:id="w1po3ygw">Violino primo</label>
                            <labelAbbr xml:id="y1pidozx">Vl. I</labelAbbr>
                            <instrDef xml:id="a1q4eubr" midi.instrnum="40" />
                            <clef xml:id="b1n3ovgj" shape="G" line="2" />
                         </staffDef>
-                        <staffDef xml:id="c1hapq7k" n="2" lines="5" keysig="1s" mensur.sign="C" notationtype="mensural.white">
+                        <staffDef xml:id="c1hapq7k" n="2" lines="5" keysig="1s" mensur.sign="C" tempus="2" prolatio="2" notationtype="mensural.white">
                            <label xml:id="l1w9i2hg">Violino secondo</label>
                            <labelAbbr xml:id="n19zezq">Vl. II<lb xml:id="pleq0uy" />
                            </labelAbbr>
                            <instrDef xml:id="q1mkd3na" midi.instrnum="40" />
                            <clef xml:id="r1imi50s" shape="G" line="2" />
                         </staffDef>
-                        <staffDef xml:id="shuq4t" n="3" lines="5" keysig="1s" mensur.sign="C" notationtype="mensural.white">
+                        <staffDef xml:id="shuq4t" n="3" lines="5" keysig="1s" mensur.sign="C" tempus="2" prolatio="2" notationtype="mensural.white">
                            <label xml:id="b1xb9dy7">Violoncello</label>
                            <labelAbbr xml:id="d1uzxznc">Vc.</labelAbbr>
                            <instrDef xml:id="f1dw9ab0" midi.instrnum="42" />
@@ -107,7 +115,8 @@
                      </staff>
                      <staff xml:id="m1s3" n="3">
                         <layer xml:id="m1s3l1" n="1">
-                           <note xml:id="n139t1y9" dots="1" dur="minima" oct="3" pname="e" num="3" numbase="4" />
+                           <note xml:id="n139t1y9" dur="minima" oct="3" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="np8e99q" dur="semiminima" oct="3" pname="d">
                               <accid xml:id="a9c7fxh" accid="s" />
                            </note>
@@ -253,7 +262,8 @@
                      </staff>
                      <staff xml:id="m5s3" n="3">
                         <layer xml:id="m5s3l1" n="1">
-                           <note xml:id="nc865up" dots="1" dur="minima" oct="3" pname="b" />
+                           <note xml:id="nc865up" dur="minima" oct="3" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n16clkux" dur="semiminima" oct="3" pname="a">
                               <accid xml:id="a1dcbn1m" accid="s" />
                            </note>
@@ -332,9 +342,10 @@
                   <measure xml:id="m84tphs" n="8">
                      <staff xml:id="m8s1" n="1">
                         <layer xml:id="m8s1l1" n="1">
-                           <note xml:id="n1gqs6ml" dots="1" dur="semiminima" oct="5" pname="f">
+                           <note xml:id="n1gqs6ml" dur="semiminima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="yxni49f" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="n1kjvmoc" dur="fusa" oct="5" pname="c">
                               <accid xml:id="a1gen7z9" accid="s" />
                            </note>
@@ -375,7 +386,8 @@
                   <measure xml:id="md3wix5" n="9">
                      <staff xml:id="m9s1" n="1">
                         <layer xml:id="m9s1l1" n="1">
-                           <note xml:id="n11ym6xl" dots="1" dur="semiminima" oct="5" pname="d" />
+                           <note xml:id="n11ym6xl" dur="semiminima" oct="5" pname="d" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nvjh4mj" dur="fusa" oct="5" pname="d">
                               <accid xml:id="a1dzr38z" accid="s" />
                            </note>
@@ -397,7 +409,8 @@
                            <note xml:id="nfj3syl" dur="fusa" oct="5" pname="f">
                               <accid xml:id="xw40fnd" accid.ges="s" />
                            </note>
-                           <note xml:id="n1uxj087" dots="1" dur="semiminima" oct="5" pname="g" />
+                           <note xml:id="n1uxj087" dur="semiminima" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nxhxbzw" dur="fusa" oct="5" pname="g">
                               <accid xml:id="atktohn" accid="s" />
                            </note>
@@ -424,7 +437,8 @@
                   <measure xml:id="m1yfufa8" n="10">
                      <staff xml:id="m10s1" n="1">
                         <layer xml:id="m10s1l1" n="1">
-                           <note xml:id="ndcxm2" dots="1" dur="semiminima" oct="5" pname="c" />
+                           <note xml:id="ndcxm2" dur="semiminima" oct="5" pname="c" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1001cv3" dur="fusa" oct="5" pname="c">
                               <accid xml:id="ad06cb1" accid="s" />
                            </note>
@@ -442,9 +456,10 @@
                            <note xml:id="n1xnozd0" dur="fusa" oct="5" pname="b" />
                            <note xml:id="n151cx6x" dur="fusa" oct="5" pname="a" />
                            <note xml:id="n1ofgyb0" dur="fusa" oct="5" pname="g" />
-                           <note xml:id="n6kt1gs" dots="1" dur="semiminima" oct="5" pname="f">
+                           <note xml:id="n6kt1gs" dur="semiminima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="p1o5sk63" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="n12js3u8" dur="fusa" oct="5" pname="f">
                               <accid xml:id="rkaihg4" accid.ges="s" />
                            </note>
@@ -452,9 +467,11 @@
                      </staff>
                      <staff xml:id="m10s3" n="3">
                         <layer xml:id="m10s3l1" n="1">
-                           <note xml:id="n1usu3ey" dots="1" dur="semiminima" oct="3" pname="a" />
+                           <note xml:id="n1usu3ey" dur="semiminima" oct="3" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1495pq4" dur="fusa" oct="2" pname="a" />
-                           <note xml:id="n1do168j" dots="1" dur="semiminima" oct="3" pname="d" />
+                           <note xml:id="n1do168j" dur="semiminima" oct="3" pname="d" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n14052lz" dur="fusa" oct="3" pname="d" />
                         </layer>
                      </staff>
@@ -467,7 +484,8 @@
                   <measure xml:id="m1n8qtgk" n="11">
                      <staff xml:id="m11s1" n="1">
                         <layer xml:id="m11s1l1" n="1">
-                           <note xml:id="n1lk0x9q" dots="1" dur="semiminima" oct="4" pname="b" />
+                           <note xml:id="n1lk0x9q" dur="semiminima" oct="4" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1s4x7qm" dur="fusa" oct="4" pname="b" />
                            <note xml:id="ndd0skf" dur="semiminima" oct="5" pname="c" />
                            <note xml:id="n197mg1u" dur="fusa" oct="4" pname="b" />
@@ -491,7 +509,8 @@
                      </staff>
                      <staff xml:id="m11s3" n="3">
                         <layer xml:id="m11s3l1" n="1">
-                           <note xml:id="n1rpdvjq" dots="1" dur="semiminima" oct="3" pname="g" />
+                           <note xml:id="n1rpdvjq" dur="semiminima" oct="3" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nj077h5" dur="fusa" oct="2" pname="g" />
                            <note xml:id="nq2twsc" dur="semiminima" oct="3" pname="c" />
                            <note xml:id="n10owyqe" dur="semiminima" oct="2" pname="g" />
@@ -505,7 +524,8 @@
                      <staff xml:id="m12s1" n="1">
                         <layer xml:id="m12s1l1" n="1">
                            <note xml:id="n1thlx03" dur="minima" oct="4" pname="a" />
-                           <note xml:id="n1jgdns6" dots="1" dur="semiminima" oct="4" pname="g" />
+                           <note xml:id="n1jgdns6" dur="semiminima" oct="4" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nu1e92l" dur="fusa" oct="5" pname="b" />
                         </layer>
                      </staff>
@@ -524,7 +544,8 @@
                         <layer xml:id="m12s3l1" n="1">
                            <note xml:id="n1xbr9o" dur="semiminima" oct="3" pname="d" />
                            <note xml:id="n1gux179" dur="semiminima" oct="2" pname="d" />
-                           <note xml:id="n19aghgo" dots="1" dur="semiminima" oct="2" pname="g" />
+                           <note xml:id="n19aghgo" dur="semiminima" oct="2" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nk7n5ql" dur="fusa" oct="3" pname="g" />
                         </layer>
                      </staff>
@@ -533,10 +554,12 @@
                   <measure xml:id="m19zwwyk" n="13">
                      <staff xml:id="m13s1" n="1">
                         <layer xml:id="m13s1l1" n="1">
-                           <note xml:id="n1qr9ldu" dots="1" dur="semiminima" oct="5" pname="a" />
+                           <note xml:id="n1qr9ldu" dur="semiminima" oct="5" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nq853q9" dur="semifusa" oct="5" pname="b" />
                            <note xml:id="n2gxnbw" dur="semifusa" oct="5" pname="a" />
-                           <note xml:id="n15o422f" dots="1" dur="semiminima" oct="5" pname="g" />
+                           <note xml:id="n15o422f" dur="semiminima" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="ngbqjvi" dur="fusa" oct="5" pname="g">
                               <accid xml:id="a1rtvfkd" accid="s" />
                            </note>
@@ -564,9 +587,10 @@
                      </staff>
                      <staff xml:id="m13s3" n="3">
                         <layer xml:id="m13s3l1" n="1">
-                           <note xml:id="niwm64t" dots="1" dur="semiminima" oct="3" pname="f">
+                           <note xml:id="niwm64t" dur="semiminima" oct="3" pname="f" num="2" numbase="3">
                               <accid xml:id="ypfa35d" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="not4448" dur="fusa" oct="2" pname="b" />
                            <note xml:id="nkv5h0k" dur="fusa" oct="3" pname="e" />
                            <note xml:id="n14pv2tv" dur="fusa" oct="3" pname="d" />
@@ -593,7 +617,8 @@
                      </staff>
                      <staff xml:id="m14s2" n="2">
                         <layer xml:id="m14s2l1" n="1">
-                           <note xml:id="ntz3uzj" dots="1" dur="semiminima" oct="5" pname="c" />
+                           <note xml:id="ntz3uzj" dur="semiminima" oct="5" pname="c" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n5oyhox" dur="fusa" oct="5" pname="c">
                               <accid xml:id="ai9gxsv" accid="s" />
                            </note>
@@ -607,7 +632,8 @@
                      </staff>
                      <staff xml:id="m14s3" n="3">
                         <layer xml:id="m14s3l1" n="1">
-                           <note xml:id="n1ufbkgg" dots="1" dur="semiminima" oct="2" pname="a" />
+                           <note xml:id="n1ufbkgg" dur="semiminima" oct="2" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n2o3k4w" dur="fusa" oct="2" pname="a" />
                            <note xml:id="nqzgytl" dur="minima" oct="3" pname="d" />
                         </layer>
@@ -663,7 +689,8 @@
                      <staff xml:id="m16s1" n="1">
                         <layer xml:id="m16s1l1" n="1">
                            <note xml:id="n1qmsko9" dur="semiminima" oct="4" pname="a" />
-                           <note xml:id="nz745bk" dots="1" dur="fusa" oct="4" pname="a" />
+                           <note xml:id="nz745bk" dur="fusa" oct="4" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="ne9hwb8" dur="semifusa" oct="4" pname="g">
                               <accid xml:id="a1d8g359" accid="s" />
                            </note>
@@ -675,9 +702,11 @@
                      </staff>
                      <staff xml:id="m16s2" n="2">
                         <layer xml:id="m16s2l1" n="1">
-                           <note xml:id="n11k2pcg" dots="1" dur="fusa" oct="5" pname="d" />
+                           <note xml:id="n11k2pcg" dur="fusa" oct="5" pname="d" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n139138i" dur="semifusa" oct="5" pname="c" />
-                           <note xml:id="n1cblx6b" dots="1" dur="fusa" oct="4" pname="b" />
+                           <note xml:id="n1cblx6b" dur="fusa" oct="4" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nwtf2gj" dur="semifusa" oct="4" pname="b" />
                            <note xml:id="nanvc8c" dur="semiminima" oct="4" pname="a" />
                            <rest xml:id="r1tptmgj" dur="semiminima" />
@@ -729,7 +758,8 @@
                      </staff>
                      <staff xml:id="m17s3" n="3">
                         <layer xml:id="m17s3l1" n="1">
-                           <note xml:id="nq8gqf3" dots="1" dur="semiminima" oct="2" pname="a" />
+                           <note xml:id="nq8gqf3" dur="semiminima" oct="2" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nxyvisk" dur="fusa" oct="3" pname="a" />
                            <note xml:id="n1thj9kl" dur="fusa" oct="4" pname="d" />
                            <note xml:id="n1tvr426" dur="fusa" oct="4" pname="c" />
@@ -759,7 +789,8 @@
                      </staff>
                      <staff xml:id="m18s3" n="3">
                         <layer xml:id="m18s3l1" n="1">
-                           <note xml:id="n1624lv" dots="1" dur="semiminima" oct="3" pname="g" />
+                           <note xml:id="n1624lv" dur="semiminima" oct="3" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n63pzgx" dur="fusa" oct="3" pname="g">
                               <accid xml:id="a3appaz" accid="s" />
                            </note>
@@ -782,7 +813,8 @@
                      <staff xml:id="m19s1" n="1">
                         <layer xml:id="m19s1l1" n="1">
                            <note xml:id="n19drc67" dur="semiminima" oct="5" pname="e" />
-                           <note xml:id="nn75lsb" dots="1" dur="fusa" oct="5" pname="e" />
+                           <note xml:id="nn75lsb" dur="fusa" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n336l20" dur="semifusa" oct="5" pname="d">
                               <accid xml:id="a11d6gdp" accid="s" />
                            </note>
@@ -806,7 +838,7 @@
                      </staff>
                   </measure>
                   <sb xml:id="n16yidtq" />
-                  <scoreDef xml:id="o194du6d" mensur.sign="C" />
+                  <scoreDef xml:id="o194du6d" mensur.sign="C" tempus="2" prolatio="2" />
                   <measure xml:id="m1w9qbxa" n="20">
                      <staff xml:id="m20s1" n="1">
                         <layer xml:id="m20s1l1" n="1">
@@ -852,7 +884,8 @@
                      <staff xml:id="m21s3" n="3">
                         <layer xml:id="m21s3l1" n="1">
                            <rest xml:id="rk25l2t" dur="minima" />
-                           <note xml:id="n10rzx36" dots="1" dur="semiminima" oct="3" pname="b" />
+                           <note xml:id="n10rzx36" dur="semiminima" oct="3" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nt9ovfz" dur="fusa" oct="3" pname="a" />
                         </layer>
                      </staff>
@@ -861,7 +894,8 @@
                   <measure xml:id="mogdzvb" n="22">
                      <staff xml:id="m22s1" n="1">
                         <layer xml:id="m22s1l1" n="1">
-                           <note xml:id="neuin8g" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <note xml:id="neuin8g" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1plcqtl" dur="fusa" oct="5" pname="d" />
                            <note xml:id="n1cioyh" dur="fusa" oct="5" pname="c" />
                            <note xml:id="n199nmgc" dur="fusa" oct="4" pname="b" />
@@ -887,7 +921,8 @@
                               <accid xml:id="t1t57ybb" accid.ges="s" />
                            </note>
                            <note xml:id="n12innsi" dur="semiminima" oct="3" pname="e" />
-                           <note xml:id="n1lgcri3" dots="1" dur="semiminima" oct="3" pname="a" />
+                           <note xml:id="n1lgcri3" dur="semiminima" oct="3" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n18nset3" dur="fusa" oct="3" pname="g" />
                         </layer>
                      </staff>
@@ -896,7 +931,8 @@
                   <measure xml:id="m1dsj44j" n="23">
                      <staff xml:id="m23s1" n="1">
                         <layer xml:id="m23s1l1" n="1">
-                           <note xml:id="nd0a2x5" dots="1" dur="semiminima" oct="5" pname="d" />
+                           <note xml:id="nd0a2x5" dur="semiminima" oct="5" pname="d" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n19qqimk" dur="fusa" oct="5" pname="c" />
                            <note xml:id="nrbtdrs" dur="fusa" oct="4" pname="b" />
                            <note xml:id="n1rpywhq" dur="fusa" oct="4" pname="a" />
@@ -1107,7 +1143,8 @@
                            <note xml:id="nco8ahl" dur="fusa" oct="5" pname="f">
                               <accid xml:id="x8hn9la" accid.ges="s" />
                            </note>
-                           <note xml:id="nac4nsj" dots="1" dur="semiminima" oct="5" pname="g" />
+                           <note xml:id="nac4nsj" dur="semiminima" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n190mpyt" dur="fusa" oct="5" pname="g" />
                         </layer>
                      </staff>
@@ -1137,7 +1174,8 @@
                      </staff>
                      <staff xml:id="m30s2" n="2">
                         <layer xml:id="m30s2l1" n="1">
-                           <note xml:id="nx0csvf" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <note xml:id="nx0csvf" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1anw3e9" dur="fusa" oct="5" pname="e" />
                            <note xml:id="n7hx7xt" dur="fusa" oct="5" pname="d">
                               <accid xml:id="aal2ydx" accid="s" />
@@ -1222,7 +1260,8 @@
                      <staff xml:id="m33s1" n="1">
                         <layer xml:id="m33s1l1" n="1">
                            <note xml:id="nvo9dxs" dur="semiminima" oct="5" pname="a" />
-                           <note xml:id="n1yczf1g" dots="1" dur="fusa" oct="5" pname="g" />
+                           <note xml:id="n1yczf1g" dur="fusa" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nvtqzxm" dur="semifusa" oct="5" pname="f">
                               <accid xml:id="l1qhlbyf" accid.ges="s" />
                            </note>
@@ -1230,7 +1269,8 @@
                            <note xml:id="nddmidz" dur="fusa" oct="5" pname="f">
                               <accid xml:id="o3ddhj" accid.ges="s" />
                            </note>
-                           <note xml:id="n6wix4i" dots="1" dur="fusa" oct="5" pname="g" />
+                           <note xml:id="n6wix4i" dur="fusa" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1l131id" dur="semifusa" oct="5" pname="g" />
                         </layer>
                      </staff>
@@ -1329,7 +1369,8 @@
                            <note xml:id="n1rlzmn6" dur="semiminima" oct="5" pname="f">
                               <accid xml:id="h1y3is5w" accid.ges="s" />
                            </note>
-                           <note xml:id="n1l1edvx" dots="1" dur="semiminima" oct="5" pname="g" />
+                           <note xml:id="n1l1edvx" dur="semiminima" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1z13wyb" dur="fusa" oct="5" pname="b" />
                         </layer>
                      </staff>
@@ -1505,7 +1546,8 @@
                            <note xml:id="n1sovaje" dur="fusa" oct="5" pname="f">
                               <accid xml:id="lvfpan3" accid.ges="s" />
                            </note>
-                           <note xml:id="n1x7x1oz" dots="1" dur="fusa" oct="5" pname="e" />
+                           <note xml:id="n1x7x1oz" dur="fusa" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nius089" dur="semifusa" oct="5" pname="d" />
                            <note xml:id="n1aj7s4g" dur="minima" oct="5" pname="c" />
                         </layer>
@@ -1539,7 +1581,8 @@
                         <layer xml:id="m42s1l1" n="1">
                            <note xml:id="n948v3a" dur="fusa" oct="5" pname="c" />
                            <note xml:id="noqde0h" dur="fusa" oct="5" pname="e" />
-                           <note xml:id="n6y6s48" dots="1" dur="fusa" oct="5" pname="d" />
+                           <note xml:id="n6y6s48" dur="fusa" oct="5" pname="d" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nbkjdpb" dur="semifusa" oct="5" pname="c" />
                            <note xml:id="n99iksw" dur="minima" oct="4" pname="b" />
                         </layer>
@@ -1573,9 +1616,10 @@
                         <layer xml:id="m43s1l1" n="1">
                            <note xml:id="n2z0dxa" dur="fusa" oct="4" pname="b" />
                            <note xml:id="n1bet9bz" dur="fusa" oct="5" pname="d" />
-                           <note xml:id="n17eh256" dots="1" dur="fusa" oct="5" pname="c">
+                           <note xml:id="n17eh256" dur="fusa" oct="5" pname="c" num="2" numbase="3">
                               <accid xml:id="as0fxlo" accid="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="npa8jf5" dur="semifusa" oct="4" pname="b" />
                            <note xml:id="nyj4og3" dur="fusa" oct="4" pname="a">
                               <accid xml:id="acvun1z" accid="s" />
@@ -1591,7 +1635,8 @@
                         <layer xml:id="m43s2l1" n="1">
                            <rest xml:id="r1ocwzh8" dur="minima" />
                            <note xml:id="n1oiou0v" dur="semiminima" oct="5" pname="e" stem.dir="down" />
-                           <note xml:id="n1y747tj" dots="1" dur="fusa" oct="5" pname="d" />
+                           <note xml:id="n1y747tj" dur="fusa" oct="5" pname="d" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1on95g2" dur="semifusa" oct="5" pname="d" />
                         </layer>
                      </staff>
@@ -1636,9 +1681,10 @@
                      </staff>
                      <staff xml:id="m44s3" n="3">
                         <layer xml:id="m44s3l1" n="1">
-                           <note xml:id="nzs6yuq" dots="1" dur="semiminima" oct="4" pname="f">
+                           <note xml:id="nzs6yuq" dur="semiminima" oct="4" pname="f" num="2" numbase="3">
                               <accid xml:id="aa75zqo" accid="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="n1fen4jz" dur="fusa" oct="4" pname="e" />
                            <note xml:id="n2ve1as" dur="semiminima" oct="4" pname="d" />
                            <note xml:id="ns5alxe" dur="semiminima" oct="4" pname="d">
@@ -1663,7 +1709,8 @@
                         <layer xml:id="m45s2l1" n="1">
                            <note xml:id="nft0e9e" dur="fusa" oct="5" pname="g" />
                            <note xml:id="ngfcih" dur="fusa" oct="5" pname="b" />
-                           <note xml:id="nrmu76q" dots="1" dur="fusa" oct="5" pname="a" />
+                           <note xml:id="nrmu76q" dur="fusa" oct="5" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nwdg8vl" dur="semifusa" oct="5" pname="g" />
                            <note xml:id="n1qlvv4g" dur="minima" oct="5" pname="f">
                               <accid xml:id="dqx33x4" accid.ges="s" />
@@ -1697,7 +1744,8 @@
                               <accid xml:id="e19hibc5" accid.ges="s" />
                            </note>
                            <note xml:id="nbbizpj" dur="fusa" oct="5" pname="a" />
-                           <note xml:id="n1i5uel8" dots="1" dur="fusa" oct="5" pname="g" />
+                           <note xml:id="n1i5uel8" dur="fusa" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="ng44ld6" dur="semifusa" oct="5" pname="f">
                               <accid xml:id="i9gqc5b" accid.ges="s" />
                            </note>
@@ -1724,7 +1772,8 @@
                         <layer xml:id="m47s1l1" n="1">
                            <rest xml:id="r150xtuc" dur="minima" />
                            <note xml:id="n1gznpho" dur="semiminima" oct="5" pname="a" />
-                           <note xml:id="ni77pe9" dots="1" dur="fusa" oct="5" pname="g" />
+                           <note xml:id="ni77pe9" dur="fusa" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="ncqj3t2" dur="semifusa" oct="5" pname="g" />
                         </layer>
                      </staff>
@@ -1732,15 +1781,17 @@
                         <layer xml:id="m47s2l1" n="1">
                            <note xml:id="n142znq1" dur="fusa" oct="5" pname="e" />
                            <note xml:id="n14nnrq8" dur="fusa" oct="5" pname="g" />
-                           <note xml:id="n4pazhv" dots="1" dur="fusa" oct="5" pname="f">
+                           <note xml:id="n4pazhv" dur="fusa" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="o1xsre3" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="n3njxd8" dur="semifusa" oct="5" pname="e" />
                            <note xml:id="n1i116nw" dur="fusa" oct="5" pname="d">
                               <accid xml:id="a1cuuas7" accid="s" />
                            </note>
                            <note xml:id="nksyio0" dur="fusa" oct="4" pname="b" />
-                           <note xml:id="nm8pdr5" dots="1" dur="fusa" oct="5" pname="e" />
+                           <note xml:id="nm8pdr5" dur="fusa" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n6d0r7" dur="semifusa" oct="5" pname="e" />
                         </layer>
                      </staff>
@@ -1778,7 +1829,8 @@
                      </staff>
                      <staff xml:id="m48s3" n="3">
                         <layer xml:id="m48s3l1" n="1">
-                           <note xml:id="n1e6ct5r" dots="1" dur="semiminima" oct="3" pname="b" />
+                           <note xml:id="n1e6ct5r" dur="semiminima" oct="3" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1eaugtf" dur="fusa" oct="3" pname="a" />
                            <note xml:id="n11t6z9a" dur="fusa" oct="3" pname="g" />
                            <note xml:id="nskyykv" dur="fusa" oct="3" pname="f">
@@ -1905,7 +1957,8 @@
                      <staff xml:id="m52s3" n="3">
                         <layer xml:id="m52s3l1" n="1">
                            <note xml:id="nipv0u1" dur="minima" oct="2" pname="b" />
-                           <note xml:id="nw7b2oc" dots="1" dur="semiminima" oct="3" pname="b" />
+                           <note xml:id="nw7b2oc" dur="semiminima" oct="3" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1351fdc" dur="fusa" oct="3" pname="a" />
                         </layer>
                      </staff>
@@ -1926,7 +1979,8 @@
                      </staff>
                      <staff xml:id="m53s2" n="2">
                         <layer xml:id="m53s2l1" n="1">
-                           <note xml:id="n1e19x6d" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <note xml:id="n1e19x6d" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1a3ogrk" dur="fusa" oct="5" pname="d">
                               <accid xml:id="a1gr1tvq" accid="n" />
                            </note>
@@ -1945,7 +1999,8 @@
                               <accid xml:id="btljzbi" accid.ges="s" />
                            </note>
                            <note xml:id="njfdlm4" dur="semiminima" oct="3" pname="e" />
-                           <note xml:id="n16mxdnx" dots="1" dur="semiminima" oct="3" pname="a" />
+                           <note xml:id="n16mxdnx" dur="semiminima" oct="3" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="npbeghr" dur="fusa" oct="3" pname="a" />
                         </layer>
                      </staff>
@@ -2050,7 +2105,8 @@
                   <measure xml:id="m6mk2yv" n="58">
                      <staff xml:id="m58s1" n="1">
                         <layer xml:id="m58s1l1" n="1">
-                           <note xml:id="neylw1u" dots="1" dur="semiminima" oct="5" pname="a" />
+                           <note xml:id="neylw1u" dur="semiminima" oct="5" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1qecmr8" dur="fusa" oct="5" pname="b" />
                            <note xml:id="nfg95iz" dur="fusa" oct="5" pname="a" />
                            <note xml:id="ni5z7k5" dur="fusa" oct="5" pname="g" />
@@ -2058,9 +2114,10 @@
                      </staff>
                      <staff xml:id="m58s2" n="2">
                         <layer xml:id="m58s2l1" n="1">
-                           <note xml:id="n5pkg6m" dots="1" dur="semiminima" oct="5" pname="f">
+                           <note xml:id="n5pkg6m" dur="semiminima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="u1xkiqbz" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="n1gelv4t" dur="fusa" oct="5" pname="g" />
                            <note xml:id="n1mhnk2w" dur="fusa" oct="5" pname="f">
                               <accid xml:id="xpzwk7k" accid.ges="s" />
@@ -2070,28 +2127,32 @@
                      </staff>
                      <staff xml:id="m58s3" n="3">
                         <layer xml:id="m58s3l1" n="1">
-                           <note xml:id="n19h8d9k" dots="1" dur="minima" oct="2" pname="a" />
+                           <note xml:id="n19h8d9k" dur="minima" oct="2" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                   </measure>
                   <measure xml:id="mswygzi" n="59">
                      <staff xml:id="m59s1" n="1">
                         <layer xml:id="m59s1l1" n="1">
-                           <note xml:id="n4m4d1b" dots="1" dur="minima" oct="5" pname="f">
+                           <note xml:id="n4m4d1b" dur="minima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="or6bcf7" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m59s2" n="2">
                         <layer xml:id="m59s2l1" n="1">
-                           <note xml:id="ng9987l" dots="1" dur="minima" oct="5" pname="d">
+                           <note xml:id="ng9987l" dur="minima" oct="5" pname="d" num="2" numbase="3">
                               <accid xml:id="a1tbxab" accid="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m59s3" n="3">
                         <layer xml:id="m59s3l1" n="1">
-                           <note xml:id="nuj8igz" dots="1" dur="minima" oct="2" pname="b" />
+                           <note xml:id="nuj8igz" dur="minima" oct="2" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                   </measure>
@@ -2425,7 +2486,8 @@
                      <staff xml:id="m72s2" n="2">
                         <layer xml:id="m72s2l1" n="1">
                            <note xml:id="n1jvzniu" dur="semiminima" oct="4" pname="b" />
-                           <note xml:id="nwbj4ko" dots="1" dur="semiminima" oct="4" pname="b" />
+                           <note xml:id="nwbj4ko" dur="semiminima" oct="4" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1bwik95" dur="fusa" oct="4" pname="a">
                               <accid xml:id="a1bnp0pk" accid="s" />
                            </note>
@@ -2560,7 +2622,8 @@
                      <staff xml:id="m78s1" n="1">
                         <layer xml:id="m78s1l1" n="1">
                            <note xml:id="nceujqv" dur="semiminima" oct="5" pname="e" />
-                           <note xml:id="nvyrr1l" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <note xml:id="nvyrr1l" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1vdmwwc" dur="fusa" oct="5" pname="d">
                               <accid xml:id="a1m3jsqu" accid="s" />
                            </note>
@@ -2667,7 +2730,8 @@
                               <accid xml:id="a1pvyt4z" accid="s" />
                            </note>
                            <note xml:id="n150pnwb" dur="minima" oct="4" pname="e" />
-                           <note xml:id="n126rl6j" dots="1" dur="semiminima" oct="4" pname="e" />
+                           <note xml:id="n126rl6j" dur="semiminima" oct="4" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nebierd" dur="fusa" oct="4" pname="d">
                               <accid xml:id="ae429h4" accid="s" />
                            </note>
@@ -2686,17 +2750,20 @@
                   <measure xml:id="mzuofts" right="dbl" n="83">
                      <staff xml:id="m83s1" n="1">
                         <layer xml:id="m83s1l1" n="1">
-                           <note xml:id="n1nrg7fx" dots="1" dur="minima" oct="4" pname="e" />
+                           <note xml:id="n1nrg7fx" dur="minima" oct="4" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m83s2" n="2">
                         <layer xml:id="m83s2l1" n="1">
-                           <note xml:id="ncfv73z" dots="1" dur="minima" oct="4" pname="e" />
+                           <note xml:id="ncfv73z" dur="minima" oct="4" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m83s3" n="3">
                         <layer xml:id="m83s3l1" n="1">
-                           <note xml:id="n19hkqka" dots="1" dur="minima" oct="2" pname="e" />
+                           <note xml:id="n19hkqka" dur="minima" oct="2" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                   </measure>
@@ -2712,12 +2779,12 @@
                      </staff>
                      <staff xml:id="m84s2" n="2">
                         <layer xml:id="m84s2l1" n="1">
-                           <rest xml:id="m49ibjn" dur="semibrevis"/>
+                           <rest xml:id="m49ibjn" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m84s3" n="3">
                         <layer xml:id="m84s3l1" n="1">
-                           <rest xml:id="mi2eog6" dur="semibrevis"/>
+                           <rest xml:id="mi2eog6" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <tempo xml:id="dz7ycnw" startid="#r1r5st53">Allegro</tempo>
@@ -2740,12 +2807,14 @@
                      </staff>
                      <staff xml:id="m85s2" n="2">
                         <layer xml:id="m85s2l1" n="1">
-                           <rest xml:id="mklc5c4" dur="semibrevis"/>
+                           <rest xml:id="r7yqr60v" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="mklc5c4" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m85s3" n="3">
                         <layer xml:id="m85s3l1" n="1">
-                           <rest xml:id="m1ur1h12" dur="semibrevis"/>
+                           <rest xml:id="r6phxq6y" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="m1ur1h12" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <slur xml:id="s1uj5m0r" startid="#nofnq7f" endid="#n1oil6ib" />
@@ -2767,7 +2836,8 @@
                      </staff>
                      <staff xml:id="m86s2" n="2">
                         <layer xml:id="m86s2l1" n="1">
-                           <space xml:id="r11466hf" dur="4" /><space dur="4" /><space dur="8" />
+                           <rest xml:id="rl7y4c6h" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="r11466hf" dur="fusa" />
                            <rest xml:id="rntiv7e" dur="fusa" />
                            <note xml:id="n1jdx4r1" dur="fusa" oct="5" pname="f">
                               <accid xml:id="h1rjyrkr" accid.ges="s" />
@@ -2776,7 +2846,8 @@
                      </staff>
                      <staff xml:id="m86s3" n="3">
                         <layer xml:id="m86s3l1" n="1">
-                           <rest xml:id="mg5shms" dur="semibrevis"/>
+                           <rest xml:id="r0gkc5tf" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="mg5shms" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <slur xml:id="sgwsjgg" startid="#n1ful781" endid="#n1q8g36n" />
@@ -2784,15 +2855,17 @@
                   <measure xml:id="m1b0lxli" n="87">
                      <staff xml:id="m87s1" n="1">
                         <layer xml:id="m87s1l1" n="1">
-                           <note xml:id="n1qguf7o" dots="1" dur="semiminima" oct="5" pname="b" />
-                           <note xml:id="n19xee9" dots="1" dur="semiminima" oct="5" pname="a">
+                           <note xml:id="n1qguf7o" dur="semiminima" oct="5" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="n19xee9" dur="semiminima" oct="5" pname="a" num="2" numbase="3">
                               <accid xml:id="auk0kf4" accid="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m87s2" n="2">
                         <layer xml:id="m87s2l1" n="1">
-                           <note xml:id="no5prwn" dur="fusa" oct="4" pname="b" />
+                           <note xml:id="no5prwn" dur="fusa" oct="4" pname="b" stem.dir="down" />
                            <note xml:id="nm523pe" dur="fusa" oct="5" pname="c">
                               <accid xml:id="a6h61c6" accid="s" />
                            </note>
@@ -2806,16 +2879,18 @@
                      </staff>
                      <staff xml:id="m87s3" n="3">
                         <layer xml:id="m87s3l1" n="1">
-                           <rest xml:id="m1ew15al" dur="semibrevis"/>
+                           <rest xml:id="rpwp7c06" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="m1ew15al" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
-                     <slur xml:id="s1st1gvw" startid="#no5prwn" endid="#nm523pe" />
-                     <slur xml:id="sk82cok" startid="#n1wctgno" endid="#n1bxmbjl" />
+                     <slur xml:id="s1st1gvw" startid="#no5prwn" endid="#nm523pe" curvedir="above" />
+                     <slur xml:id="sk82cok" startid="#n1wctgno" endid="#n1bxmbjl" curvedir="above" />
                   </measure>
                   <measure xml:id="mahi1fe" n="88">
                      <staff xml:id="m88s1" n="1">
                         <layer xml:id="m88s1l1" n="1">
-                           <note xml:id="n1xv52pw" dots="1" dur="semiminima" oct="5" pname="b" />
+                           <note xml:id="n1xv52pw" dur="semiminima" oct="5" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n4oas5y" dur="semiminima" oct="5" pname="g" />
                            <note xml:id="n15e3jj0" dur="fusa" oct="5" pname="f">
                               <accid xml:id="dge1s9k" accid.ges="s" />
@@ -2837,7 +2912,8 @@
                      </staff>
                      <staff xml:id="m88s3" n="3">
                         <layer xml:id="m88s3l1" n="1">
-                           <rest xml:id="m1enaa1e" dur="semibrevis"/>
+                           <rest xml:id="re78y1v6" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="m1enaa1e" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <slur xml:id="smizk2l" startid="#n1proe9c" endid="#nkulyqb" />
@@ -2867,8 +2943,9 @@
                      </staff>
                      <staff xml:id="m89s3" n="3">
                         <layer xml:id="m89s3l1" n="1">
-                           <rest xml:id="rewfp6u" dur="minima" />
-                           <rest xml:id="rywnip7" dur="fusa" />
+                           <rest xml:id="ra2fn0k61" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="r11466hf1" dur="fusa" />
+                           <rest xml:id="rntiv7e1" dur="fusa" />
                            <note xml:id="njf2fov" dur="fusa" oct="3" pname="b" />
                         </layer>
                      </staff>
@@ -2877,7 +2954,8 @@
                   <measure xml:id="meam080" n="90">
                      <staff xml:id="m90s1" n="1">
                         <layer xml:id="m90s1l1" n="1">
-                           <note xml:id="nqj8uml" dots="1" dur="semiminima" oct="5" pname="g" />
+                           <note xml:id="nqj8uml" dur="semiminima" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <rest xml:id="ru85wnn" dur="fusa" />
                            <rest xml:id="r1y4izyl" dur="fusa" />
                            <note xml:id="nrzpcab" dur="fusa" oct="5" pname="f">
@@ -2925,10 +3003,12 @@
                      </staff>
                      <staff xml:id="m91s2" n="2">
                         <layer xml:id="m91s2l1" n="1">
-                           <note xml:id="nl9tnv5" dots="1" dur="semiminima" oct="5" pname="e" />
-                           <note xml:id="njb94s7" dots="1" dur="semiminima" oct="5" pname="f">
+                           <note xml:id="nl9tnv5" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="njb94s7" dur="semiminima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="yxx28mv" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m91s3" n="3">
@@ -2938,9 +3018,10 @@
                               <accid xml:id="d10mbxly" accid.ges="s" />
                            </note>
                            <note xml:id="n1sufowd" dur="fusa" oct="3" pname="e" />
-                           <note xml:id="n1vo036m" dots="1" dur="semiminima" oct="3" pname="d">
+                           <note xml:id="n1vo036m" dur="semiminima" oct="3" pname="d" num="2" numbase="3">
                               <accid xml:id="aiqfv0z" accid="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <slur xml:id="soik842" startid="#ns6wzzh" endid="#nwcnfkk" />
@@ -3004,7 +3085,8 @@
                      </staff>
                      <staff xml:id="m93s3" n="3">
                         <layer xml:id="m93s3l1" n="1">
-                           <rest xml:id="mbj6n56" dur="semibrevis"/>
+                           <rest xml:id="rysu2bph" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="mbj6n56" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <slur xml:id="sr6krpm" startid="#nd9pnug" endid="#n2oxf97" />
@@ -3057,7 +3139,8 @@
                            <note xml:id="n14fu3eq" dur="fusa" oct="5" pname="d">
                               <accid xml:id="a16v5o2f" accid="s" />
                            </note>
-                           <note xml:id="nj37lu6" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <note xml:id="nj37lu6" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m95s2" n="2">
@@ -3089,7 +3172,8 @@
                   <measure xml:id="m548u6g" n="96">
                      <staff xml:id="m96s1" n="1">
                         <layer xml:id="m96s1l1" n="1">
-                           <rest xml:id="mga1nrq" dur="semibrevis"/>
+                           <rest xml:id="r3l84vn7" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="mga1nrq" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m96s2" n="2">
@@ -3108,9 +3192,10 @@
                      </staff>
                      <staff xml:id="m96s3" n="3">
                         <layer xml:id="m96s3l1" n="1">
-                           <note xml:id="n9eu0wk" dots="1" dur="semiminima" oct="3" pname="d">
+                           <note xml:id="n9eu0wk" dur="semiminima" oct="3" pname="d" num="2" numbase="3">
                               <accid xml:id="alh9grd" accid="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="n1ria1m2" dur="fusa" oct="3" pname="e" />
                            <note xml:id="n12vvzte" dur="fusa" oct="3" pname="d">
                               <accid xml:id="acy8lso" accid="n" />
@@ -3183,7 +3268,8 @@
                            <note xml:id="na4axti" dur="fusa" oct="4" pname="a">
                               <accid xml:id="a1cgw4uh" accid="s" />
                            </note>
-                           <note xml:id="n1ue2xef" dots="1" dur="semiminima" oct="4" pname="b" />
+                           <note xml:id="n1ue2xef" dur="semiminima" oct="4" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m98s3" n="3">
@@ -3194,7 +3280,8 @@
                            <note xml:id="nbbs8v8" dur="fusa" oct="2" pname="f">
                               <accid xml:id="h14pt9z9" accid.ges="s" />
                            </note>
-                           <note xml:id="n1efcsu0" dots="1" dur="semiminima" oct="2" pname="b" />
+                           <note xml:id="n1efcsu0" dur="semiminima" oct="2" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <slur xml:id="s1v1lf8" startid="#n1dnjif" endid="#noowv08" />
@@ -3244,7 +3331,8 @@
                            <note xml:id="nqlwcxl" dur="fusa" oct="5" pname="f">
                               <accid xml:id="h6njgww" accid.ges="s" />
                            </note>
-                           <note xml:id="n1w5lf6x" dots="1" dur="semiminima" oct="5" pname="g" />
+                           <note xml:id="n1w5lf6x" dur="semiminima" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m100s2" n="2">
@@ -3284,16 +3372,18 @@
                            <note xml:id="n1jhp68h" dur="fusa" oct="5" pname="a" />
                            <note xml:id="nblryur" dur="fusa" oct="5" pname="g" />
                            <note xml:id="n1gk0sfm" dur="fusa" oct="5" pname="a" />
-                           <note xml:id="n18uafb6" dots="1" dur="semiminima" oct="5" pname="f">
+                           <note xml:id="n18uafb6" dur="semiminima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="u12pil1q" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m101s2" n="2">
                         <layer xml:id="m101s2l1" n="1">
-                           <note xml:id="n1nwjonv" dots="1" dur="semiminima" oct="5" pname="c">
+                           <note xml:id="n1nwjonv" dur="semiminima" oct="5" pname="c" num="2" numbase="3">
                               <accid xml:id="ajrzpo6" accid="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="n359w20" dur="fusa" oct="5" pname="d" />
                            <note xml:id="n15froxs" dur="fusa" oct="5" pname="c">
                               <accid xml:id="a1oh6jl2" accid="n" />
@@ -3303,8 +3393,10 @@
                      </staff>
                      <staff xml:id="m101s3" n="3">
                         <layer xml:id="m101s3l1" n="1">
-                           <note xml:id="n1rprthz" dots="1" dur="semiminima" oct="2" pname="a" />
-                           <note xml:id="nyqy1kh" dots="1" dur="semiminima" oct="3" pname="d" />
+                           <note xml:id="n1rprthz" dur="semiminima" oct="2" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="nyqy1kh" dur="semiminima" oct="3" pname="d" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <slur xml:id="sxolx6y" startid="#n1jhp68h" endid="#nblryur" />
@@ -3327,7 +3419,8 @@
                      </staff>
                      <staff xml:id="m102s2" n="2">
                         <layer xml:id="m102s2l1" n="1">
-                           <note xml:id="n1q68uto" dots="1" dur="semiminima" oct="4" pname="b" />
+                           <note xml:id="n1q68uto" dur="semiminima" oct="4" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nt7g11q" dur="fusa" oct="5" pname="c" />
                            <note xml:id="nn8sjyk" dur="fusa" oct="5" pname="d" />
                            <note xml:id="nirnehy" dur="fusa" oct="4" pname="b" />
@@ -3335,7 +3428,8 @@
                      </staff>
                      <staff xml:id="m102s3" n="3">
                         <layer xml:id="m102s3l1" n="1">
-                           <note xml:id="nzuoxkf" dots="1" dur="semiminima" oct="2" pname="g" />
+                           <note xml:id="nzuoxkf" dur="semiminima" oct="2" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="np3lw8" dur="semiminima" oct="3" pname="c" />
                            <note xml:id="n1xzt8yz" dur="fusa" oct="2" pname="g" />
                         </layer>
@@ -3359,14 +3453,16 @@
                         <layer xml:id="m103s2l1" n="1">
                            <note xml:id="nhx5i90" dur="semiminima" oct="4" pname="a" />
                            <note xml:id="n3po5mc" dur="fusa" oct="4" pname="a" />
-                           <note xml:id="n1tkg2jw" dots="1" dur="semiminima" oct="4" pname="g" />
+                           <note xml:id="n1tkg2jw" dur="semiminima" oct="4" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m103s3" n="3">
                         <layer xml:id="m103s3l1" n="1">
                            <note xml:id="nygt8r0" dur="semiminima" oct="3" pname="d" />
                            <note xml:id="n154hwvv" dur="fusa" oct="2" pname="d" />
-                           <note xml:id="n4797fu" dots="1" dur="semiminima" oct="2" pname="g" />
+                           <note xml:id="n4797fu" dur="semiminima" oct="2" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                   </measure>
@@ -3387,7 +3483,8 @@
                      </staff>
                      <staff xml:id="m104s2" n="2">
                         <layer xml:id="m104s2l1" n="1">
-                           <rest xml:id="m14vvuzb" dur="semibrevis"/>
+                           <rest xml:id="r7fglk3n" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="m14vvuzb" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m104s3" n="3">
@@ -3397,9 +3494,10 @@
                               <accid xml:id="q11u1xsu" accid.ges="s" />
                            </note>
                            <note xml:id="nrxkqlr" dur="fusa" oct="3" pname="e" />
-                           <note xml:id="n9pplgh" dots="1" dur="semiminima" oct="3" pname="d">
+                           <note xml:id="n9pplgh" dur="semiminima" oct="3" pname="d" num="2" numbase="3">
                               <accid xml:id="a1m70nm4" accid="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <slur xml:id="s13e7c7" startid="#n1gq1oc5" endid="#nvzrpz1" />
@@ -3423,7 +3521,7 @@
                         <layer xml:id="m105s2l1" n="1">
                            <rest xml:id="rls1sl5" dur="minima" />
                            <rest xml:id="r5y8agh" dur="fusa" />
-                           <note xml:id="n1prr9fk" dur="fusa" oct="5" pname="f">
+                           <note xml:id="n1prr9fk" dur="fusa" oct="5" pname="f" stem.dir="down">
                               <accid xml:id="t12ludnk" accid.ges="s" />
                            </note>
                         </layer>
@@ -3452,7 +3550,7 @@
                      </staff>
                      <staff xml:id="m106s2" n="2">
                         <layer xml:id="m106s2l1" n="1">
-                           <note xml:id="n1yzlcli" dur="fusa" oct="4" pname="b" />
+                           <note xml:id="n1yzlcli" dur="fusa" oct="4" pname="b" stem.dir="down" />
                            <note xml:id="n1vjpbzl" dur="fusa" oct="5" pname="c">
                               <accid xml:id="a130aym6" accid="s" />
                            </note>
@@ -3467,7 +3565,7 @@
                         </layer>
                      </staff>
                      <slur xml:id="sym4pn5" startid="#ndvqfma" endid="#n1cm2bcz" />
-                     <slur xml:id="s1hzhsk2" startid="#n1yzlcli" endid="#n1vjpbzl" />
+                     <slur xml:id="s1hzhsk2" startid="#n1yzlcli" endid="#n1vjpbzl" curvedir="above" />
                   </measure>
                   <sb xml:id="r1een2es" />
                   <measure xml:id="lr7buv9" metcon="false">
@@ -3503,8 +3601,10 @@
                   <measure xml:id="m18pzjmr" n="107">
                      <staff xml:id="m107s1" n="1">
                         <layer xml:id="m107s1l1" n="1">
-                           <note xml:id="n1hrjor3" dots="1" dur="semiminima" oct="4" pname="b" />
-                           <rest xml:id="rlqtv79" dots="1" dur="semiminima" />
+                           <note xml:id="n1hrjor3" dur="semiminima" oct="4" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <rest xml:id="rlqtv79" dur="semiminima" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m107s2" n="2">
@@ -3514,17 +3614,20 @@
                               <accid xml:id="atrgx83" accid="s" />
                            </note>
                            <note xml:id="n1801pv" dur="fusa" oct="4" pname="b" />
-                           <note xml:id="nk0sg27" dots="1" dur="semiminima" oct="5" pname="f">
+                           <note xml:id="nk0sg27" dur="semiminima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="mvygra6" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m107s3" n="3">
                         <layer xml:id="m107s3l1" n="1">
-                           <note xml:id="n103ntsi" dots="1" dur="semiminima" oct="2" pname="b" />
-                           <note xml:id="n1k9vx0o" dots="1" dur="semiminima" oct="3" pname="d">
+                           <note xml:id="n103ntsi" dur="semiminima" oct="2" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="n1k9vx0o" dur="semiminima" oct="3" pname="d" num="2" numbase="3">
                               <accid xml:id="anrg5y7" accid="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <slur xml:id="s9noh7u" startid="#ne5wvdd" endid="#n1m4vn71" />
@@ -3533,7 +3636,8 @@
                   <measure xml:id="mnt5ziy" n="108">
                      <staff xml:id="m108s1" n="1">
                         <layer xml:id="m108s1l1" n="1">
-                           <note xml:id="neg6yke" dots="1" dur="semiminima" oct="5" pname="g" />
+                           <note xml:id="neg6yke" dur="semiminima" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1e2h84m" dur="fusa" oct="5" pname="g" />
                            <note xml:id="nnigl86" dur="fusa" oct="5" pname="a" />
                            <note xml:id="n1d5hg9d" dur="fusa" oct="5" pname="g" />
@@ -3548,15 +3652,18 @@
                            <note xml:id="n1ow83y9" dur="fusa" oct="5" pname="d">
                               <accid xml:id="acpqhze" accid="s" />
                            </note>
-                           <note xml:id="ny7jx5p" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <note xml:id="ny7jx5p" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m108s3" n="3">
                         <layer xml:id="m108s3l1" n="1">
-                           <note xml:id="n1bbdncb" dots="1" dur="semiminima" oct="3" pname="e" />
-                           <note xml:id="n1vhkpf3" dots="1" dur="semiminima" oct="3" pname="c">
+                           <note xml:id="n1bbdncb" dur="semiminima" oct="3" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="n1vhkpf3" dur="semiminima" oct="3" pname="c" num="2" numbase="3">
                               <accid xml:id="a1eq21mc" accid="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <tie xml:id="t6fnmg4" startid="#neg6yke" endid="#n1e2h84m" />
@@ -3565,10 +3672,12 @@
                   <measure xml:id="m1cweguv" n="109">
                      <staff xml:id="m109s1" n="1">
                         <layer xml:id="m109s1l1" n="1">
-                           <note xml:id="n6ghl8a" dots="1" dur="semiminima" oct="5" pname="f">
+                           <note xml:id="n6ghl8a" dur="semiminima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="k1aotm11" accid.ges="s" />
                            </note>
-                           <note xml:id="n2w0ndi" dots="1" dur="semiminima" oct="5" pname="b" />
+                           <dot form="aug" />
+                           <note xml:id="n2w0ndi" dur="semiminima" oct="5" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m109s2" n="2">
@@ -3587,8 +3696,10 @@
                      </staff>
                      <staff xml:id="m109s3" n="3">
                         <layer xml:id="m109s3l1" n="1">
-                           <note xml:id="n1rchhcr" dots="1" dur="semiminima" oct="3" pname="d" />
-                           <note xml:id="n1eks78q" dots="1" dur="semiminima" oct="2" pname="b" />
+                           <note xml:id="n1rchhcr" dur="semiminima" oct="3" pname="d" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="n1eks78q" dur="semiminima" oct="2" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <tie xml:id="te4iq6a" startid="#n2w0ndi" endid="#nlqunef" />
@@ -3602,14 +3713,16 @@
                            <note xml:id="n114rq5x" dur="fusa" oct="5" pname="g">
                               <accid xml:id="a1jnwn0z" accid="s" />
                            </note>
-                           <note xml:id="n1fik957" dots="1" dur="semiminima" oct="5" pname="a" />
+                           <note xml:id="n1fik957" dur="semiminima" oct="5" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m110s2" n="2">
                         <layer xml:id="m110s2l1" n="1">
-                           <note xml:id="n1pjx6uo" dots="1" dur="semiminima" oct="5" pname="c">
+                           <note xml:id="n1pjx6uo" dur="semiminima" oct="5" pname="c" num="2" numbase="3">
                               <accid xml:id="a1d27j56" accid="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="ngni2is" dur="fusa" oct="5" pname="c">
                               <accid xml:id="x1e0i0sg" accid.ges="s" />
                            </note>
@@ -3621,12 +3734,14 @@
                      </staff>
                      <staff xml:id="m110s3" n="3">
                         <layer xml:id="m110s3l1" n="1">
-                           <note xml:id="n1ltpvr1" dots="1" dur="semiminima" oct="3" pname="f">
+                           <note xml:id="n1ltpvr1" dur="semiminima" oct="3" pname="f" num="2" numbase="3">
                               <accid xml:id="e19oz4hd" accid.ges="s" />
                            </note>
-                           <note xml:id="n10wlut1" dots="1" dur="semiminima" oct="2" pname="f">
+                           <dot form="aug" />
+                           <note xml:id="n10wlut1" dur="semiminima" oct="2" pname="f" num="2" numbase="3">
                               <accid xml:id="g9qcm6t" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <tie xml:id="tb1hx8j" startid="#n1fik957" endid="#n1k3nbgo" />
@@ -3651,7 +3766,7 @@
                            <note xml:id="nwrmdh4" dur="fusa" oct="5" pname="d">
                               <accid xml:id="a1bhovke" accid="s" />
                            </note>
-                           <note xml:id="n1z0vyh" dur="fusa" oct="4" pname="b" />
+                           <note xml:id="n1z0vyh" dur="fusa" oct="4" pname="b" stem.dir="down" />
                            <note xml:id="n1tjxoo0" dur="fusa" oct="5" pname="e" />
                            <note xml:id="nfgy06b" dur="semiminima" oct="5" pname="e" />
                            <note xml:id="nymxmwl" dur="fusa" oct="5" pname="d">
@@ -3672,13 +3787,16 @@
                   <measure xml:id="monqf98" n="112">
                      <staff xml:id="m112s1" n="1">
                         <layer xml:id="m112s1l1" n="1">
-                           <note xml:id="n14zoht7" dots="1" dur="semiminima" oct="5" pname="e" />
-                           <note xml:id="nm32p4s" dots="1" dur="semiminima" oct="5" pname="c" />
+                           <note xml:id="n14zoht7" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="nm32p4s" dur="semiminima" oct="5" pname="c" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m112s2" n="2">
                         <layer xml:id="m112s2l1" n="1">
-                           <note xml:id="n1w42ib" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <note xml:id="n1w42ib" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n1kc7g4m" dur="fusa" oct="4" pname="g" />
                            <note xml:id="n1x1gnpq" dur="fusa" oct="4" pname="a" />
                            <note xml:id="nl4wqam" dur="fusa" oct="4" pname="g" />
@@ -3686,7 +3804,8 @@
                      </staff>
                      <staff xml:id="m112s3" n="3">
                         <layer xml:id="m112s3l1" n="1">
-                           <note xml:id="n9z98d7" dots="1" dur="semiminima" oct="2" pname="e" />
+                           <note xml:id="n9z98d7" dur="semiminima" oct="2" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="nwhqxg" dur="fusa" oct="3" pname="e" />
                            <note xml:id="np0kh46" dur="fusa" oct="3" pname="f">
                               <accid xml:id="p10vm8ca" accid.ges="s" />
@@ -3699,8 +3818,10 @@
                   <measure xml:id="m1lf3kxe" n="113">
                      <staff xml:id="m113s1" n="1">
                         <layer xml:id="m113s1l1" n="1">
-                           <note xml:id="nl3ljan" dots="1" dur="semiminima" oct="4" pname="b" />
-                           <note xml:id="n173gum6" dots="1" dur="semiminima" oct="4" pname="a" />
+                           <note xml:id="nl3ljan" dur="semiminima" oct="4" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="n173gum6" dur="semiminima" oct="4" pname="a" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m113s2" n="2">
@@ -3735,46 +3856,58 @@
                   <measure xml:id="m1p1v9gw" n="114">
                      <staff xml:id="m114s1" n="1">
                         <layer xml:id="m114s1l1" n="1">
-                           <note xml:id="n1wt7dhc" dots="1" dur="semiminima" oct="4" pname="b" />
-                           <note xml:id="ncezr" dots="1" dur="semiminima" oct="5" pname="g" />
+                           <note xml:id="n1wt7dhc" dur="semiminima" oct="4" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="ncezr" dur="semiminima" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m114s2" n="2">
                         <layer xml:id="m114s2l1" n="1">
-                           <note xml:id="nauqjbr" dots="1" dur="semiminima" oct="4" pname="d">
+                           <note xml:id="nauqjbr" dur="semiminima" oct="4" pname="d" num="2" numbase="3">
                               <accid xml:id="a1thjeoj" accid="s" />
                            </note>
-                           <note xml:id="n1hl1lr5" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <dot form="aug" />
+                           <note xml:id="n1hl1lr5" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m114s3" n="3">
                         <layer xml:id="m114s3l1" n="1">
-                           <note xml:id="n1f9w3px" dots="1" dur="semiminima" oct="2" pname="b" />
-                           <note xml:id="nh2854m" dots="1" dur="semiminima" oct="3" pname="e" />
+                           <note xml:id="n1f9w3px" dur="semiminima" oct="2" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="nh2854m" dur="semiminima" oct="3" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                   </measure>
                   <measure xml:id="myr7l4k" n="115">
                      <staff xml:id="m115s1" n="1">
                         <layer xml:id="m115s1l1" n="1">
-                           <note xml:id="n1rqer06" dots="1" dur="semiminima" oct="5" pname="f">
+                           <note xml:id="n1rqer06" dur="semiminima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="iz5o7s2" accid.ges="s" />
                            </note>
-                           <note xml:id="ngu957n" dots="1" dur="semiminima" oct="5" pname="g" />
+                           <dot form="aug" />
+                           <note xml:id="ngu957n" dur="semiminima" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m115s2" n="2">
                         <layer xml:id="m115s2l1" n="1">
-                           <note xml:id="n11m0grb" dots="1" dur="semiminima" oct="5" pname="d">
+                           <note xml:id="n11m0grb" dur="semiminima" oct="5" pname="d" num="2" numbase="3">
                               <accid xml:id="a1nobcm7" accid="s" />
                            </note>
-                           <note xml:id="n11wkxvr" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <dot form="aug" />
+                           <note xml:id="n11wkxvr" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m115s3" n="3">
                         <layer xml:id="m115s3l1" n="1">
-                           <note xml:id="n1lwz4rb" dots="1" dur="semiminima" oct="2" pname="b" />
-                           <note xml:id="n1opp0j8" dots="1" dur="semiminima" oct="3" pname="e" />
+                           <note xml:id="n1lwz4rb" dur="semiminima" oct="2" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="n1opp0j8" dur="semiminima" oct="3" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <dynam xml:id="doqdqc5" label="p" staff="1" startid="#ngu957n">piano</dynam>
@@ -3794,14 +3927,16 @@
                      </staff>
                      <staff xml:id="m116s2" n="2">
                         <layer xml:id="m116s2l1" n="1">
-                           <note xml:id="nrnnfgv" dots="1" dur="semiminima" oct="5" pname="d">
+                           <note xml:id="nrnnfgv" dur="semiminima" oct="5" pname="d" num="2" numbase="3">
                               <accid xml:id="auwxu1b" accid="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m116s3" n="3">
                         <layer xml:id="m116s3l1" n="1">
-                           <note xml:id="n1iybkgv" dots="1" dur="semiminima" oct="2" pname="b" />
+                           <note xml:id="n1iybkgv" dur="semiminima" oct="2" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                   </measure>
@@ -3816,12 +3951,14 @@
                      </staff>
                      <staff xml:id="c50yo17" n="2">
                         <layer xml:id="d118xgjd" n="1">
-                           <rest xml:id="e16x65rt" dots="1" dur="semiminima" />
+                           <rest xml:id="e16x65rt" dur="semiminima" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="f1o33ukc" n="3">
                         <layer xml:id="g11j1z3r" n="1">
-                           <rest xml:id="h1evh7my" dots="1" dur="semiminima" />
+                           <rest xml:id="h1evh7my" dur="semiminima" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <dynam xml:id="d158bvl9" label="f" staff="1" startid="#n9jnlbg">forte</dynam>
@@ -3851,7 +3988,8 @@
                      </staff>
                      <staff xml:id="m117s3" n="3">
                         <layer xml:id="m117s3l1" n="1">
-                           <rest xml:id="m1rr9ju9" dur="semibrevis"/>
+                           <rest xml:id="rq1cjlmr" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="m1rr9ju9" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <slur xml:id="sv1m4j7" startid="#n1ssbos3" endid="#n1m0h2u7" />
@@ -3886,7 +4024,8 @@
                      </staff>
                      <staff xml:id="m118s3" n="3">
                         <layer xml:id="m118s3l1" n="1">
-                           <rest xml:id="mpb9rsa" dur="semibrevis"/>
+                           <rest xml:id="rdgx3u74" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="mpb9rsa" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <slur xml:id="s7gsd" startid="#n19iow6i" endid="#n13bhrl8" />
@@ -3979,7 +4118,8 @@
                            <note xml:id="nhemz1u" dur="fusa" oct="5" pname="c">
                               <accid xml:id="a1ln14ve" accid="s" />
                            </note>
-                           <rest xml:id="ryvn0b1" dots="1" dur="semibrevis" />
+                           <rest xml:id="ryvn0b1" dur="semibrevis" num="8" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m121s2" n="2">
@@ -3989,12 +4129,12 @@
                               <accid xml:id="hyss8rh" accid.ges="s" />
                            </note>
                            <note xml:id="nx937v9" dur="fusa" oct="5" pname="e" />
-                           <rest xml:id="r1oxob2v" dur="semibrevis" />
+                           <rest xml:id="r1oxob2v" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m121s3" n="3">
                         <layer xml:id="m121s3l1" n="1">
-                           <rest xml:id="r10mjwj8" dur="semibrevis" />
+                           <rest xml:id="r10mjwj8" dur="semibrevis" num="8" numbase="3" />
                            <note xml:id="n18wf44j" dur="fusa" oct="3" pname="a" />
                            <note xml:id="nuy8s5w" dur="fusa" oct="3" pname="g" />
                            <note xml:id="nmk3hgj" dur="fusa" oct="3" pname="f">
@@ -4014,7 +4154,8 @@
                            </note>
                            <note xml:id="n1l9rtjc" dur="fusa" oct="5" pname="e" />
                            <note xml:id="n1dongrf" dur="fusa" oct="5" pname="d" />
-                           <rest xml:id="r1r2dprq" dots="1" dur="semibrevis" />
+                           <rest xml:id="r1r2dprq" dur="semibrevis" num="8" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m122s2" n="2">
@@ -4024,12 +4165,12 @@
                            <note xml:id="n1stvu9a" dur="fusa" oct="5" pname="f">
                               <accid xml:id="q16wfcrn" accid.ges="s" />
                            </note>
-                           <rest xml:id="r1c3fe7a" dur="semibrevis" />
+                           <rest xml:id="r1c3fe7a" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m122s3" n="3">
                         <layer xml:id="m122s3l1" n="1">
-                           <rest xml:id="r12t1cyt" dur="semibrevis" />
+                           <rest xml:id="r12t1cyt" dur="semibrevis" num="8" numbase="3" />
                            <note xml:id="necg24d" dur="fusa" oct="3" pname="b" />
                            <note xml:id="nthtkj9" dur="fusa" oct="3" pname="a" />
                            <note xml:id="nqpjgzn" dur="fusa" oct="3" pname="g" />
@@ -4046,7 +4187,8 @@
                               <accid xml:id="pgw09mj" accid.ges="s" />
                            </note>
                            <note xml:id="n80lrv3" dur="fusa" oct="5" pname="e" />
-                           <rest xml:id="rj0j2y8" dots="1" dur="semibrevis" />
+                           <rest xml:id="rj0j2y8" dur="semibrevis" num="8" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m123s2" n="2">
@@ -4054,12 +4196,12 @@
                            <note xml:id="nlmzycl" dur="fusa" oct="5" pname="b" />
                            <note xml:id="n1ra7r1u" dur="fusa" oct="5" pname="a" />
                            <note xml:id="n4ugfyx" dur="fusa" oct="5" pname="g" />
-                           <rest xml:id="r1y9zqy9" dur="semibrevis" />
+                           <rest xml:id="r1y9zqy9" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m123s3" n="3">
                         <layer xml:id="m123s3l1" n="1">
-                           <rest xml:id="r1vm0qqa" dur="semibrevis" />
+                           <rest xml:id="r1vm0qqa" dur="semibrevis" num="8" numbase="3" />
                            <note xml:id="nq1sr8o" dur="fusa" oct="4" pname="c" />
                            <note xml:id="n1amn2m7" dur="fusa" oct="3" pname="b" />
                            <note xml:id="nb4v0es" dur="fusa" oct="3" pname="a" />
@@ -4076,7 +4218,8 @@
                            <note xml:id="ntstmme" dur="fusa" oct="5" pname="f">
                               <accid xml:id="w1fsdq8w" accid.ges="s" />
                            </note>
-                           <rest xml:id="rlg9eab" dots="1" dur="semibrevis" />
+                           <rest xml:id="rlg9eab" dur="semibrevis" num="8" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m124s2" n="2">
@@ -4084,12 +4227,12 @@
                            <note xml:id="n1uzv3ch" dur="fusa" oct="6" pname="c" />
                            <note xml:id="ny66xt0" dur="fusa" oct="5" pname="b" />
                            <note xml:id="nb0smx" dur="fusa" oct="5" pname="a" />
-                           <rest xml:id="r18vzool" dur="semibrevis" />
+                           <rest xml:id="r18vzool" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m124s3" n="3">
                         <layer xml:id="m124s3l1" n="1">
-                           <rest xml:id="r1r3ehl2" dur="semibrevis" />
+                           <rest xml:id="r1r3ehl2" dur="semibrevis" num="8" numbase="3" />
                            <note xml:id="neeagn3" dur="fusa" oct="4" pname="d" />
                            <note xml:id="n1lg5sf3" dur="fusa" oct="4" pname="c" />
                            <note xml:id="nfsufwz" dur="fusa" oct="3" pname="b" />
@@ -4122,7 +4265,7 @@
                      </staff>
                      <staff xml:id="m125s3" n="3">
                         <layer xml:id="m125s3l1" n="1">
-                           <rest xml:id="r1e1zo06" dur="semibrevis" />
+                           <rest xml:id="r1e1zo06" dur="semibrevis" num="8" numbase="3" />
                            <note xml:id="n123kxl4" dur="semiminima" oct="3" pname="d" />
                            <note xml:id="ni2ekxx" dur="fusa" oct="2" pname="b" />
                         </layer>
@@ -4176,7 +4319,8 @@
                      </staff>
                      <staff xml:id="m127s2" n="2">
                         <layer xml:id="m127s2l1" n="1">
-                           <rest xml:id="m11geesd" dur="semibrevis"/>
+                           <rest xml:id="rqftvmxn" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="m11geesd" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m127s3" n="3">
@@ -4259,7 +4403,8 @@
                               <accid xml:id="p4mud1j" accid.ges="s" />
                            </note>
                            <note xml:id="n11zkvs2" dur="fusa" oct="3" pname="e" />
-                           <note xml:id="nq7a2h7" dots="1" dur="semiminima" oct="2" pname="b" />
+                           <note xml:id="nq7a2h7" dur="semiminima" oct="2" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <slur xml:id="smq8vfa" startid="#nfai6xn" endid="#nvlprz1" />
@@ -4268,7 +4413,8 @@
                   <measure xml:id="mfyxoy4" n="130">
                      <staff xml:id="m130s1" n="1">
                         <layer xml:id="m130s1l1" n="1">
-                           <note xml:id="n1movpgz" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <note xml:id="n1movpgz" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <note xml:id="n4ewrar" dur="fusa" oct="5" pname="d">
                               <accid xml:id="a1cuhqxk" accid="n" />
                            </note>
@@ -4293,7 +4439,8 @@
                      </staff>
                      <staff xml:id="m130s3" n="3">
                         <layer xml:id="m130s3l1" n="1">
-                           <note xml:id="nzc7960" dots="1" dur="semiminima" oct="3" pname="e" />
+                           <note xml:id="nzc7960" dur="semiminima" oct="3" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                            <clef xml:id="ctc22dn" shape="C" line="4" />
                            <rest xml:id="r1jw3nz9" dur="semiminima" />
                            <note xml:id="ngly5jk" dur="fusa" oct="4" pname="f">
@@ -4320,10 +4467,12 @@
                      </staff>
                      <staff xml:id="m131s2" n="2">
                         <layer xml:id="m131s2l1" n="1">
-                           <note xml:id="n79cif4" dots="1" dur="semiminima" oct="5" pname="b" />
-                           <note xml:id="n1lr79ut" dots="1" dur="semiminima" oct="5" pname="a">
+                           <note xml:id="n79cif4" dur="semiminima" oct="5" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <note xml:id="n1lr79ut" dur="semiminima" oct="5" pname="a" num="2" numbase="3">
                               <accid xml:id="atth2gy" accid="s" />
                            </note>
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m131s3" n="3">
@@ -4345,12 +4494,14 @@
                   <measure xml:id="m12m0k02" right="invis" metcon="false" n="132">
                      <staff xml:id="m132s1" n="1">
                         <layer xml:id="m132s1l1" n="1">
-                           <note xml:id="n1mssnae" dots="1" dur="semiminima" oct="5" pname="d" />
+                           <note xml:id="n1mssnae" dur="semiminima" oct="5" pname="d" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m132s2" n="2">
                         <layer xml:id="m132s2l1" n="1">
-                           <note xml:id="n1jl5kwg" dots="1" dur="semiminima" oct="5" pname="b" />
+                           <note xml:id="n1jl5kwg" dur="semiminima" oct="5" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m132s3" n="3">
@@ -4367,7 +4518,8 @@
                   <measure xml:id="f18j8lg6" metcon="false">
                      <staff xml:id="ozi35sf" n="1">
                         <layer xml:id="pd9vx9g" n="1">
-                           <note xml:id="n1mrbp0w" dots="1" dur="semiminima" oct="5" pname="g" />
+                           <note xml:id="n1mrbp0w" dur="semiminima" oct="5" pname="g" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="r19syq69" n="2">
@@ -4392,10 +4544,12 @@
                   <measure xml:id="mhljpnk" n="133">
                      <staff xml:id="m133s1" n="1">
                         <layer xml:id="m133s1l1" n="1">
-                           <note xml:id="n1f8k2vm" dots="1" dur="semiminima" oct="5" pname="f">
+                           <note xml:id="n1f8k2vm" dur="semiminima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="d1vmh085" accid.ges="s" />
                            </note>
-                           <note xml:id="ncbtasp" dots="1" dur="semiminima" oct="5" pname="e" />
+                           <dot form="aug" />
+                           <note xml:id="ncbtasp" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <staff xml:id="m133s2" n="2">
@@ -4407,7 +4561,7 @@
                            <note xml:id="n839q9d" dur="fusa" oct="5" pname="c">
                               <accid xml:id="ly2rph2" accid.ges="s" />
                            </note>
-                           <note xml:id="n1nhfnb" dur="fusa" oct="4" pname="b" />
+                           <note xml:id="n1nhfnb" dur="fusa" oct="4" pname="b" stem.dir="down" />
                            <note xml:id="nbru05l" dur="fusa" oct="5" pname="c">
                               <accid xml:id="ahx5fua" accid="s" />
                            </note>
@@ -4425,14 +4579,15 @@
                         </layer>
                      </staff>
                      <slur xml:id="s1hak46b" startid="#n1uzusy4" endid="#no86u8v" />
-                     <slur xml:id="s12ca8ce" startid="#n1nhfnb" endid="#nbru05l" />
+                     <slur xml:id="s12ca8ce" startid="#n1nhfnb" endid="#nbru05l" curvedir="above" />
                   </measure>
                   <measure xml:id="m1drpprw" n="134">
                      <staff xml:id="m134s1" n="1">
                         <layer xml:id="m134s1l1" n="1">
-                           <note xml:id="nc30wrt" dots="1" dur="semiminima" oct="5" pname="f">
+                           <note xml:id="nc30wrt" dur="semiminima" oct="5" pname="f" num="2" numbase="3">
                               <accid xml:id="m1wlrfcl" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="n1u7re55" dur="fusa" oct="5" pname="f">
                               <accid xml:id="o1qw366o" accid.ges="s" />
                            </note>
@@ -4444,9 +4599,10 @@
                      </staff>
                      <staff xml:id="m134s2" n="2">
                         <layer xml:id="m134s2l1" n="1">
-                           <note xml:id="n1xiw6rr" dots="1" dur="semiminima" oct="4" pname="a">
+                           <note xml:id="n1xiw6rr" dur="semiminima" oct="4" pname="a" num="2" numbase="3">
                               <accid xml:id="a1k7z60i" accid="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="niw6nbg" dur="fusa" oct="4" pname="f">
                               <accid xml:id="xbt11o6" accid.ges="s" />
                            </note>
@@ -4458,10 +4614,12 @@
                      </staff>
                      <staff xml:id="m134s3" n="3">
                         <layer xml:id="m134s3l1" n="1">
-                           <note xml:id="nssep77" dots="1" dur="semiminima" oct="3" pname="f">
+                           <note xml:id="nssep77" dur="semiminima" oct="3" pname="f" num="2" numbase="3">
                               <accid xml:id="ezg8yy4" accid.ges="s" />
                            </note>
-                           <note xml:id="n14abz9g" dots="1" dur="semiminima" oct="3" pname="d" />
+                           <dot form="aug" />
+                           <note xml:id="n14abz9g" dur="semiminima" oct="3" pname="d" num="2" numbase="3" />
+                           <dot form="aug" />
                         </layer>
                      </staff>
                      <slur xml:id="s15vmvup" startid="#n1u7re55" endid="#n1vktu8d" />
@@ -4527,14 +4685,16 @@
                      </staff>
                      <staff xml:id="m136s2" n="2">
                         <layer xml:id="m136s2l1" n="1">
-                           <note xml:id="nxgqb3o" dots="1" dur="semiminima" oct="4" pname="b" />
-                           <rest xml:id="r13uzmas" dur="semibrevis" />
+                           <note xml:id="nxgqb3o" dur="semiminima" oct="4" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <rest xml:id="r13uzmas" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <staff xml:id="m136s3" n="3">
                         <layer xml:id="m136s3l1" n="1">
-                           <note xml:id="n1uszduf" dots="1" dur="semiminima" oct="2" pname="b" />
-                           <rest xml:id="r17dc00v" dur="semibrevis" />
+                           <note xml:id="n1uszduf" dur="semiminima" oct="2" pname="b" num="2" numbase="3" />
+                           <dot form="aug" />
+                           <rest xml:id="r17dc00v" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <slur xml:id="s9nbda2" startid="#n1lvow71" endid="#n1m38jng" />
@@ -4558,7 +4718,7 @@
                      </staff>
                      <staff xml:id="m137s3" n="3">
                         <layer xml:id="m137s3l1" n="1">
-                           <rest xml:id="mnm204l" dur="semibrevis"/>
+                           <rest xml:id="mnm204l" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <slur xml:id="s1kjt561" startid="#ng9pqe5" endid="#n10bxo2u" />
@@ -4581,7 +4741,7 @@
                      <slur xml:id="s1r462fr" startid="#nn5egmi" endid="#n1ta9k01" />
                      <staff xml:id="g14pcaic" n="3">
                         <layer xml:id="h126ijce" n="1">
-                           <rest xml:id="i1hko51j" dur="semibrevis"/>
+                           <rest xml:id="i1hko51j" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                   </measure>
@@ -4613,7 +4773,8 @@
                      </staff>
                      <staff xml:id="m138s3" n="3">
                         <layer xml:id="m138s3l1" n="1">
-                           <rest xml:id="m17t3p8n" dur="semibrevis"/>
+                           <rest xml:id="r03ry1vv" dur="semibrevis" num="8" numbase="3" />
+                           <rest xml:id="m17t3p8n" dur="semibrevis" num="8" numbase="3" />
                         </layer>
                      </staff>
                      <slur xml:id="sshqyqk" startid="#n1vjsdd" endid="#n1fr4kn4" />
@@ -4699,9 +4860,10 @@
                   <measure xml:id="m7d0s4w" n="141">
                      <staff xml:id="m141s1" n="1">
                         <layer xml:id="m141s1l1" n="1">
-                           <note xml:id="nizmcy0" dots="1" dur="semiminima" oct="4" pname="f">
+                           <note xml:id="nizmcy0" dur="semiminima" oct="4" pname="f" num="2" numbase="3">
                               <accid xml:id="m1q9fwmr" accid.ges="s" />
                            </note>
+                           <dot form="aug" />
                            <note xml:id="n1pua6ty" dur="semiminima" oct="4" pname="e" />
                            <rest xml:id="rjselef" dur="fusa" />
                         </layer>
