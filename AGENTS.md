@@ -18,7 +18,7 @@ Staff of the part within the scores (determine it by note alignment for new file
 |---|---|---|---|
 | 1681 Mutij | Vln2 | 2 | 2 |
 | 1700 Sherard | Vln2 | 1 | 1 |
-| 1735 Walsh | Vln2 | 2 | 1 (staves 1 and 2 swapped: `--staff-map 1=2,2=1,3=3`) |
+| 1735 Walsh | Vln2 | 2 | 2 |
 
 **File names contain no spaces**: `Corelli_op<N>_no<N>_<year>_<source>_<part|score>[_<qualifier>].mei`
 (underscores between fields, hyphens inside a field such as `w-system-breaks-Vln2`). Keep this scheme for new files.
