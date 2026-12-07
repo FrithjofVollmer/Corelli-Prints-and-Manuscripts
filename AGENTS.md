@@ -17,7 +17,7 @@ Staff of the part within the scores (determine it by note alignment for new file
 | Source | Part | Score staff | Score-with-breaks staff |
 |---|---|---|---|
 | 1681 Mutij | Vln2 | 2 | 2 |
-| 1700 Sherard | Vln2 | 1 | 1 |
+| 1700 Sherard | Vln2 | 1 | 2 (staves 1 and 2 swapped relative to the score: `--staff-map 1=2,2=1,3=3`) |
 | 1735 Walsh | Vln2 | 2 | 2 |
 
 **File names contain no spaces**: `Corelli_op<N>_no<N>_<year>_<source>_<part|score>[_<qualifier>].mei`
