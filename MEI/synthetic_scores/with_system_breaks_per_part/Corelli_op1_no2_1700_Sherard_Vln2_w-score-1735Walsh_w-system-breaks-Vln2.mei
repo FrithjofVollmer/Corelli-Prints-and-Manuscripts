@@ -8,7 +8,7 @@
             <title type="main">Arcangelo Corelli: Op. 1 Trio Sonata No. 2 e Minor</title>
             <title type="subordinate">manuscript copy London: James Sherard [c. 1700]</title>
             <title type="subordinate">[score, non-original: Vln. 1 and Vc parts not transmitted, supplied from Walsh 1735]</title>
-            <title type="subordinate">with system and page breaks of the Vln. 2 part</title>
+            <title type="subordinate">with system and page breaks of Sherard's Vln. 2 part</title>
             <respStmt>
                <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
                <persName role="encoder">Frithjof Boemcke-Vollmer</persName>
@@ -79,7 +79,7 @@
                <identifier type="pages">pp. 15–28</identifier>
             </physLoc>
             <notesStmt>
-               <annot>Not listed in RISM; accessible in the archive (Bodleian Libraries) only.</annot>
+               <annot>Not yet listed in RISM; accessible in the archive (Bodleian Libraries) only.</annot>
             </notesStmt>
          </manifestation>
          <manifestation xml:id="walsh1735">
@@ -115,7 +115,7 @@
                      <identifier type="shelfmark">[TODO: shelfmark]</identifier>
                   </physLoc>
                   <notesStmt>
-                     <annot>Encoded from the digital copy of this exemplar available on IMSLP: [TODO: IMSLP URL]</annot>
+                     <annot>Encoded from the digital copy of this exemplar available on IMSLP: <ref target="https://imslp.org/wiki/Special:ImagefromIndex/432449/qror">https://imslp.org/wiki/Special:ImagefromIndex/432449/qror</ref></annot>
                   </notesStmt>
                </item>
             </itemList>
