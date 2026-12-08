@@ -97,9 +97,6 @@
                      </repository>
                      <identifier type="shelfmark">[TODO: shelfmark]</identifier>
                   </physLoc>
-                  <notesStmt>
-                     <annot>Encoded from the digital copy of this exemplar available on IMSLP: <ref target="https://imslp.org/wiki/Special:ImagefromIndex/280129/qror">https://imslp.org/wiki/Special:ImagefromIndex/280129/qror</ref></annot>
-                  </notesStmt>
                </item>
             </itemList>
          </manifestation>
@@ -177,14 +174,19 @@
                      </staff>
                      <fermata xml:id="f1lulmnl" startid="#rpwqjii" />
                   </measure>
+                  <annot xml:id="h15xci7p" plist="#nkawprk #njeecgw">Must be c-sharp (although no alteration given in violoncello part's figured bass as well).</annot>
                   <measure xml:id="m53bqzw" n="5">
                      <staff xml:id="m5s1" n="1">
                         <layer xml:id="m5s1l1" n="1">
                            <note xml:id="nb21wk5" dur="semiminima" oct="5" pname="d" />
                            <note xml:id="n1osp15g" dur="fusa" oct="5" pname="e" />
                            <note xml:id="n1r4ksbx" dur="fusa" oct="5" pname="d" />
-                           <note xml:id="nkawprk" dur="semiminima" oct="5" pname="c" />
-                           <note xml:id="njeecgw" dur="semiminima" oct="5" pname="c" />
+                           <note xml:id="nkawprk" dur="semiminima" oct="5" pname="c">
+                              <accid xml:id="anm89hn" accid.ges="s" />
+                           </note>
+                           <note xml:id="njeecgw" dur="semiminima" oct="5" pname="c">
+                              <accid xml:id="w1an4qym" accid.ges="s" />
+                           </note>
                         </layer>
                      </staff>
                   </measure>
@@ -1621,7 +1623,9 @@
                   <measure xml:id="mtm8ubh" n="114">
                      <staff xml:id="m114s1" n="1">
                         <layer xml:id="m114s1l1" n="1">
-                           <note xml:id="nf9ib2v" dur="semiminima" oct="4" pname="d" num="2" numbase="3" />
+                           <note xml:id="nf9ib2v" dur="semiminima" oct="4" pname="d" num="2" numbase="3">
+                              <accid xml:id="a1thjeoj" accid="s" />
+                           </note>
                            <dot form="aug" />
                            <note xml:id="nz0bp15" dur="semiminima" oct="5" pname="e" num="2" numbase="3" />
                            <dot form="aug" />
