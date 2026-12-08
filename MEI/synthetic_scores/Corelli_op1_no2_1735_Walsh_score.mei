@@ -9,7 +9,8 @@
             <title type="subordinate">ed. London: John Walsh Sr. [1735]</title>
             <title type="subordinate">[score, non-original: published in parts]</title>
             <respStmt>
-               <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
+               <persName role="composer" codedval="11901176X" auth.uri="https://d-nb.info/gnd/11901176X" auth="GND">Arcangelo Corelli (1653–1713)</persName>
+               <persName role="printer" codedval="128518804" auth.uri="https://d-nb.info/gnd/128518804" auth="GND">John Walsh Sr. (1665/66–1736)</persName>
                <persName role="encoder">Frithjof Boemcke-Vollmer</persName>
             </respStmt>
          </titleStmt>
@@ -62,7 +63,7 @@
          <work>
             <title>Trio Sonata Op. 1 No. 2 in e minor</title>
             <respStmt>
-               <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
+               <persName role="composer" codedval="11901176X" auth.uri="https://d-nb.info/gnd/11901176X" auth="GND">Arcangelo Corelli (1653–1713)</persName>
             </respStmt>
             <key pname="e" mode="minor">e minor</key>
          </work>

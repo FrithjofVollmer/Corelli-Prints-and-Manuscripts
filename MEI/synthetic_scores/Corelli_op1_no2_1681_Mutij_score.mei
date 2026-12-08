@@ -9,7 +9,8 @@
             <title type="subordinate">first print Rome: Giovanni Angelo Mutij [Muzi], 1681</title>
             <title type="subordinate">[score, non-original: published in parts]</title>
             <respStmt>
-               <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
+               <persName role="composer" codedval="11901176X" auth.uri="https://d-nb.info/gnd/11901176X" auth="GND">Arcangelo Corelli (1653–1713)</persName>
+               <persName role="printer" auth="Dizionario Biografico degli Italiani" auth.uri="https://www.treccani.it/enciclopedia/giovanni-angelo-muzi_(Dizionario-Biografico)/">Giovanni Angelo Mutij [Muzi] (c. 1625–?)</persName>
                <persName role="encoder">Frithjof Boemcke-Vollmer</persName>
             </respStmt>
          </titleStmt>
@@ -65,7 +66,7 @@
          <work>
             <title>Trio Sonata Op. 1 No. 2 in e minor</title>
             <respStmt>
-               <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
+               <persName role="composer" codedval="11901176X" auth.uri="https://d-nb.info/gnd/11901176X" auth="GND">Arcangelo Corelli (1653–1713)</persName>
             </respStmt>
             <key pname="e" mode="minor">e minor</key>
          </work>

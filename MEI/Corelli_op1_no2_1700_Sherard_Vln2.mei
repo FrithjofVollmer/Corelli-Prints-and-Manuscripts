@@ -9,7 +9,8 @@
             <title type="subordinate">manuscript copy London: James Sherard [c. 1700]</title>
             <title type="subordinate">Vln. 2 part</title>
             <respStmt>
-               <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
+               <persName role="composer" codedval="11901176X" auth.uri="https://d-nb.info/gnd/11901176X" auth="GND">Arcangelo Corelli (1653–1713)</persName>
+               <persName role="copyist" codedval="12307651X" auth.uri="https://d-nb.info/gnd/12307651X" auth="GND">James Sherard (1666–1738)</persName>
                <persName role="encoder">Frithjof Boemcke-Vollmer</persName>
             </respStmt>
          </titleStmt>
@@ -58,7 +59,7 @@
          <work>
             <title>Trio Sonata Op. 1 No. 2 in e minor</title>
             <respStmt>
-               <persName role="composer">Arcangelo Corelli (1653–1713)</persName>
+               <persName role="composer" codedval="11901176X" auth.uri="https://d-nb.info/gnd/11901176X" auth="GND">Arcangelo Corelli (1653–1713)</persName>
             </respStmt>
             <key pname="e" mode="minor">e minor</key>
          </work>
